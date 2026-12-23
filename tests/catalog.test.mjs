@@ -1,6 +1,11 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { existsSync, readFileSync } from 'node:fs'
+import { build } from 'vite'
+import { initialFilters, selectRepos, summarize } from '../src/adopters.ts'
+import { BASE_LICENSES, COMPANIES } from '../vendor/mit-minus/companies.js'
+import { buildEquation, generateLicense, normalizeConfig } from '../vendor/mit-minus/generator.js'
+import { licensePreview, localizeLicense } from '../src/license-preview.ts'
 import {
   archive,
   categories,
@@ -13,6 +18,77 @@ import {
   sourceUrl,
   templatePaths,
 } from '../src/catalog.ts'
+
+test('生产 HTML 直接呈现图鉴并保留正式站点的 Agent 入口', async () => {
+  const { output } = await build({ logLevel: 'error', build: { write: false } })
+  const html = output.find((file) => file.fileName === 'index.html').source.toString()
+  assert.ok(html.includes('<style>') && html.includes('.hero{'))
+  assert.ok(html.includes('class="crab" src="/archivist.webp"'))
+  assert.equal(html.match(/<article class="card"/g)?.length, archive.length)
+  assert.ok(html.includes('href="#agent"') && html.includes('id="agent"'))
+  assert.ok(html.includes('id="adopters"') && html.includes('id="zjt"'))
+  assert.ok(html.includes('href="#zjt"') && !html.includes('href="#elements"'))
+  assert.ok(!html.includes('MIT Minus') && !html.includes('mit-minus'))
+  assert.ok(html.includes('生成的许可文本'))
+  assert.equal(html.match(/class="element family-/g)?.length, COMPANIES.length)
+  assert.equal(html.match(/<details name="navigation"/g)?.length, 2)
+  assert.ok(html.includes('href="/llms.txt"') && html.includes('https://nc.moonzj.com/llms.txt'))
+  assert.ok(!/localhost|127\.0\.0\.1|以下站内资料可直接读取/.test(html))
+  for (const e of archive) {
+    assert.ok(html.includes('id="archive/' + number(e) + '"'))
+    assert.ok(html.includes('href="' + mdUrl(e) + '"'))
+  }
+})
+
+test('采用者快照可重算，仓库、账号、迁移、复查口径一致', () => {
+  const { updated, repositories, notice } = JSON.parse(readFileSync('public/mitnc.json', 'utf8'))
+  const summary = JSON.parse(readFileSync('src/adoption-summary.json', 'utf8'))
+  assert.equal(notice, readFileSync('public/notices/mitnc-pulse.txt', 'utf8'))
+  assert.equal(new Set(repositories.map(r => r.id)).size, repositories.length)
+  assert.deepEqual(summarize(repositories, updated), summary)
+  assert.equal(summary.discoveries.reduce((n, d) => n + d.count, 0), summary.total)
+  assert.equal(summary.licenses.reduce((n, l) => n + l.count, 0), summary.migrated)
+  for (const r of repositories) {
+    for (const sha of [r.head, r.sha]) assert.match(sha, /^(?:[a-f0-9]{40}|[a-f0-9]{64})$/)
+  }
+  const first = repositories.find(r => r.type === 'Migrated' && r.stars)
+  const filters = { ...initialFilters, minimum: first.stars, language: first.language,
+    day: first.adopted.slice(0, 10), query: first.name.toUpperCase(), previous: first.previous, owner: first.owner }
+  assert.ok(selectRepos(repositories, filters).includes(first))
+  assert.ok(!selectRepos(repositories, { ...filters, minimum: first.stars + 1 }).includes(first))
+  const sorted = selectRepos(repositories, { ...initialFilters, sort: 'latest' })
+  assert.ok(sorted.every((r, i) => !i || r.adopted <= sorted[i - 1].adopted))
+})
+
+test('周期表的 40 个位置和 9 种底本可用，同首字母正确合并', () => {
+  assert.equal(new Set(COMPANIES.map(c => c.gridCol + ',' + c.gridRow)).size, 40)
+  assert.equal(BASE_LICENSES.length, 9)
+  const selectedIds = ['anthropic', 'apple', 'alibaba', 'openai']
+  assert.equal(buildEquation(normalizeConfig({ selectedIds })), 'MIT minus 3AO')
+  for (const { id } of BASE_LICENSES) {
+    const text = generateLicense(normalizeConfig({ base: id, selectedIds }))
+    assert.ok(text.includes('Anthropic') && text.includes('OpenAI'), id)
+  }
+})
+
+test('许可预览只改变颜色，不使用参考实现品牌，保留九种底本的每个字符和换行', () => {
+  for (const { id: base } of BASE_LICENSES) {
+    for (const selectedIds of [[], ['anthropic', 'openai'], COMPANIES.map(c => c.id)]) {
+      for (const noAiGlobal of [false, true]) {
+        const choices = { base, selectedIds, noAiGlobal }
+        const { fragments, text } = licensePreview(choices)
+        assert.equal(text, localizeLicense(generateLicense(normalizeConfig(choices))))
+        assert.ok(!/MIT minus|-minus-/.test(text))
+        assert.equal(fragments.map(f => f.text).join(''), text)
+        assert.equal(fragments.some(f => f.kind === 'addition'), !!selectedIds.length || noAiGlobal)
+        assert.equal(fragments.some(f => f.kind === 'blanket'), noAiGlobal)
+        const entities = fragments.filter(f => f.kind === 'entity').map(f => f.text).join(' ')
+        if (selectedIds.length) assert.ok(entities.includes('OpenAI') && entities.includes('Anthropic'))
+        else assert.equal(entities, '')
+      }
+    }
+  }
+})
 
 test('档案编号和上游来源唯一，每份档案都有对应图版和提交记录', () => {
   assert.equal(new Set(archive.map(number)).size, archive.length)
@@ -99,7 +175,7 @@ test('Agent 从 llms.txt 仅沿站内路径能到达全部文档和组件', () =
   const catalog = JSON.parse(read('/md/catalog.json'))
   const { documents, components, guides } = catalog
   assert.equal(documents.length, 219)
-  assert.equal(components.length, 15)
+  assert.equal(components.length, 14)
   const paths = [...guides, ...documents.map((d) => d.url), ...components.map((r) => r.url)]
   assert.equal(new Set(paths).size, paths.length)
   const seen = new Set(['/llms.txt'])
@@ -116,7 +192,7 @@ test('Agent 从 llms.txt 仅沿站内路径能到达全部文档和组件', () =
     assert.ok(seen.has(path), path)
     assert.ok(all.includes('## ' + path + '\n\n' + read(path).trimEnd()), path)
   }
-  for (const url of ['/md/catalog.json', '/llms-full.txt']) assert.ok(seen.has(url))
+  for (const url of ['/md/catalog.json', '/llms-full.txt', catalog.adopters]) assert.ok(seen.has(url))
   for (const d of documents) {
     const md = read(d.url)
     assert.ok(md.includes('source: ' + JSON.stringify(d.source)), d.url)

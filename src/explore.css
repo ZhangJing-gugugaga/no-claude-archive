@@ -1,0 +1,527 @@
+.adopt-overview {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  align-items: end;
+  gap: 6%;
+}
+.adoption .intro, .lab .intro {
+  padding: 40px 0 24px;
+  position: relative;
+}
+.adoption .intro .specimen {
+  position: absolute;
+  top: 24px;
+  right: 5%;
+  width: clamp(92px, 10vw, 132px);
+}
+.adoption .intro p {
+  max-width: 85%;
+}
+.adopt-counts {
+  display: flex;
+  gap: clamp(24px, 5vw, 74px);
+  padding: 0;
+  border: none;
+}
+.adopt-counts dd {
+  font: 400 clamp(36px, 4vw, 60px)/1.2 var(--display);
+}
+.adopt-counts div:first-child dd, .trend, .directory button:hover, .project summary:hover .repo-name {
+  color: var(--red);
+}
+.adopt-counts dt, .adopt-source, .directory p, .project-head {
+  color: var(--muted);
+  font-size: 13px;
+}
+.trend {
+  margin: 0;
+  padding: 0;
+}
+.trend figcaption, .directory-bar, .lab-options, .element > span {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.trend figcaption {
+  font-weight: 650;
+  color: var(--ink);
+  font-size: 15px;
+  margin-bottom: 14px;
+}
+.trend small {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 400;
+}
+.trend svg {
+  display: block;
+  width: 100%;
+}
+.trend text {
+  font: 500 13px var(--mono);
+  text-anchor: middle;
+  fill: var(--ink);
+}
+.adopt-source, .migrations div, .repo-filters, .directory-tabs, .pagination, .presets, .formula-result {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.adopt-source {
+  margin-top: 20px;
+  gap: 4px 18px;
+  line-height: 1.8;
+}
+.adopt-source a {
+  display: inline-flex;
+  align-items: center;
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.migrations {
+  margin: 30px 0 40px;
+  background: var(--card);
+  border-radius: 10px;
+  padding: 19px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.migrations h2 {
+  font-size: 17px;
+}
+.migrations button, .presets button, .formula-result button {
+  font-size: 14px;
+  padding: 9px 12px;
+  border-radius: 6px;
+  background: var(--paper);
+}
+.migrations span {
+  font: 12px var(--mono);
+  opacity: .8;
+}
+.migrations div > span { font: 13px Inter, sans-serif; }
+.migrations button:is(:hover, [aria-pressed="true"]), .presets button:hover {
+  color: var(--card);
+  background: var(--ink);
+}
+.directory {
+  scroll-margin-top: 24px;
+}
+.directory-tabs {
+  gap: 22px;
+}
+.directory-tabs button {
+  font-size: 19px;
+  color: var(--muted);
+}
+.directory-tabs [aria-pressed="true"] {
+  font-weight: 750;
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--red);
+  text-underline-offset: 9px;
+}
+.directory .search {
+  width: min(310px, 38%);
+  flex: none;
+}
+.repo-filters {
+  margin: 22px 0 14px;
+}
+.repo-filters select, .pagination input {
+  font: inherit;
+  font-size: 14px;
+  color: var(--ink);
+  padding: 9px;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+  background-color: var(--card);
+  cursor: pointer;
+  min-width: 0;
+}
+.repo-filters select {
+  max-width: 180px;
+}
+.repo-filters button, .directory p button {
+  margin-left: 8px;
+  color: var(--red);
+  font-size: 14px;
+}
+.directory > p {
+  margin: 12px 0;
+  line-height: 1.7;
+}
+.project summary, .project-head, .directory .owner-rank {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) 1fr 1.2fr 115px 84px 16px;
+  gap: 16px;
+  align-items: center;
+  padding: 17px 12px;
+  text-align: left;
+}
+.project summary, .directory .owner-rank {
+  cursor: pointer;
+  font-size: 14px;
+  list-style: none;
+  overflow-wrap: anywhere;
+}
+.project summary::-webkit-details-marker {
+  display: none;
+}
+.project summary:hover, .project[open], .directory .owner-rank:hover {
+  background: var(--card);
+}
+.project[open] summary > svg {
+  transform: rotate(180deg);
+}
+.project, .directory .owner-rank, .project-head {
+  border-bottom: 1px solid var(--line);
+}
+.directory .owner-rank {
+  width: 100%;
+  grid-template-columns: 1fr auto 94px 16px;
+}
+.project summary .repo-name {
+  font-size: 15px;
+  font-weight: 650;
+}
+.repo-name small {
+  display: inline-block;
+  color: var(--red);
+  margin-left: 8px;
+}
+.repo-stars, .project time {
+  font: 500 13px var(--mono);
+}
+.repo-stars {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.repo-stars svg {
+  color: #946312;
+}
+.evidence {
+  padding: 0 12px 18px;
+  line-height: 1.65;
+}
+.pagination {
+  justify-content: center;
+  margin: 24px auto;
+  font: 14px var(--mono);
+}
+.pagination input {
+  width: 78px;
+  cursor: text;
+  text-align: center;
+}
+.pagination button {
+  width: 38px;
+  height: 38px;
+}
+.pagination button:disabled {
+  opacity: .3;
+  cursor: default;
+}
+
+/* 10 列元素位置与分组沿用周期表布局。 */
+.lab-options {
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+.base-picker, .formula-result label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.base-picker button, .base-menu [role="option"] {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  cursor: pointer;
+  padding: 10px 13px;
+  border-radius: 7px;
+  font-size: 14px;
+}
+.base-picker button {
+  min-width: 158px;
+  background: var(--card);
+}
+.base-picker button[data-state="open"] svg {
+  transform: rotate(180deg);
+}
+.base-menu {
+  z-index: 10;
+  min-width: max(190px, var(--radix-select-trigger-width));
+  max-height: var(--radix-select-content-available-height);
+  padding: 6px;
+  border-radius: 12px;
+  background: var(--card);
+  box-shadow: 0 8px 30px #33271626;
+  overflow: hidden;
+}
+.base-menu [role="option"][data-highlighted] {
+  background: #efede4;
+  outline: none;
+}
+.base-menu [role="option"][data-state="checked"] {
+  font-weight: 650;
+  color: #a33318;
+  background: #f9e9de;
+}
+.base-menu svg {
+  display: block;
+  margin: auto;
+}
+.presets button, .formula-result button {
+  background: var(--card);
+}
+.presets button:last-child, .formula-result button:hover {
+  color: var(--red);
+}
+.elements {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  gap: clamp(5px, .64vw, 10px);
+}
+.column-group {
+  font: 500 clamp(9px, .77vw, 12px) var(--mono);
+  color: var(--muted);
+}
+.column-group b {
+  color: var(--red);
+}
+.family-ai { --family: #af351c; }
+.family-china { --family: #116a61; }
+.family-data { --family: #915316; }
+.family-chips { --family: #486523; }
+.family-bigtech { --family: #33578d; }
+.family-tools { --family: #6b4687; }
+.lab .element {
+  display: grid;
+  justify-content: stretch;
+  justify-items: start;
+  align-content: space-between;
+  text-align: left;
+  gap: 3px;
+  padding: clamp(7px, .8vw, 12px);
+  min-height: clamp(84px, 7.6vw, 112px);
+  border-radius: 8px;
+  background-color: color-mix(in srgb, var(--family) 8%, var(--card));
+  color: var(--family);
+}
+.element > span {
+  width: 100%;
+  gap: 2px;
+  font: 500 clamp(10px, .8vw, 12px) var(--mono);
+}
+.element strong {
+  font-size: clamp(28px, 2.7vw, 42px);
+  line-height: 1;
+  letter-spacing: -.04em;
+}
+.element small {
+  color: var(--ink);
+  font-size: clamp(10px, .89vw, 13px);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.element.series {
+  margin-top: 12px;
+}
+.lab .element[aria-pressed="true"] {
+  background: var(--family);
+  color: white;
+}
+.element[aria-pressed="true"] small {
+  color: inherit;
+}
+.formula {
+  grid-area: 2 / 4 / 4 / 8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  text-align: center;
+  min-width: 0;
+}
+.formula strong {
+  font: 400 clamp(35px, 3.85vw, 60px)/1.1 var(--display);
+  overflow-wrap: anywhere;
+  width: 100%;
+}
+.formula strong.long {
+  font-size: clamp(22px, 2.2vw, 34px);
+}
+.formula > span {
+  font-size: 13px;
+  color: var(--muted);
+}
+.formula > div {
+  display: flex;
+  gap: 16px;
+}
+.formula button {
+  font-size: 13px;
+}
+.formula .solid {
+  height: 36px;
+  padding-inline: 11px;
+}
+.formula input {
+  width: 100%;
+  font-size: 12px;
+}
+.formula-result {
+  margin: 24px 0;
+}
+.formula-result input {
+  accent-color: var(--red);
+}
+.lab-preview {
+  margin-top: 34px;
+}
+.lab-preview h2 {
+  font-size: 19px;
+  margin-bottom: 4px;
+}
+.preview-tools {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  margin: 14px 0 10px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.preview-tools button {
+  min-height: 34px;
+  color: var(--ink);
+}
+.preview-tools button:first-of-type {
+  margin-left: auto;
+}
+.preview-tools button:hover {
+  color: var(--red);
+}
+.base-key, .entity-key, .change-key, .blanket-key {
+  padding: 3px 6px;
+  border-radius: 3px;
+}
+.base-key, .license-base {
+  color: #7a7970;
+}
+.change-key, .license-addition {
+  color: #126751;
+  font-weight: 550;
+}
+.blanket-key, .license-blanket {
+  color: #b42318;
+  font-weight: 650;
+}
+.entity-key, .license-entity {
+  color: #9d3015;
+  background: #ffe4cf;
+  font-weight: 650;
+  border-radius: 3px;
+}
+.lab-preview pre {
+  margin-top: 0;
+  border-radius: 9px;
+  padding: 22px;
+  background: var(--card);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 460px;
+  overflow: auto;
+  font: 13px/1.7 var(--mono);
+}
+@keyframes trace { from { stroke-dasharray: 0 1 } to { stroke-dasharray: 1 0 } }
+@keyframes combine { from { transform: scale(.93) } }
+@media (prefers-reduced-motion: no-preference) {
+  .base-menu[data-state="open"] { animation: page-turn .16s ease-out; }
+  .trend polyline { animation: trace .8s ease-out; }
+  .formula strong, .element[aria-pressed="true"] { animation: combine .24s ease-out; }
+  .lab .element { transition: transform .18s, background-color .18s, box-shadow .18s; }
+}
+@media (hover: hover) {
+  .lab .element:enabled:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 14px #45352017;
+  }
+}
+@media (max-width: 960px) {
+  .adopt-overview { grid-template-columns: 1fr; gap: 26px; }
+  .adopt-overview .trend { max-width: 540px; width: 100%; }
+  .adoption .intro p { max-width: 72%; }
+  .adoption .intro .specimen { top: 35px; }
+  .project summary, .project-head {
+    grid-template-columns: minmax(0, 2.6fr) 1fr 1fr 94px 68px 16px;
+    gap: 10px;
+  }
+  .elements { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .lab .element { grid-column: auto !important; grid-row: auto !important; }
+  .column-group { display: none; }
+  .formula {
+    grid-area: 1 / 1 / 2 / -1;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    background: var(--paper);
+    padding: 14px 0;
+  }
+}
+@media (max-width: 760px) {
+  .directory-bar { align-items: stretch; flex-direction: column; gap: 20px; }
+  .directory .search { width: 100%; }
+  .repo-filters { margin-top: 12px; }
+  .repo-filters select { flex: 1 0 42%; max-width: none; }
+  .project-head { display: none; }
+  .project summary {
+    grid-template-columns: 1fr 1.4fr 82px 65px;
+    gap: 10px;
+    padding-inline: 4px;
+    font-size: 12px;
+  }
+  .repo-name { grid-column: 1 / 4; }
+  .project summary > svg { grid-area: 1 / 4; justify-self: end; }
+  .project time { font-size: 12px; }
+  .project summary .repo-stars { grid-area: 2 / 4; }
+  .directory .owner-rank { font-size: 12px; grid-template-columns: 1fr auto auto 16px; gap: 8px; padding-inline: 0; }
+  .directory .repo-stars { font-size: 12px; }
+  .migrations { padding: 15px; gap: 14px; margin: 24px 0; }
+  .migrations div { gap: 4px; justify-content: space-between; width: 100%; }
+  .migrations button { flex-direction: column; padding: 8px 4px; font-size: 12px; flex: 1; gap: 4px; }
+  .migrations div > span { width: 100%; margin-top: 6px; }
+  .migrations h2 { font-size: 15px; }
+  .adopt-counts { justify-content: space-between; gap: 10px; }
+  .adopt-counts dt { font-size: 12px; }
+  .adopt-counts dd { font-size: clamp(30px, 8vw, 42px); }
+  .adoption .intro, .lab .intro { padding-top: 25px; }
+  .adoption .intro .specimen { width: min(21%, 90px); right: 0; top: 15px; }
+  .adoption .intro p { max-width: none; margin-top: 20px; }
+  .presets { gap: 6px; }
+  .presets button { font-size: 12px; padding: 7px 9px; }
+}
+@media (max-width: 580px) {
+  .preview-tools { gap: 6px 10px; font-size: 12px; }
+  .lab-preview pre { padding: 14px; font-size: 12px; }
+  .adoption .intro .specimen { max-width: 84px; }
+  .trend small { font-size: 10px; }
+  .elements { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .lab .element { min-height: 78px; }
+  .lab .element small { line-height: 1.25; }
+  .element.series { margin-top: 0; }
+  .formula { padding-top: 6px; }
+  .lab-options { margin-bottom: 8px; }
+}

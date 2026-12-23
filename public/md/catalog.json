@@ -1,5 +1,6 @@
 {
   "checked": "2026-12-23",
+  "adopters": "/mitnc.json",
   "guides": [
     "/md/index.md",
     "/md/families.md",
@@ -3284,28 +3285,6 @@
       "usage": "并排查看参与主体、工具使用、转交限制和例外。比较时先确认同名条目的作者与版本，再回到本图鉴的原文核对具体条件。",
       "url": "/md/components/noants.md",
       "upstream": "https://noants.madoromi.dev/"
-    },
-    {
-      "title": "MIT Minus",
-      "tag": "生成工具",
-      "description": "从一张像元素周期表的名单开始，选择想要排除的公司。",
-      "repo": "ctannh/mit-minus",
-      "commit": "f8d457726427328159f3c13a02556ea03d4cc9f5",
-      "site": "https://ctannh.github.io/mit-minus/",
-      "slug": "mit-minus",
-      "kind": "社区项目与创作",
-      "locations": [
-        "src/companies.js",
-        "src/generator.js",
-        "bin/mit-minus.mjs"
-      ],
-      "related": [
-        1,
-        63
-      ],
-      "usage": "从名单挑选排除对象，再生成定制文本。名单和模板可能变化，核对时应保留实际输出及生成日期，并检查是否仍可使用原许可名称。",
-      "url": "/md/components/mit-minus.md",
-      "upstream": "https://ctannh.github.io/mit-minus/"
     },
     {
       "title": "MITNC World 3D",

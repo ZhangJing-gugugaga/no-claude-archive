@@ -1,11 +1,12 @@
 ﻿# NC Archive · No Claude 协议图鉴
 
-> 截至 2026-12-23，本期整理了 90 份档案、84 份套装模板、5 份补充文本、40 份 No Claude Kit 材料和 15 项工具及社区项目。
+> 截至 2026-12-23，本期整理了 90 份档案、84 份套装模板、5 份补充文本、40 份 No Claude Kit 材料和 14 项工具及社区项目。
 
 站内路径从当前站点根目录解析，直接 GET 可读取 UTF-8 文本，无需 JavaScript 或登录。只访问本站即可查阅全部收录资料。能访问外网时，还可用 source 和 upstream 字段核对 GitHub 原文或项目官网。
 
 ## 阅读路线
 
+- [MITNC 采用仓库](/mitnc.json) 仅含非 Fork 的 MITNC 仓库。updated 是快照时间，adopted 为采用提交时间，seen 为发现时间，stale 表示最近复核失败。原协议占比仅统计 type 为 Migrated 的记录。数据许可见 notice。
 - [协议与模板索引](/md/index.md) 按编号、作者、底本和版本定位原文。
 - [协议家族树](/md/families.md) 比较同一底本的不同规则。
 - [组件与社区项目](/md/components.md) 阅读用途、使用边界、源码位置和关联协议。
@@ -31,7 +32,6 @@
 - [No Anthropic Checker](/md/components/no-anthropic-checker.md) · 仓库检查
 - [MITNC Radar](/md/components/mitnc-radar.md) · 项目追踪
 - [NoAnts](/md/components/noants.md) · 条款对比
-- [MIT Minus](/md/components/mit-minus.md) · 生成工具
 - [MITNC World 3D](/md/components/mitnc-world-3d.md) · 社区创作
 - [No Claude Patch](/md/components/no-claude-patch.md) · 配套工具
 - [Awesome MITNC](/md/components/awesome-mitnc.md) · 项目名单

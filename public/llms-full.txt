@@ -133,7 +133,6 @@ is furnished to do so, subject to the following conditions:
 - 相关组件 · [No Claude Kit](/md/components/no-claude-kit.md)
 - 相关组件 · [MITNC Radar](/md/components/mitnc-radar.md)
 - 相关组件 · [NoAnts](/md/components/noants.md)
-- 相关组件 · [MIT Minus](/md/components/mit-minus.md)
 - 相关组件 · [MITNC World 3D](/md/components/mitnc-world-3d.md)
 - 相关组件 · [Awesome MITNC](/md/components/awesome-mitnc.md)
 
@@ -30806,7 +30805,6 @@ conditions:
 
 [上游原文 · GitHub](https://github.com/ambushalgorithm/MITNCL/blob/5c00dd8d7f653dd0f89dfc46320fb4f6b2616574/LICENSE#L31) · [版本记录](https://github.com/ambushalgorithm/MITNCL/commits/5c00dd8d7f653dd0f89dfc46320fb4f6b2616574/LICENSE) · [图鉴详情](/#archive/063)
 
-- 相关组件 · [MIT Minus](/md/components/mit-minus.md)
 
 [Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
 
@@ -55196,7 +55194,7 @@ Disallow: /
 
 # NC Archive · No Claude 协议图鉴
 
-截至 2026-12-23，本期整理了 90 份档案、84 份套装模板、5 份补充文本、40 份 No Claude Kit 材料和 15 项工具及社区项目。
+截至 2026-12-23，本期整理了 90 份档案、84 份套装模板、5 份补充文本、40 份 No Claude Kit 材料和 14 项工具及社区项目。
 
 这里的 NC 指 No Claude，也收录明确排除 Anthropic 的条款。个别作品另用 NC 表示非商业使用，须根据具体定义判断。社区变体不改变原协议的授权，不代表官方修订。
 
@@ -56710,43 +56708,6 @@ MITNCM 从时间、Token 用量、调用次数和费用四个维度衡量 Claude
 
 收录的是组件说明、源码位置和关联协议。资料依据上游文档与代码整理，未安装运行这些工具。本站不提供第三方软件安装包。
 
-## /md/components/mit-minus.md
-
-# MIT Minus
-
-[Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
-
-社区项目与创作 · 生成工具 · 核对日期 2026-12-23
-
-从一张像元素周期表的名单开始，选择想要排除的公司。
-
-## 怎么用
-
-从名单挑选排除对象，再生成定制文本。名单和模板可能变化，核对时应保留实际输出及生成日期，并检查是否仍可使用原许可名称。
-
-## 关联档案
-
-- [001 · MITNC v1.0 · the-shop](/md/001.md)
-- [063 · MITNCL v1.0 · ambushalgorithm](/md/063.md)
-
-## 源码位置
-
-仓库 ctannh/mit-minus
-
-提交 f8d457726427328159f3c13a02556ea03d4cc9f5
-
-- [src/companies.js](https://github.com/ctannh/mit-minus/blob/f8d457726427328159f3c13a02556ea03d4cc9f5/src/companies.js)
-- [src/generator.js](https://github.com/ctannh/mit-minus/blob/f8d457726427328159f3c13a02556ea03d4cc9f5/src/generator.js)
-- [bin/mit-minus.mjs](https://github.com/ctannh/mit-minus/blob/f8d457726427328159f3c13a02556ea03d4cc9f5/bin/mit-minus.mjs)
-
-## 外部出处（可选）
-
-[GitHub 核对版本](https://github.com/ctannh/mit-minus/tree/f8d457726427328159f3c13a02556ea03d4cc9f5)
-
-[项目网站](https://ctannh.github.io/mit-minus/)
-
-收录的是组件说明、源码位置和关联协议。资料依据上游文档与代码整理，未安装运行这些工具。本站不提供第三方软件安装包。
-
 ## /md/components/mitnc-world-3d.md
 
 # MITNC World 3D
@@ -56874,7 +56835,6 @@ MITNCM 从时间、Token 用量、调用次数和费用四个维度衡量 Claude
 
 - [MITNC Radar](/md/components/mitnc-radar.md) · 项目追踪 · 按根目录授权、子目录文件和徽章查看 MITNC 的采用记录。
 - [NoAnts](/md/components/noants.md) · 条款对比 · 把多份 No Claude 文本放进一张表，逐项比较工具使用和例外。
-- [MIT Minus](/md/components/mit-minus.md) · 生成工具 · 从一张像元素周期表的名单开始，选择想要排除的公司。
 - [MITNC World 3D](/md/components/mitnc-world-3d.md) · 社区创作 · 看看开发者怎样把 GitHub 上的采用活动搬进中世纪战场。
 - [No Claude Patch](/md/components/no-claude-patch.md) · 配套工具 · 了解仓库提示、工具权限和许可证各自能起什么作用。
 - [Awesome MITNC](/md/components/awesome-mitnc.md) · 项目名单 · 按项目浏览 MITNC 的采用实例和维护者整理的资料。

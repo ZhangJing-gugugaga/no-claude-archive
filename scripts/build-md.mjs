@@ -382,6 +382,7 @@ for (const [kind, items] of Object.entries(Object.groupBy(components, (r) => r.k
 save('/md/components.md', directory.join('\n'))
 const guides = ['/md/index.md', '/md/families.md', '/md/components.md', '/md/timeline.md']
 const guideLinks = [
+  '- [MITNC 采用仓库](/mitnc.json) 仅含非 Fork 的 MITNC 仓库。updated 是快照时间，adopted 为采用提交时间，seen 为发现时间，stale 表示最近复核失败。原协议占比仅统计 type 为 Migrated 的记录。数据许可见 notice。',
   '- [协议与模板索引](/md/index.md) 按编号、作者、底本和版本定位原文。',
   '- [协议家族树](/md/families.md) 比较同一底本的不同规则。',
   '- [组件与社区项目](/md/components.md) 阅读用途、使用边界、源码位置和关联协议。',
@@ -422,7 +423,7 @@ for (const d of documents) {
 }
 save(
   '/md/catalog.json',
-  JSON.stringify({ checked, guides, documents, components, events: chronology }, null, 2),
+  JSON.stringify({ checked, adopters: '/mitnc.json', guides, documents, components, events: chronology }, null, 2),
 )
 save(
   '/llms-full.txt',

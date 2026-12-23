@@ -4,6 +4,7 @@ import {
   ArrowUpRight,
   Bookmark,
   Check,
+  ChevronDown,
   ChevronLeft,
   ChevronRight,
   Copy,
@@ -19,6 +20,8 @@ import {
 } from 'lucide-react'
 import { supplements } from './supplements'
 import { About, AgentGuide, Community, Specimen, Timeline, Tree } from './Atlas'
+import { Adopters } from './Adoption'
+import { Elements } from './Elements'
 import {
   archive,
   categories,
@@ -41,6 +44,8 @@ import {
 
 const pages = {
   archive: '协议图鉴',
+  adopters: '采用者图鉴',
+  zjt: '元素周期表',
   tree: '家族树',
   timeline: '时间线',
   community: '社区周边',
@@ -48,9 +53,13 @@ const pages = {
   saved: '我的收藏',
 }
 type Page = keyof typeof pages
-const tabs = ['archive', 'tree', 'timeline', 'community', 'agent'] as const
+const menus = [
+  { label: '探索', items: ['tree', 'timeline', 'zjt'] },
+  { label: '资料', items: ['community', 'agent'] },
+] as const
 
 function readRoute() {
+  if (location.hash === '#elements') return { page: 'zjt' as const, id: undefined }
   const [segment, id] = location.hash.slice(1).split('/')
   const page = Object.hasOwn(pages, segment) ? (segment as Page) : 'archive'
   return { page, id }
@@ -82,16 +91,54 @@ function Logo() {
   )
 }
 
-function Header({ page, count }: { page: Page; count: number }) {
+export function Header({ page, count }: { page?: Page; count?: number }) {
+  const navigation = useRef<HTMLElement>(null)
+  function collapse(restoreFocus = false) {
+    const group = navigation.current?.querySelector<HTMLDetailsElement>('details[open]')
+    if (!group) return
+    group.open = false
+    if (restoreFocus) group.querySelector('summary')?.focus()
+  }
+  useEffect(() => {
+    function outside(event: Event) {
+      if (!navigation.current?.contains(event.target as Node)) collapse()
+    }
+    function dismiss(event: KeyboardEvent) {
+      if (event.key === 'Escape') collapse(true)
+    }
+    function changed() { collapse() }
+    document.addEventListener('pointerdown', outside)
+    document.addEventListener('focusin', outside)
+    document.addEventListener('keydown', dismiss)
+    window.addEventListener('hashchange', changed)
+    return () => {
+      document.removeEventListener('pointerdown', outside)
+      document.removeEventListener('focusin', outside)
+      document.removeEventListener('keydown', dismiss)
+      window.removeEventListener('hashchange', changed)
+    }
+  }, [])
+  function link(key: Page) {
+    return (
+      <a key={key} href={'#' + key} aria-current={page === key ? 'page' : undefined} onClick={() => collapse()}>
+        {pages[key]}
+      </a>
+    )
+  }
   return (
     <header>
       <div className="wrap mast">
         <Logo />
-        <nav aria-label="主导航">
-          {tabs.map((key) => (
-            <a key={key} href={'#' + key} aria-current={page === key ? 'page' : undefined}>
-              {pages[key]}
-            </a>
+        <nav aria-label="主导航" ref={navigation}>
+          {link('archive')}
+          {link('adopters')}
+          {menus.map(({ label, items }) => (
+            <details key={label} name="navigation">
+              <summary data-active={items.some((key) => key === page)}>
+                {label} <ChevronDown size={15} />
+              </summary>
+              <div className="nav-menu">{items.map(link)}</div>
+            </details>
           ))}
         </nav>
         <div className="mast-actions">
@@ -105,17 +152,19 @@ function Header({ page, count }: { page: Page; count: number }) {
           >
             <GithubMark />
           </a>
-          <a className="saved-link" href="#saved" aria-current={page === 'saved' ? 'page' : undefined}>
-            <Bookmark size={17} fill={page === 'saved' ? 'currentColor' : 'none'} /> 我的收藏
-            {count > 0 && <span>{count}</span>}
-          </a>
+          {count !== undefined && (
+            <a className="saved-link" href="#saved" aria-current={page === 'saved' ? 'page' : undefined}>
+              <Bookmark size={17} fill={page === 'saved' ? 'currentColor' : 'none'} /> 我的收藏
+              {count > 0 && <span>{count}</span>}
+            </a>
+          )}
         </div>
       </div>
     </header>
   )
 }
 
-function Hero({ discover, about }: { discover: () => void; about: () => void }) {
+export function Hero({ discover, about }: { discover?: () => void; about?: () => void }) {
   return (
     <section className="hero">
       <div className="cover">
@@ -127,13 +176,21 @@ function Hero({ discover, about }: { discover: () => void; about: () => void }) 
           已收录 <b>{archive.length}</b> 份协议与变体，来自 <b>{creators}</b> 个社区账号。
         </p>
         <div className="actions">
-          <button className="solid" onClick={discover}>
-            <Dice5 size={19} />
-            随机发现
-          </button>
-          <button className="subtle" onClick={about}>
-            关于图鉴 <ArrowUpRight size={17} />
-          </button>
+          {discover ? (
+            <button className="solid" onClick={discover}>
+              <Dice5 size={19} />
+              随机发现
+            </button>
+          ) : (
+            <a className="solid" href="#browse">浏览图鉴 <ArrowRight size={17} /></a>
+          )}
+          {about ? (
+            <button className="subtle" onClick={about}>
+              关于图鉴 <ArrowUpRight size={17} />
+            </button>
+          ) : (
+            <a className="subtle" href="#archive/about">关于图鉴 <ArrowUpRight size={17} /></a>
+          )}
         </div>
       </div>
       <img className="crab" src="/archivist.webp" alt="背着一柜档案的寄居蟹" width="1774" height="887" />
@@ -157,22 +214,34 @@ function Save({ entry, saved, toggle }: SaveProps) {
   )
 }
 
-function Card({ entry, saved, toggle, open }: SaveProps & { open: () => void }) {
+type CardProps = (SaveProps & { open: () => void }) | { entry: Entry; open?: never }
+export function Card(props: CardProps) {
+  const { entry, open } = props
+  const title = <>{entry.name}{entry.version && <span className="version">v{entry.version}</span>}</>
   return (
-    <article className="card">
+    <article className="card" id={open ? undefined : 'archive/' + number(entry)}>
       <span className="serial mono">NO. {number(entry)}</span>
-      <Save entry={entry} saved={saved} toggle={toggle} />
+      {open && <Save entry={entry} saved={props.saved} toggle={props.toggle} />}
       <div className="illustration">
         <Specimen entry={entry} />
       </div>
       <div className="card-body">
         <h2>
-          <button className="open-card" onClick={open}>
-            {entry.name}
-            {entry.version && <span className="version">v{entry.version}</span>}
-          </button>
+          {open ? (
+            <button className="open-card" onClick={open}>{title}</button>
+          ) : (
+            <a className="open-card" href={'#archive/' + number(entry)}>{title}</a>
+          )}
         </h2>
         <p>{entry.tagline}</p>
+        {!open && (
+          <div className="print-detail">
+            <p>{entry.story}</p>
+            <a className="doc-link" href={mdUrl(entry)} target="_blank" rel="noreferrer">
+              站内原文 · MD <ArrowUpRight size={14} />
+            </a>
+          </div>
+        )}
       </div>
       <div className="byline">
         <span data-cat={entry.category} className="tag">
@@ -224,13 +293,14 @@ function Details({
   const [manual, setManual] = useState(false)
   const [both, setBoth] = useState(false)
   const index = pool.indexOf(entry)
+  const shareUrl = 'https://nc.moonzj.com/#archive/' + number(entry)
   const author = owner(entry)
   const options = templatePaths(entry, both)
   const extras = supplements.filter((s) => s.id === entry.id)
   const siblings = archive.filter((other) => other.name === entry.name && other.id !== entry.id)
   async function copy() {
     try {
-      await navigator.clipboard.writeText(location.href)
+      await navigator.clipboard.writeText(shareUrl)
       setCopied(true)
     } catch {
       setManual(true)
@@ -335,7 +405,6 @@ function Details({
           ))}
         </div>
       )}
-      <p className="caution">站内 MD 收录核对时的原文。上游原文与版本记录在 GitHub 打开。</p>
       <div className="detail-actions">
         <a className="solid" href={sourceUrl(entry)} target="_blank" rel="noreferrer">
           上游原文 <ExternalLink size={16} />
@@ -375,7 +444,7 @@ function Details({
           autoFocus
           aria-label="档案链接"
           onFocus={(e) => e.target.select()}
-          value={location.href}
+          value={shareUrl}
         />
       )}
       {pool.length > 1 && (
@@ -425,6 +494,7 @@ export default function App() {
         select('全部')
         window.scrollTo(0, 0)
       }
+      if (location.hash === '#elements') history.replaceState(history.state, '', '#zjt')
       setRoute(next)
     }
     function shortcuts(e: KeyboardEvent) {
@@ -440,6 +510,7 @@ export default function App() {
         input.current.focus()
       }
     }
+    if (location.hash === '#elements') navigate()
     window.addEventListener('hashchange', navigate)
     window.addEventListener('keydown', shortcuts)
     return () => {
@@ -486,7 +557,11 @@ export default function App() {
   return (
     <>
       <Header page={page} count={saved.length} />
-      {page === 'tree' ? (
+      {page === 'adopters' ? (
+        <Adopters />
+      ) : page === 'zjt' ? (
+        <Elements />
+      ) : page === 'tree' ? (
         <Tree open={open} />
       ) : page === 'community' ? (
         <Community />
@@ -500,7 +575,7 @@ export default function App() {
             <div className="intro">
               <span className="eyebrow">MY COLLECTION</span>
               <h1>我的收藏</h1>
-              <p>共 {saved.length} 份档案，收藏仅保存在当前浏览器。</p>
+              <p>共 {saved.length} 份档案</p>
             </div>
           ) : (
             <Hero
@@ -571,7 +646,7 @@ export default function App() {
                 </div>
               </div>
             </div>
-            {temporary && <p role="status">浏览器无法保存收藏，本次浏览期间仍然有效。</p>}
+            {temporary && <p role="status">当前浏览器无法保存收藏</p>}
             {(category !== '全部' || query) && results.length > 0 && (
               <div className="filter-info" role="status">
                 <span>找到 {results.length} 份档案</span>

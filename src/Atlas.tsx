@@ -5,7 +5,6 @@ import {
   BookOpen,
   Copy,
   Check,
-  CodeXml,
   Wrench,
   Telescope,
   Orbit,
@@ -20,11 +19,12 @@ export function Specimen({ entry }: { entry: Entry }) {
   return <Plate index={entry.id - 1} />
 }
 
-function Plate({ index: i, instruments = false }: { index: number; instruments?: boolean }) {
+export function Plate({ index: i, instruments = false }: { index: number; instruments?: boolean }) {
   return (
     <span className="specimen" aria-hidden data-plate-id={instruments ? undefined : i + 1}>
       <img
         alt=""
+        loading={import.meta.env.SSR && (instruments || i >= 9) ? 'lazy' : 'eager'}
         src={instruments ? '/instruments.webp' : '/plate-' + (1 + Math.floor(i / 9)) + '.webp'}
         style={{
           left: -(i % 3) * 100 + '%',
@@ -66,7 +66,7 @@ export function Tree({ open }: Explore) {
   return (
     <main className="wrap subpage">
       <Intro doc="families" kicker="FAMILY TREE" title="协议家族树">
-        沿着底本和创作思路查看各个分支。同一支的条目可能由不同作者独立起草，连线只表示归类。
+        沿着底本和创作思路查看各个分支。
       </Intro>
       <div className="tree">
         <div className="families" aria-label="选择家族">
@@ -107,11 +107,11 @@ export function Tree({ open }: Explore) {
   )
 }
 
-export function Timeline({ open }: Explore) {
+export function Timeline({ open }: Partial<Explore>) {
   return (
     <main className="wrap subpage">
       <Intro doc="timeline" kicker="CHRONOLOGY" title="事件时间线">
-        从一则公告到一系列社区回应。仓库按 GitHub 创建日（UTC）记录，正文以收录时的版本为准。
+        从一则公告到一系列社区回应。按仓库创建日（UTC）排列。
       </Intro>
       <section className="history">
         <h2>
@@ -126,10 +126,12 @@ export function Timeline({ open }: Explore) {
               <div className="references">
                 {event.ids?.map((id) => {
                   const e = archive.find((item) => item.id === id)!
-                  return (
+                  return open ? (
                     <button key={id} onClick={() => open(e)}>
                       {e.name} · {owner(e)} <ArrowUpRight size={14} />
                     </button>
+                  ) : (
+                    <a key={id} href={'#archive/' + number(e)}>{e.name} · {owner(e)}</a>
                   )
                 })}
                 {event.url && (
@@ -149,7 +151,6 @@ export function Timeline({ open }: Explore) {
 const icons: Record<string, LucideIcon> = {
   'mitnc-radar': Telescope,
   noants: BookOpen,
-  'mit-minus': CodeXml,
   'mitnc-world-3d': Orbit,
   'no-claude-patch': Wrench,
   'awesome-mitnc': BookOpen,
@@ -158,7 +159,7 @@ export function Community() {
   return (
     <main className="wrap subpage">
       <Intro doc="components" kicker="COMMUNITY" title="社区周边">
-        站内说明包含用途、源码位置和相关协议。也可以直接打开项目网站或 GitHub 仓库。
+        用途、源码位置与关联协议。
       </Intro>
       {['工具与组件', '社区项目与创作'].map((kind) => (
         <section key={kind}>
@@ -184,6 +185,7 @@ export function Community() {
                     {!Icon && <Plate index={index} instruments />}
                     <h3>{r.title}</h3>
                     <p>{r.description}</p>
+                    {r.slug === 'mitnc-pulse' && <a className="doc-link" href="#adopters">逛采用者图鉴 <ArrowRight size={15} /></a>}
                     <div className="resource-links">
                       <a
                         href={'/md/components/' + r.slug + '.md'}
@@ -209,6 +211,7 @@ export function Community() {
 }
 
 const guideFiles = [
+  ['MITNC 采用仓库', '/mitnc.json', '查仓库、所有者、原协议、核对时间与提交'],
   ['阅读路线', '/llms.txt', '从这里开始，按需读取各份资料'],
   ['协议与模板', '/md/index.md', '按作者、档案编号和版本查原文'],
   ['家族树', '/md/families.md', '比较同一底本衍生的不同条款'],
@@ -218,9 +221,9 @@ const guideFiles = [
   ['全文合集', '/llms-full.txt', '一次读取全部 Markdown，适合批量索引'],
 ]
 
-export function AgentGuide({ open }: Explore) {
+export function AgentGuide({ open }: Partial<Explore>) {
   const [status, setStatus] = useState('')
-  const example = `请从 ${location.origin}/llms.txt 查找所有名为 AGPLNC 的协议。逐份核对原文，比较独立开发者能否用 Claude 处理代码。按仓库和版本列出结论、对应条款和站内原文链接。`
+  const example = '请从 https://nc.moonzj.com/llms.txt 查找所有名为 AGPLNC 的协议。逐份核对原文，比较独立开发者能否用 Claude 处理代码。按仓库和版本列出结论、对应条款和站内原文链接。'
   async function copyExample() {
     try {
       await navigator.clipboard.writeText(example)
@@ -234,27 +237,31 @@ export function AgentGuide({ open }: Explore) {
       <div className="intro">
         <span className="eyebrow">AGENT GUIDE</span>
         <h1>Agent 文档</h1>
-        <p>只要能访问本站，Agent 就能读取协议原文、组件说明和时间线，无需运行 JavaScript 或连接 GitHub。</p>
+        <p>协议原文、组件说明和时间线均可由 Agent 直接读取。</p>
       </div>
       <div className="agent-guide">
         <section>
           <h2>让 Agent 比较同名协议</h2>
           <div className="agent-example">
             <p>{example}</p>
-            <button className="solid" onClick={copyExample} onBlur={() => setStatus('')} aria-live="polite">
-              {status === '已复制' ? <Check size={16} /> : <Copy size={16} />}
-              {status || '复制示例'}
-            </button>
+            {open && (
+              <button className="solid" onClick={copyExample} onBlur={() => setStatus('')} aria-live="polite">
+                {status === '已复制' ? <Check size={16} /> : <Copy size={16} />}
+                {status || '复制查阅指令'}
+              </button>
+            )}
           </div>
-          <p>示例使用当前站点地址。若 Agent 在另一台设备上运行，请换成它能访问的地址。</p>
+          <p>同名协议要按仓库和版本区分。</p>
           <h2>对照原文</h2>
           <p>这几份协议都叫 AGPLNC，给独立开发者的权限却不同。打开档案，看看作者如何界定使用范围。</p>
           <div className="agent-entries">
-            {archive.filter((e) => e.name === 'AGPLNC').map((e) => (
+            {archive.filter((e) => e.name === 'AGPLNC').map((e) => open ? (
               <button key={e.id} onClick={() => open(e)}>
                 <Specimen entry={e} />
                 {owner(e)}
               </button>
+            ) : (
+              <a key={e.id} href={'#archive/' + number(e)}><Specimen entry={e} />{owner(e)}</a>
             ))}
           </div>
         </section>
@@ -267,7 +274,6 @@ export function AgentGuide({ open }: Explore) {
               <small>{description}</small>
             </a>
           ))}
-          <p>引用时请保留仓库、提交和文件路径。能访问外网时，可沿档案中的「上游原文」核对固定版本。</p>
         </section>
       </div>
     </main>
@@ -288,19 +294,15 @@ export function About() {
       </p>
       <h3>这些标本从哪里来？</h3>
       <p>
-        本期按上游仓库和文本区分档案。相同简称可能对应不同作者，成套模板则合并展示。创作者按 GitHub
-        仓库所有者去重，日期取仓库创建日（UTC）。插画由 AI 生成，作为图鉴的识别标记。
+        按上游仓库和文本区分档案，创作者按 GitHub 所有者去重，日期取仓库创建日（UTC）。插画由 AI 生成。
       </p>
       <h3>NC 代表什么？</h3>
       <p>
-        这里的 NC 指 No Claude。我们也收录明确排除 Anthropic
-        的许可和附加声明。社区变体不改变原始协议的授权。针对特定主体的限制不符合开放源代码定义第 5
-        条。中文解读仅供查阅，实际使用请核对原文。
+        这里的 NC 指 No Claude，也收录明确排除 Anthropic 的许可和附加声明。针对特定主体的限制不符合开放源代码定义第 5 条。
       </p>
       <h3>Agent 如何读取？</h3>
       <p>
-        从本站的 llms.txt 开始，按需读取协议、组件说明和时间线。站内资料无需运行
-        JavaScript，原文链接保留了核对时的仓库、提交和文件路径。
+        从本站的 llms.txt 开始，按需读取协议、组件说明和时间线。
       </p>
       <div className="references">
         <a href="/md/catalog.json" target="_blank" rel="noreferrer">

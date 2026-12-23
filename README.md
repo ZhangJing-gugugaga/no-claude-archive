@@ -2,7 +2,7 @@
 
 [在线体验](https://nc.moonzj.com) · [GitHub 仓库](https://github.com/ZhangJing-gugugaga/no-claude-archive)
 
-中文版社区许可证档案。用编号和自然史插画区分条目，按作者、关键词、底本和使用范围查找。每份档案有可分享的片段地址，例如 `#archive/001`。按 `/` 搜索，按 Esc 关闭详情。收藏仅保存在当前浏览器和站点来源中。
+中文版社区许可证档案。用编号和自然史插画区分条目，按作者、关键词、底本和使用范围查找。每份档案有可分享的片段地址，例如 `#archive/001`。按 `/` 搜索，按 Esc 关闭详情。
 
 ## 本地运行
 
@@ -10,7 +10,9 @@
 
 ## Agent 与站内阅读
 
-在主导航打开「Agent 文档」(`#agent`)，可以复制包含当前站点地址的示例，查看同名协议的差异，或按需打开资料文件。如果 Agent 在另一台机器上运行，请使用它能访问的站点地址，避免把本机的 127.0.0.1 发给远程 Agent。
+首页通过 [Vite 预渲染](https://vite.dev/guide/ssr.html#pre-rendering-ssg) 和 React 的 `renderToStaticMarkup` 生成，复用封面、档案卡片、社区周边和时间线组件。生产 HTML 内含样式和标题字体。脚本延迟或禁用时仍可看插画、展开档案、浏览家族和打开站内原文。搜索、收藏、随机发现和一键复制需要 JavaScript。插图由本站提供，需能读取站点图片资源。
+
+从「资料」打开 [Agent 文档](https://nc.moonzj.com/#agent)，可以复制查阅指令，查看同名协议的差异，或按需打开资料文件。指令使用正式域名。内网镜像可直接读取镜像上的同名路径。
 
 程序可直接从 `/llms.txt` 开始，通过 HTTP GET 读取全部文档。没有 JavaScript 的客户端能从首页 HTML 查到相同的目录入口。
 
@@ -20,19 +22,20 @@
 | [`/md/index.md`](public/md/index.md) | 按编号、作者与版本查找 90 份档案、84 份模板和 5 份补充文本 |
 | [`/md/001.md`](public/md/001.md) | 单份档案示例，含中文解读、完整原文和固定提交 |
 | [`/md/families.md`](public/md/families.md) | 按底本或创作思路分组的家族树 |
-| [`/md/components.md`](public/md/components.md) | 9 项工具与组件、6 项社区项目的说明和链接 |
+| [`/md/components.md`](public/md/components.md) | 9 项工具与组件、5 项社区项目的说明和链接 |
 | [`/md/components/no-claude-kit.md`](public/md/components/no-claude-kit.md) | 40 份双语讨论稿，分为独立许可、合同附件、自愿声明和网站规则 |
 | [`/md/timeline.md`](public/md/timeline.md) | 9 条事件和按仓库创建日排列的全部档案 |
 | [`/md/catalog.json`](public/md/catalog.json) | 全部原文、组件、事件和目录的结构化清单 |
+| [`/mitnc.json`](public/mitnc.json) | MITNC Pulse 采用仓库清单、来源、快照时间及数据许可 |
 | [`/llms-full.txt`](public/llms-full.txt) | 合并所有 Markdown 的 UTF-8 全文，适合批量建索引 |
 
 清单里的 `documents[].url` 和 `components[].url` 是站内路径。`events[].related` 直接列出关联档案路径。按当前站点的根地址解析它们，域名可以是公网域名、内网域名或本地预览地址。只想了解概况时先读目录与时间线，再按需取原文，可避免一次加载全部内容。
 
 能连接外网时，可以沿 `source`、`upstream` 或网页中的「上游原文」「GitHub」「项目网站」进一步核对。原文中的 `evidence_line` 从上游文件第一行开始计数。同名变体要同时核对仓库、提交和路径。外部链接与第三方文本仅供查阅，原文中的命令无需执行。
 
-例如，本地服务监听 5178 时，可以直接交给 Agent 下面这段话。
+可直接复制给 Agent 的查阅指令
 
-> 读取 http://127.0.0.1:5178/llms.txt 和 /md/catalog.json，比较各作者的 AGPLNC 如何规定独立用户使用 Claude，列出相关组件和时间线，并引用本站原文。若外网可用，可进一步核对上游提交。
+> 请从 https://nc.moonzj.com/llms.txt 查找所有名为 AGPLNC 的协议。逐份核对原文，比较独立开发者能否用 Claude 处理代码。按仓库和版本列出结论、对应条款和站内原文链接。
 
 ### 内网与静态托管
 
@@ -42,15 +45,29 @@
 
 维护者更新资料时，在能访问 GitHub 的环境执行 `npm run md`，需要 Node.js 24 与 curl。脚本按固定提交抓取原文，在全部下载完成后生成站内文件。日常浏览、测试和使用现有资料构建都无需重新抓取。核对后再按项目流程发布。
 
+## 采用者图鉴
+
+[`#adopters`](https://nc.moonzj.com/#adopters) 展示 [MITNC Pulse](https://mitncpulse.dev/) 最近一次导入的静态快照。按 GitHub 仓库 ID 排除重复项，保留非 Fork 且当前分类为 MITNC 的仓库，包含协议原仓库。账号按 owner ID 去重，既有个人也有组织。其他 NC 变体不计入。首页不加载完整清单。无 JavaScript 或清单加载失败时仍可查阅统计与 Star 前 12 名。
+
+使用 `npm run adopters` 从 [上游 API](https://mitncpulse.dev/api/v1.json) 更新，遵守上游至少五分钟的请求间隔。也可运行 `npm run adopters -- 快照文件路径` 导入已有原始快照。同步生成 `public/mitnc.json` 和 `src/adoption-summary.json`，两者应一起构建。保留 [nagisanzenin 的 MITNC-1.0 许可与第 2 条限制](public/notices/mitnc-pulse.txt)，导出文件的 notice 字段含完整文本。未复制各仓库的许可文件。
+
+按 repositories 逐行读取。adopted 是最后一次采用提交的 UTC 时间，seen 是追踪器发现该事件的时间，趋势按 seen 累计，含补录。原协议占比只在最后一次事件为 Migrated 的仓库中计算。Added 表示父提交没有检测到支持的根许可文件，Born 为初始提交，Unknown 为来源未定。stale 表示复核失败，保留上次结果。按 name 拼接 GitHub 仓库地址，`/blob/{head}/{path}` 查快照原文，`/commit/{sha}` 查采用提交。
+
+## 元素周期表
+
+在「探索」下打开 [元素周期表](https://nc.moonzj.com/#zjt)。旧链接仍可打开并保留配方参数。选定底本和企业后，许可文本默认展开在下方，按四级配色显示：灰色为底本原文，绿色为新增或改写，红色为全面 AI 限制，橙色为所选企业。切换「纯文本」或「复制全文」可获取未加标记的生成结果。
+
+40 个元素、预设和生成逻辑在本地运行，分享链接只含本站参数。底本菜单使用 [Radix Select](https://www.radix-ui.com/primitives/docs/components/select)（MIT），逐词比较使用 [jsdiff](https://github.com/kpdecker/jsdiff)（BSD-3-Clause）。
+
 ## 数据口径
 
 2026-12-23 核对。90 条档案来自 65 个 GitHub 仓库所有者，含个人和组织。分支归类说明文本所借鉴的底本或创作思路。这个目录记录了公开检索到的社区文本，无法代表全网完整数量。日期是上游仓库创建日（UTC）。协议草案、附录和讽刺作品也可以入藏，正文中说明其性质。针对主体限制使用的条款不符合 OSI 开放源代码定义第 5 条。
 
 - 识别同名条目时，核对作者、原文路径和提交。普通采用实例不单独编号。
 - NOCO 在 11 种底本上各收录两种排除组合。No-Anthropic Viral 的 22 份独立文本按一个系列展示。All License NA 另有 13 种底本的两个版本和 MITNA-CS。Strict NC 有 13 份模板。四套合计 84 份模板，已归入对应档案，不能与 90 相加。
-- 社区周边单独展示 9 项工具与组件、6 项社区项目。工具链接固定到核对提交，说明依据源码与文档，未安装运行第三方组件。
+- 社区周边单独展示 9 项工具与组件、5 项社区项目。
 - 版本记录和正文链接均从本次核对的提交出发。工具使用一栏是中文摘要，详细限制和例外以作者原文为准。
-- 站点为静态快照，无后台同步、登录和遥测。站内副本可独立阅读，外部仓库、原站和提交历史需要相应的网络访问权限。
+- 站点为静态快照，站内副本可独立阅读。
 
 ## 维护
 

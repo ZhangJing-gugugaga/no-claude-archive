@@ -20,7 +20,6 @@
 
 - [MITNC Radar](/md/components/mitnc-radar.md) · 项目追踪 · 按根目录授权、子目录文件和徽章查看 MITNC 的采用记录。
 - [NoAnts](/md/components/noants.md) · 条款对比 · 把多份 No Claude 文本放进一张表，逐项比较工具使用和例外。
-- [MIT Minus](/md/components/mit-minus.md) · 生成工具 · 从一张像元素周期表的名单开始，选择想要排除的公司。
 - [MITNC World 3D](/md/components/mitnc-world-3d.md) · 社区创作 · 看看开发者怎样把 GitHub 上的采用活动搬进中世纪战场。
 - [No Claude Patch](/md/components/no-claude-patch.md) · 配套工具 · 了解仓库提示、工具权限和许可证各自能起什么作用。
 - [Awesome MITNC](/md/components/awesome-mitnc.md) · 项目名单 · 按项目浏览 MITNC 的采用实例和维护者整理的资料。

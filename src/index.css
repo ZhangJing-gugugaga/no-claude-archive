@@ -1,5 +1,11 @@
-@import '@fontsource/anton/latin-400.css';
 @import '@fontsource/ibm-plex-mono/latin-500.css';
+@import './explore.css';
+@font-face {
+  font-family: Anton;
+  font-weight: 400;
+  font-display: swap;
+  src: url('@fontsource/anton/files/anton-latin-400-normal.woff2?inline') format('woff2');
+}
 @font-face {
   font-family: Inter;
   font-style: normal;
@@ -144,17 +150,58 @@ nav {
   font-size: 15px;
   font-weight: 550;
 }
-nav a {
+nav > a, nav summary {
   display: grid;
   place-items: center;
   position: relative;
   color: #54534d;
 }
-nav a[aria-current] {
+nav details {
+  position: relative;
+}
+nav summary {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  list-style: none;
+}
+nav summary::-webkit-details-marker {
+  display: none;
+}
+nav summary:focus-visible {
+  outline: 2px solid var(--red);
+}
+nav details[open] svg {
+  transform: rotate(180deg);
+}
+.nav-menu {
+  position: absolute;
+  top: calc(100% - 4px);
+  z-index: 6;
+  min-width: 146px;
+  left: -20px;
+  background: var(--card);
+  border-radius: 10px;
+  padding: 7px;
+  box-shadow: 0 10px 28px #36291721;
+}
+.nav-menu a {
+  display: block;
+  padding: 11px 14px;
+  font-size: 14px;
+  border-radius: 6px;
+}
+.nav-menu a:is(:hover, [aria-current]) {
+  background: #f5efe4;
+  color: var(--red);
+}
+nav a[aria-current], nav summary[data-active='true'] {
   font-weight: 700;
   color: var(--ink);
 }
-nav a[aria-current]:after {
+nav > a[aria-current]:after, nav summary[data-active='true']:after {
   content: '';
   height: 3px;
   background: var(--red);
@@ -717,6 +764,44 @@ footer span {
 .subpage {
   min-height: 76vh;
 }
+.print-edition {
+  padding-bottom: 48px;
+}
+.print-edition > div[id] {
+  display: none;
+  scroll-margin-top: 110px;
+}
+.print-edition > div[id]:target,
+.print-edition > #elements:target + #zjt {
+  display: block;
+}
+.print-edition > :target ~ main,
+.print-edition .card:not(:target) .print-detail {
+  display: none;
+}
+.print-edition .card {
+  scroll-margin-top: 22px;
+}
+.print-edition .card:target .open-card:after {
+  content: none;
+}
+.print-edition #tree summary {
+  cursor: pointer;
+  padding: 12px 0;
+  font-weight: 650;
+}
+.print-edition .subtle {
+  display: inline-flex;
+  align-items: center;
+}
+.print-edition .toolbar {
+  flex-direction: row;
+  align-items: center;
+  min-height: 84px;
+}
+.print-edition .toolbar p {
+  display: none;
+}
 .agent-guide {
   display: grid;
   grid-template-columns: 1.1fr 1fr;
@@ -754,7 +839,9 @@ footer span {
   gap: 12px;
   margin-top: 20px;
 }
-.agent-entries button {
+.agent-entries :is(button, a) {
+  display: flex;
+  align-items: center;
   flex-direction: column;
   font-size: 13px;
 }
@@ -1113,9 +1200,22 @@ dd a {
   color: #393831;
   margin-top: 18px;
 }
-.caution {
-  font-size: 12px;
-  margin-top: 10px;
+.note {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 15px;
+  height: 15px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  font: 700 10px/1 var(--mono);
+  color: var(--muted);
+  cursor: help;
+  vertical-align: 1px;
+}
+.note:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 2px;
 }
 .detail-actions,
 .stepper,
@@ -1280,6 +1380,15 @@ dd a {
   }
 }
 @media (max-width: 920px) {
+  .print-edition .toolbar {
+    min-height: 121px;
+  }
+  .print-edition .toolbar p {
+    display: block;
+    font-size: 13px;
+    margin-top: 8px;
+    color: var(--muted);
+  }
   .categories {
     gap: 6px;
   }
@@ -1497,8 +1606,15 @@ dd a {
   }
 }
 @media (max-width: 580px) {
-  nav a {
+  .print-edition .toolbar {
+    min-height: 113px;
+  }
+  nav > a, nav summary {
     font-size: clamp(12px, 3.55vw, 14px);
+  }
+  .nav-menu {
+    left: auto;
+    right: 0;
   }
   .detail-actions {
     flex-wrap: wrap;
@@ -1763,6 +1879,21 @@ dd a {
   .close {
     right: 6px;
     top: 6px;
+  }
+}
+@keyframes page-turn {
+  from { translate: 0 8px; }
+  to { translate: 0 0; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .sheet, .subpage .intro, .print-detail, .nav-menu {
+    animation: page-turn 220ms ease-out;
+  }
+  .stamp {
+    transition: transform 320ms ease-out;
+  }
+  .hero:hover .stamp {
+    transform: rotate(-6deg);
   }
 }
 @media (prefers-reduced-motion: reduce) {
