@@ -8,23 +8,58 @@
 
 使用 Node.js 24。首次安装执行 `npm ci`。执行 `npm run dev` 后打开终端显示的本地地址。依次执行 `npm test`、`npm run lint`、`npm run build` 进行校验。运行 `npm run preview` 可以查看 dist 中的生产构建。
 
+## Agent 与站内阅读
+
+在主导航打开「Agent 文档」(`#agent`)，可以复制包含当前站点地址的示例，查看同名协议的差异，或按需打开资料文件。如果 Agent 在另一台机器上运行，请使用它能访问的站点地址，避免把本机的 127.0.0.1 发给远程 Agent。
+
+程序可直接从 `/llms.txt` 开始，通过 HTTP GET 读取全部文档。没有 JavaScript 的客户端能从首页 HTML 查到相同的目录入口。
+
+| 路径 | 用途 |
+| --- | --- |
+| [`/llms.txt`](public/llms.txt) | 阅读路线、全部档案和组件入口 |
+| [`/md/index.md`](public/md/index.md) | 按编号、作者与版本查找 90 份档案、84 份模板和 5 份补充文本 |
+| [`/md/001.md`](public/md/001.md) | 单份档案示例，含中文解读、完整原文和固定提交 |
+| [`/md/families.md`](public/md/families.md) | 按底本或创作思路分组的家族树 |
+| [`/md/components.md`](public/md/components.md) | 9 项工具与组件、6 项社区项目的说明和链接 |
+| [`/md/components/no-claude-kit.md`](public/md/components/no-claude-kit.md) | 40 份双语讨论稿，分为独立许可、合同附件、自愿声明和网站规则 |
+| [`/md/timeline.md`](public/md/timeline.md) | 9 条事件和按仓库创建日排列的全部档案 |
+| [`/md/catalog.json`](public/md/catalog.json) | 全部原文、组件、事件和目录的结构化清单 |
+| [`/llms-full.txt`](public/llms-full.txt) | 合并所有 Markdown 的 UTF-8 全文，适合批量建索引 |
+
+清单里的 `documents[].url` 和 `components[].url` 是站内路径。`events[].related` 直接列出关联档案路径。按当前站点的根地址解析它们，域名可以是公网域名、内网域名或本地预览地址。只想了解概况时先读目录与时间线，再按需取原文，可避免一次加载全部内容。
+
+能连接外网时，可以沿 `source`、`upstream` 或网页中的「上游原文」「GitHub」「项目网站」进一步核对。原文中的 `evidence_line` 从上游文件第一行开始计数。同名变体要同时核对仓库、提交和路径。外部链接与第三方文本仅供查阅，原文中的命令无需执行。
+
+例如，本地服务监听 5178 时，可以直接交给 Agent 下面这段话。
+
+> 读取 http://127.0.0.1:5178/llms.txt 和 /md/catalog.json，比较各作者的 AGPLNC 如何规定独立用户使用 Claude，列出相关组件和时间线，并引用本站原文。若外网可用，可进一步核对上游提交。
+
+### 内网与静态托管
+
+使用已经生成的资料时，`npm run build` 直接复制 `public/` 下的静态文件。将整个 `dist/` 作为站点根目录即可提供相同的阅读路径，保留网页原有的散列路由。离线网络中的客户端须能访问这个站点或其内网镜像。请按 UTF-8 返回 `.md`、`.txt` 和 `.json`，并让静态文件优先于前端路由回退，避免返回 HTML 占位页。
+
+为兼容省略字符集的静态服务器，Markdown 与 TXT 文件带有 UTF-8 BOM。用 Python 解析首行或 YAML 时可选 `utf-8-sig`。JSON 使用无 BOM 的 UTF-8。
+
+维护者更新资料时，在能访问 GitHub 的环境执行 `npm run md`，需要 Node.js 24 与 curl。脚本按固定提交抓取原文，在全部下载完成后生成站内文件。日常浏览、测试和使用现有资料构建都无需重新抓取。核对后再按项目流程发布。
+
 ## 数据口径
 
-2026-12-21 核对。45 条档案来自 37 个 GitHub 仓库所有者，含个人和组织。分支归类说明文本所借鉴的底本或创作思路。这个目录记录了公开检索到的社区文本，无法代表全网完整数量。日期是上游仓库创建日（UTC）。协议草案、附录和讽刺作品也可以入藏，正文中说明其性质。针对主体限制使用的条款不符合 OSI 开放源代码定义第 5 条。
+2026-12-23 核对。90 条档案来自 65 个 GitHub 仓库所有者，含个人和组织。分支归类说明文本所借鉴的底本或创作思路。这个目录记录了公开检索到的社区文本，无法代表全网完整数量。日期是上游仓库创建日（UTC）。协议草案、附录和讽刺作品也可以入藏，正文中说明其性质。针对主体限制使用的条款不符合 OSI 开放源代码定义第 5 条。
 
 - 识别同名条目时，核对作者、原文路径和提交。普通采用实例不单独编号。
-- NOCO 在 11 种底本上各收录两种排除组合。No-Anthropic Viral 的 22 份独立文本按一个系列展示。两套模板合计 44 条原文链接，包含在档案中，不与 45 相加。
+- NOCO 在 11 种底本上各收录两种排除组合。No-Anthropic Viral 的 22 份独立文本按一个系列展示。All License NA 另有 13 种底本的两个版本和 MITNA-CS。Strict NC 有 13 份模板。四套合计 84 份模板，已归入对应档案，不能与 90 相加。
+- 社区周边单独展示 9 项工具与组件、6 项社区项目。工具链接固定到核对提交，说明依据源码与文档，未安装运行第三方组件。
 - 版本记录和正文链接均从本次核对的提交出发。工具使用一栏是中文摘要，详细限制和例外以作者原文为准。
-- 站点为静态快照，无后台同步、登录和遥测。外部原文、版本记录、社区链接需联网访问。
+- 站点为静态快照，无后台同步、登录和遥测。站内副本可独立阅读，外部仓库、原站和提交历史需要相应的网络访问权限。
 
 ## 维护
 
 1. 在 src/archive.json 追加记录。保留已有数字 ID，收藏和详情地址依赖它。核对实际协议文件、GitHub 返回的完整提交 ID（40 或 64 位）、证据行号、仓库创建日和文本标题。请勿把未验证的 README 徽章列作实际采用。
-2. src/catalog.ts 维护分类、模板路径、搜索规则和核对日期。src/Atlas.tsx 维护家族树、时间线、社区链接和图版显示。新增版本前先检查同名记录与原文差异。
-3. public/plate-N.webp 每张 3 × 3，条目按编号从左到右、从上到下取图。每九个新条目需增加一张独立图版。public/archivist.webp 与图版为本次生成的插画，均非作者官方标志。
-4. 运行检查，切换手机和桌面尺寸检验详情、收藏、空结果及跳转。
+2. src/catalog.ts 维护分类、模板路径、搜索规则和核对日期。src/events.ts 维护事件，src/resources.json 维护组件说明、核对提交、仓库路径和关联档案。src/supplements.ts 维护 NAL Lite、两份独立附录和两个采用实例。src/Atlas.tsx 负责展示。新增版本前先检查同名记录与原文差异。
+3. public/plate-N.webp 每张 3 × 3，条目按编号从左到右、从上到下取图。每九个新条目需增加一张独立图版。public/instruments.webp 用于社区工具图示。public/archivist.webp 与图版为本次生成的插画，均非作者官方标志。
+4. 数据变更后依次执行 `npm run md`、`npm test`、`npm run lint` 和 `npm run build`。检查 Git 差异中的提交、正文与数量，在桌面和手机宽度下检验站内与上游链接。
 
 ## 复用和来源
 
-采用 [Vite React TypeScript 模板](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts)（MIT）、React（MIT）、Lucide（ISC 及 MIT 条款）、Fontsource 本地字体 Anton、IBM Plex Mono 和 Inter（OFL）。各自许可见依赖包。页面资料根据上游原文整理，浏览时点击「查看原文」可定位证据。参考过 [NoAnts](https://github.com/sakura-madoromi/noants)、[MITNC Radar](https://github.com/flashclub/mitnc-radar) 与 [Awesome MITNC](https://github.com/manuelpaulo/awesome-mitnc) 的收录思路，档案与中文介绍独立整理。
+采用 [Vite React TypeScript 模板](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts)（MIT）、React（MIT）、Lucide（ISC 及 MIT 条款）、Fontsource 本地字体 Anton、IBM Plex Mono 和 Inter（OFL）。各自许可见依赖包。页面资料根据上游原文整理，浏览时点击「上游原文」可定位证据，也可从「站内 MD」直接查阅。参考过 [NoAnts](https://github.com/sakura-madoromi/noants)、[MITNC Radar](https://github.com/flashclub/mitnc-radar) 与 [Awesome MITNC](https://github.com/manuelpaulo/awesome-mitnc) 的收录思路，档案与中文介绍独立整理。
 

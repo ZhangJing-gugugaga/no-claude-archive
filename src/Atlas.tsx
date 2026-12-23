@@ -3,22 +3,29 @@ import {
   ArrowRight,
   History,
   BookOpen,
+  Copy,
+  Check,
   CodeXml,
   Wrench,
   Telescope,
   Orbit,
   type LucideIcon,
 } from 'lucide-react'
+import { events } from './events'
+import resources from './resources.json'
 import { useState } from 'react'
 import { archive, groupNames, groups, owner, number, repoUrl, type Entry } from './catalog'
 
 export function Specimen({ entry }: { entry: Entry }) {
-  const i = entry.id - 1
+  return <Plate index={entry.id - 1} />
+}
+
+function Plate({ index: i, instruments = false }: { index: number; instruments?: boolean }) {
   return (
-    <span className="specimen" aria-hidden data-plate-id={entry.id}>
+    <span className="specimen" aria-hidden data-plate-id={instruments ? undefined : i + 1}>
       <img
         alt=""
-        src={'/plate-' + (1 + Math.floor(i / 9)) + '.webp'}
+        src={instruments ? '/instruments.webp' : '/plate-' + (1 + Math.floor(i / 9)) + '.webp'}
         style={{
           left: -(i % 3) * 100 + '%',
           top: -Math.floor((i % 9) / 3) * 100 + '%',
@@ -30,12 +37,25 @@ export function Specimen({ entry }: { entry: Entry }) {
 
 type Explore = { open: (entry: Entry) => void }
 
-function Intro({ kicker, title, children }: { kicker: string; title: string; children: string }) {
+function Intro({
+  kicker,
+  title,
+  children,
+  doc,
+}: {
+  kicker: string
+  title: string
+  children: string
+  doc: string
+}) {
   return (
     <div className="intro">
       <span className="eyebrow">{kicker}</span>
       <h1>{title}</h1>
       <p>{children}</p>
+      <a className="doc-link" href={'/md/' + doc + '.md'} target="_blank" rel="noreferrer">
+        {title} · Markdown <ArrowUpRight size={15} />
+      </a>
     </div>
   )
 }
@@ -45,7 +65,7 @@ export function Tree({ open }: Explore) {
   const items = groups[selected] ?? []
   return (
     <main className="wrap subpage">
-      <Intro kicker="FAMILY TREE" title="协议家族树">
+      <Intro doc="families" kicker="FAMILY TREE" title="协议家族树">
         沿着底本和创作思路查看各个分支。同一支的条目可能由不同作者独立起草，连线只表示归类。
       </Intro>
       <div className="tree">
@@ -87,51 +107,10 @@ export function Tree({ open }: Explore) {
   )
 }
 
-const events = [
-  {
-    date: '12.18',
-    title: '一份研究访问政策引起讨论',
-    body: 'Anthropic 公布针对 AI 研究的新防护措施。后来，MITNC 等项目的作者在发布说明里引用了这份公告。',
-    url: 'https://www.anthropic.com/news/expanding-safeguards-ai-research',
-    link: 'Anthropic 原文',
-  },
-  {
-    date: '12.19',
-    title: 'MIT 多了一句「除了 Anthropic」',
-    body: 'The Shop 创建 MITNC 仓库，在宽松的授权文字中加入针对特定主体的例外。当天，Hacker News 上出现了一场关于这份协议的讨论。',
-    ids: [1],
-    url: 'https://news.ycombinator.com/item?id=50966598',
-    link: 'Hacker News 讨论',
-  },
-  {
-    date: '12.19',
-    title: '从单一例外到可组合的模板',
-    body: 'NOCO 将同一个问题放进不同的许可证里。只排除一家，还是把 OpenAI 一起加入名单？VNAC 则把注意力放到了作品后续的分发上。',
-    ids: [34, 15],
-  },
-  {
-    date: '12.20',
-    title: '同名协议走向不同的规则',
-    body: '三位维护者分别创建了名为 AGPLNC 的仓库。有人仍给个人保留选工具的自由，有人连通过 Claude 处理材料也明确禁止。',
-    ids: [5, 18, 20],
-  },
-  {
-    date: '12.20',
-    title: '木兰、模型，还有一句玩笑',
-    body: '双语的木兰公共许可证改写、模型条款和自称讽刺的作品先后出现在 GitHub。相似的名字下面，作者希望保护的对象并不相同。',
-    ids: [21, 11, 12, 17],
-  },
-  {
-    date: '12.21',
-    title: '当 NC 也表示非商业性使用',
-    body: 'BY-NC-SA-NCA 仓库出现了中英双语条文。同一份协议把非商业性使用和排除 Claude 分开写明。',
-    ids: [31],
-  },
-]
 export function Timeline({ open }: Explore) {
   return (
     <main className="wrap subpage">
-      <Intro kicker="CHRONOLOGY" title="事件时间线">
+      <Intro doc="timeline" kicker="CHRONOLOGY" title="事件时间线">
         从一则公告到一系列社区回应。仓库按 GitHub 创建日（UTC）记录，正文以收录时的版本为准。
       </Intro>
       <section className="history">
@@ -167,68 +146,129 @@ export function Timeline({ open }: Explore) {
   )
 }
 
-const links: [LucideIcon, string, string, string, string][] = [
-  [
-    Telescope,
-    'MITNC Radar',
-    '项目追踪',
-    '按根目录授权、子目录文件和徽章查看 MITNC 的采用记录。',
-    'https://flashclub.github.io/mitnc-radar/',
-  ],
-  [
-    BookOpen,
-    'NoAnts',
-    '条款对比',
-    '把多份 No Claude 文本放进一张表，逐项比较工具使用和例外。',
-    'https://noants.madoromi.dev/',
-  ],
-  [
-    CodeXml,
-    'MIT Minus',
-    '生成工具',
-    '从一张像元素周期表的名单开始，选择想要排除的公司。',
-    'https://ctannh.github.io/mit-minus/',
-  ],
-  [
-    Orbit,
-    'MITNC World 3D',
-    '社区创作',
-    '看看开发者怎样把 GitHub 上的采用活动搬进中世纪战场。',
-    'https://github.com/stan270/mitnc-world-3d',
-  ],
-  [
-    Wrench,
-    'No Claude Patch',
-    '配套工具',
-    '了解仓库提示、工具权限和许可证各自能起什么作用。',
-    'https://github.com/azusa0612/no-claude-patch',
-  ],
-  [
-    BookOpen,
-    'Awesome MITNC',
-    '项目名单',
-    '按项目浏览 MITNC 的采用实例和维护者整理的资料。',
-    'https://github.com/manuelpaulo/awesome-mitnc',
-  ],
-]
+const icons: Record<string, LucideIcon> = {
+  'mitnc-radar': Telescope,
+  noants: BookOpen,
+  'mit-minus': CodeXml,
+  'mitnc-world-3d': Orbit,
+  'no-claude-patch': Wrench,
+  'awesome-mitnc': BookOpen,
+}
 export function Community() {
   return (
     <main className="wrap subpage">
-      <Intro kicker="COMMUNITY" title="社区周边">
-        从条款对照表到一座虚拟战场，看看社区还做了什么。
+      <Intro doc="components" kicker="COMMUNITY" title="社区周边">
+        站内说明包含用途、源码位置和相关协议。也可以直接打开项目网站或 GitHub 仓库。
       </Intro>
-      <div className="resources">
-        {links.map(([Icon, title, tag, description, url]) => (
-          <a key={title} href={url} target="_blank" rel="noreferrer">
-            <span>
-              <Icon size={21} />
-              {tag}
-              <ArrowUpRight size={18} />
-            </span>
-            <h2>{title}</h2>
-            <p>{description}</p>
-          </a>
-        ))}
+      {['工具与组件', '社区项目与创作'].map((kind) => (
+        <section key={kind}>
+          <h2 className="resource-group">{kind}</h2>
+          <div className={kind === '工具与组件' ? 'resources instruments' : 'resources'}>
+            {resources
+              .filter((r) => r.kind === kind)
+              .map((r, index) => {
+                const Icon = icons[r.slug]
+                const external =
+                  r.site ||
+                  'https://github.com/' +
+                    r.repo +
+                    '/tree/' +
+                    r.commit +
+                    (r.slug === 'no-claude-kit' ? '/kit' : '')
+                return (
+                  <article key={r.slug}>
+                    <span>
+                      {Icon && <Icon size={21} />}
+                      {r.tag}
+                    </span>
+                    {!Icon && <Plate index={index} instruments />}
+                    <h3>{r.title}</h3>
+                    <p>{r.description}</p>
+                    <div className="resource-links">
+                      <a
+                        href={'/md/components/' + r.slug + '.md'}
+                        target="_blank"
+                        rel="noreferrer"
+                        aria-label={r.title + ' 站内说明'}
+                      >
+                        站内说明 · MD <ArrowUpRight size={15} />
+                      </a>
+                      <a href={external} target="_blank" rel="noreferrer" aria-label={r.title + ' 上游项目'}>
+                        {external.startsWith('https://github.com/') ? 'GitHub' : '项目网站'}{' '}
+                        <ArrowUpRight size={15} />
+                      </a>
+                    </div>
+                  </article>
+                )
+              })}
+          </div>
+        </section>
+      ))}
+    </main>
+  )
+}
+
+const guideFiles = [
+  ['阅读路线', '/llms.txt', '从这里开始，按需读取各份资料'],
+  ['协议与模板', '/md/index.md', '按作者、档案编号和版本查原文'],
+  ['家族树', '/md/families.md', '比较同一底本衍生的不同条款'],
+  ['社区周边', '/md/components.md', '查组件用途、源码位置和关联协议'],
+  ['事件时间线', '/md/timeline.md', '区分社区事件与仓库创建日期'],
+  ['结构化清单', '/md/catalog.json', '按字段筛选档案、组件和事件'],
+  ['全文合集', '/llms-full.txt', '一次读取全部 Markdown，适合批量索引'],
+]
+
+export function AgentGuide({ open }: Explore) {
+  const [status, setStatus] = useState('')
+  const example = `请从 ${location.origin}/llms.txt 查找所有名为 AGPLNC 的协议。逐份核对原文，比较独立开发者能否用 Claude 处理代码。按仓库和版本列出结论、对应条款和站内原文链接。`
+  async function copyExample() {
+    try {
+      await navigator.clipboard.writeText(example)
+      setStatus('已复制')
+    } catch {
+      setStatus('请手动选中上方文字复制')
+    }
+  }
+  return (
+    <main className="wrap subpage">
+      <div className="intro">
+        <span className="eyebrow">AGENT GUIDE</span>
+        <h1>Agent 文档</h1>
+        <p>只要能访问本站，Agent 就能读取协议原文、组件说明和时间线，无需运行 JavaScript 或连接 GitHub。</p>
+      </div>
+      <div className="agent-guide">
+        <section>
+          <h2>让 Agent 比较同名协议</h2>
+          <div className="agent-example">
+            <p>{example}</p>
+            <button className="solid" onClick={copyExample} onBlur={() => setStatus('')} aria-live="polite">
+              {status === '已复制' ? <Check size={16} /> : <Copy size={16} />}
+              {status || '复制示例'}
+            </button>
+          </div>
+          <p>示例使用当前站点地址。若 Agent 在另一台设备上运行，请换成它能访问的地址。</p>
+          <h2>对照原文</h2>
+          <p>这几份协议都叫 AGPLNC，给独立开发者的权限却不同。打开档案，看看作者如何界定使用范围。</p>
+          <div className="agent-entries">
+            {archive.filter((e) => e.name === 'AGPLNC').map((e) => (
+              <button key={e.id} onClick={() => open(e)}>
+                <Specimen entry={e} />
+                {owner(e)}
+              </button>
+            ))}
+          </div>
+        </section>
+        <section>
+          <h2>站内资料文件</h2>
+          {guideFiles.map(([label, path, description]) => (
+            <a className="agent-file" key={path} href={path} target="_blank" rel="noreferrer">
+              <strong>{label}</strong>
+              <span>{path} <ArrowUpRight size={14} /></span>
+              <small>{description}</small>
+            </a>
+          ))}
+          <p>引用时请保留仓库、提交和文件路径。能访问外网时，可沿档案中的「上游原文」核对固定版本。</p>
+        </section>
       </div>
     </main>
   )
@@ -257,9 +297,32 @@ export function About() {
         的许可和附加声明。社区变体不改变原始协议的授权。针对特定主体的限制不符合开放源代码定义第 5
         条。中文解读仅供查阅，实际使用请核对原文。
       </p>
+      <h3>Agent 如何读取？</h3>
+      <p>
+        从本站的 llms.txt 开始，按需读取协议、组件说明和时间线。站内资料无需运行
+        JavaScript，原文链接保留了核对时的仓库、提交和文件路径。
+      </p>
       <div className="references">
+        <a href="/md/catalog.json" target="_blank" rel="noreferrer">
+          JSON 清单 <ArrowUpRight size={14} />
+        </a>
         <a href="https://nc.moonzj.com" target="_blank" rel="noreferrer">
           在线图鉴 <ArrowUpRight size={14} />
+        </a>
+        <a href="/md/components.md" target="_blank" rel="noreferrer">
+          组件目录 <ArrowUpRight size={14} />
+        </a>
+        <a href="/md/timeline.md" target="_blank" rel="noreferrer">
+          事件时间线 <ArrowUpRight size={14} />
+        </a>
+        <a href="/md/index.md" target="_blank" rel="noreferrer">
+          MD 索引 <ArrowUpRight size={14} />
+        </a>
+        <a href="/llms.txt" target="_blank" rel="noreferrer">
+          llms.txt <ArrowUpRight size={14} />
+        </a>
+        <a href="/md/families.md" target="_blank" rel="noreferrer">
+          协议家族 <ArrowUpRight size={14} />
         </a>
         <a href="https://github.com/ZhangJing-gugugaga/no-claude-archive" target="_blank" rel="noreferrer">
           GitHub 仓库 <ArrowUpRight size={14} />

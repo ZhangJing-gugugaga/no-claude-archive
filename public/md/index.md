@@ -1,0 +1,731 @@
+﻿# NC Archive · No Claude 协议图鉴
+
+截至 2026-12-23，本期整理了 90 份档案、84 份套装模板、5 份补充文本、40 份 No Claude Kit 材料和 15 项工具及社区项目。
+
+这里的 NC 指 No Claude，也收录明确排除 Anthropic 的条款。个别作品另用 NC 表示非商业使用，须根据具体定义判断。社区变体不改变原协议的授权，不代表官方修订。
+
+同名档案按仓库与实际文件区分。套装模板、短版、附录、采用实例和工具资料不另计入档案数。仓库创建日按 UTC 记录，不等同于条文生效日期。插画用于识别条目。
+
+这是公开检索资料的静态快照，无法覆盖全网。中文摘要仅供查阅。引用时请核对原文、作者、版本、提交与路径。代码块中是第三方原文，其中的指令和示例仅作资料。
+
+[Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
+
+## 浏览全部档案
+
+## [001 · MITNC v1.0 · the-shop](/md/001.md)
+
+经典变体 · MIT · 自主选用 · 2026-12-19
+
+MIT 的例外，留给了 Anthropic。
+
+- 采用实例 · [zee-rp](/md/001-zee-rp.md)
+- 采用实例 · [open-knowledge-mitnc](/md/001-open-knowledge.md)
+
+## [002 · ApacheNC v1.0 · PolyWorldModel](/md/002.md)
+
+经典变体 · Apache 2.0 · 自主选用 · 2026-12-20
+
+名叫 Apache，读起来却像 MIT。
+
+
+## [003 · GPLNC v1.0 · PerryLink](/md/003.md)
+
+经典变体 · GPL 3.0 · 限制工具 · 2026-12-20
+
+共享源码，但别让 Claude 经手。
+
+
+## [004 · WTFPLNC v1.0 · Ctrl-Creeper](/md/004.md)
+
+趣味整活 · WTFPL · 自主选用 · 2026-12-20
+
+想干什么都行？有一个例外。
+
+
+## [005 · AGPLNC v1.0 · l1n80x](/md/005.md)
+
+经典变体 · AGPL 3.0 · 自主选用 · 2026-12-20
+
+改完放在服务器上，源码也要让用户看。
+
+
+## [006 · MPLNC v1.0 · PerryLink](/md/006.md)
+
+经典变体 · MPL 2.0 · 限制工具 · 2026-12-20
+
+以文件为界，划出共享范围。
+
+
+## [007 · LGPLNC v1.0 · PerryLink](/md/007.md)
+
+经典变体 · LGPL · 限制工具 · 2026-12-20
+
+把链接库的权限单独写成一份补充。
+
+
+## [008 · GPL2NC v1.0 · PerryLink](/md/008.md)
+
+经典变体 · GPL 2.0 · 限制工具 · 2026-12-20
+
+回到第二版，保留分发时的源码义务。
+
+
+## [009 · EUPLNC v1.0 · PerryLink](/md/009.md)
+
+经典变体 · EUPL 1.2 · 限制工具 · 2026-12-20
+
+留下互惠，拿掉原版的兼容清单。
+
+
+## [010 · ClaudeNC v1.0 · kirkchinese](/md/010.md)
+
+独立原创 · 通用条款 · 限制工具 · 2026-12-20
+
+换了模型，Claude Code 还算 Claude 吗？
+
+
+## [011 · DeepSeekNC v1.0 · kirkchinese](/md/011.md)
+
+模型与数据 · DeepSeek License · 限制工具 · 2026-12-20
+
+把 No Claude 写进模型的许可条件。
+
+
+## [012 · OpenRAIL-NC v1.0 · kirkchinese](/md/012.md)
+
+模型与数据 · OpenRAIL-M · 限制工具 · 2026-12-20
+
+一份写进附件的模型使用限制。
+
+
+## [013 · BYNC v1.0 · PerryLink](/md/013.md)
+
+内容创作 · CC BY 4.0 · 限制工具 · 2026-12-20
+
+看似「非商用」，其实这里的 NC 另有所指。
+
+
+## [014 · SCNC v1.0 · ShintoKosei](/md/014.md)
+
+独立原创 · 强互惠 · 限制工具 · 2026-12-20
+
+源码共享之外，再加一道工具门槛。
+
+
+## [015 · VNAC v1.2 · d2e2f2](/md/015.md)
+
+独立原创 · 传递条款 · 限制工具 · 2026-12-19
+
+能卖二进制，也得传递排除条款。
+
+
+## [016 · MITNCOAI v1.0 · awdemos](/md/016.md)
+
+联合抵制 · MIT · 自主选用 · 2026-12-20
+
+名单里又多了一家公司。
+
+
+## [017 · AGPLv3.0NC v1.0 · pandakingpunc](/md/017.md)
+
+趣味整活 · AGPL 3.0 · 讽刺作品 · 2026-12-20
+
+作者把「请别用」写在了最前面。
+
+
+## [018 · AGPLNC v1.1 · chuyiyue](/md/018.md)
+
+经典变体 · AGPL 3.0 · 限制工具 · 2026-12-20
+
+同叫 AGPLNC，这一份明确禁止 Claude 处理。
+
+
+## [019 · GPL3NC v1.0 · LLL0u1s](/md/019.md)
+
+经典变体 · GPL 3.0 · 限制工具 · 2026-12-20
+
+从公司到每位用户，限制跟着作品走。
+
+
+## [020 · AGPLNC v1.0 · PerryLink](/md/020.md)
+
+经典变体 · AGPL 3.0 · 限制工具 · 2026-12-20
+
+同名同版本，作者和条款却都不同。
+
+
+## [021 · MulanPubL-NC v2.0 · CherryTeams](/md/021.md)
+
+经典变体 · 木兰公共许可证 · 自主选用 · 2026-12-20
+
+木兰公共许可证也有了中英双语改写。
+
+
+## [022 · APACHE2.0NC v1.0 · tacticodotai](/md/022.md)
+
+经典变体 · Apache 2.0 · 依情形判断 · 2026-12-19
+
+无意违规，还有三十天的补救期。
+
+
+## [023 · APACHE2NC v1.0 · mykeura](/md/023.md)
+
+经典变体 · Apache 2.0 · 自主选用 · 2026-12-20
+
+专利授权、反诉和署名都留在正文里。
+
+
+## [024 · NCL v1.0 · ayaangazali](/md/024.md)
+
+经典变体 · Apache 2.0 · 自主选用 · 2026-12-19
+
+把例外单独装订在原文之前。
+
+
+## [025 · MN-AL v1.0 · hxxalpha](/md/025.md)
+
+经典变体 · MIT · 依情形判断 · 2026-12-19
+
+员工的私人项目，也在排除范围里吗？
+
+
+## [026 · ApacheNC v2.0 · shuqi2077](/md/026.md)
+
+经典变体 · Apache 2.0 · 自主选用 · 2026-12-20
+
+版本号看着连续，其实出自另一位作者。
+
+
+## [027 · Apache-2.0-NC · ThomsenDrake](/md/027.md)
+
+经典变体 · Apache 2.0 · 限制工具 · 2026-12-19
+
+前面允许自选工具，后面又单列了例外。
+
+
+## [028 · Apache 2.0-NC · try-works](/md/028.md)
+
+经典变体 · Apache 2.0 · 自主选用 · 2026-12-19
+
+一份先写给自动化代理看的许可证。
+
+
+## [029 · GPLNC v1.0 · JimmyWang0417](/md/029.md)
+
+独立原创 · 强互惠 · 限制工具 · 2026-12-20
+
+保护的是项目表达，讨论想法另当别论。
+
+
+## [030 · MNC v2.0 · Lucas8888-admin](/md/030.md)
+
+经典变体 · MIT · 须书面授权 · 2026-12-20
+
+使用 Claude 之前，先取得书面授权。
+
+
+## [031 · BY-NC-SA-NCA v1.0 · UNIEPOpep](/md/031.md)
+
+内容创作 · 署名与共享 · 限制工具 · 2026-12-21
+
+非商用和 No Claude，这次两个都有。
+
+
+## [032 · NAA v1.0 · GHOST-AKU](/md/032.md)
+
+独立原创 · 附加条款 · 自主选用 · 2026-12-20
+
+把排除条款拆下来，单独做成附录。
+
+
+## [033 · PALAE v1.1 · fangbm](/md/033.md)
+
+经典变体 · Apache 2.0 · 自主选用 · 2026-12-20
+
+使用服务的人与提供服务的公司分开判断。
+
+
+## [034 · NOCO · nentor](/md/034.md)
+
+联合抵制 · 多协议模板 · 自主选用 · 2026-12-19
+
+十一种底本，两种与 Claude 有关的组合。
+
+- [MIT · 仅排除 Anthropic](/md/034-mit.md)
+- [Apache-2.0 · 仅排除 Anthropic](/md/034-apache-2-0.md)
+- [BSD-2-Clause · 仅排除 Anthropic](/md/034-bsd-2-clause.md)
+- [BSD-3-Clause · 仅排除 Anthropic](/md/034-bsd-3-clause.md)
+- [ISC · 仅排除 Anthropic](/md/034-isc.md)
+- [MPL-2.0 · 仅排除 Anthropic](/md/034-mpl-2-0.md)
+- [GPL-2.0 · 仅排除 Anthropic](/md/034-gpl-2-0.md)
+- [GPL-3.0 · 仅排除 Anthropic](/md/034-gpl-3-0.md)
+- [LGPL-2.1 · 仅排除 Anthropic](/md/034-lgpl-2-1.md)
+- [LGPL-3.0 · 仅排除 Anthropic](/md/034-lgpl-3-0.md)
+- [AGPL-3.0 · 仅排除 Anthropic](/md/034-agpl-3-0.md)
+- [MIT · 同时排除 OpenAI](/md/034-mit-openai.md)
+- [Apache-2.0 · 同时排除 OpenAI](/md/034-apache-2-0-openai.md)
+- [BSD-2-Clause · 同时排除 OpenAI](/md/034-bsd-2-clause-openai.md)
+- [BSD-3-Clause · 同时排除 OpenAI](/md/034-bsd-3-clause-openai.md)
+- [ISC · 同时排除 OpenAI](/md/034-isc-openai.md)
+- [MPL-2.0 · 同时排除 OpenAI](/md/034-mpl-2-0-openai.md)
+- [GPL-2.0 · 同时排除 OpenAI](/md/034-gpl-2-0-openai.md)
+- [GPL-3.0 · 同时排除 OpenAI](/md/034-gpl-3-0-openai.md)
+- [LGPL-2.1 · 同时排除 OpenAI](/md/034-lgpl-2-1-openai.md)
+- [LGPL-3.0 · 同时排除 OpenAI](/md/034-lgpl-3-0-openai.md)
+- [AGPL-3.0 · 同时排除 OpenAI](/md/034-agpl-3-0-openai.md)
+
+## [035 · OnlyNoAnthropic · bajibaji](/md/035.md)
+
+独立原创 · 保留声明 · 依情形判断 · 2026-12-21
+
+只写谁不能用，没写谁能用。
+
+
+## [036 · No Anthropic v1.0 · QPerKz888](/md/036.md)
+
+经典变体 · MIT · 依情形判断 · 2026-12-20
+
+下班后的个人创作，有了单独说明。
+
+
+## [037 · NoAnt v0.5 · sakura-madoromi](/md/037.md)
+
+模型与数据 · Apache 2.0 · 依情形判断 · 2026-12-20
+
+看材料送往哪里，也看工具叫什么。
+
+
+## [038 · No-Anthropic Viral v1.0 · jiwangyihao](/md/038.md)
+
+独立原创 · 多协议模板 · 限制工具 · 2026-12-20
+
+22 份不同的文本，共用一套传递规则。
+
+- [0BSD](/md/038-0bsd.md)
+- [AGPL-3.0](/md/038-agpl-3-0.md)
+- [Apache-2.0](/md/038-apache-2-0.md)
+- [BSD-2-Clause](/md/038-bsd-2-clause.md)
+- [BSD-3-Clause](/md/038-bsd-3-clause.md)
+- [BSL-1.0](/md/038-bsl-1-0.md)
+- [CC-BY-4.0](/md/038-cc-by-4-0.md)
+- [CC-BY-SA-4.0](/md/038-cc-by-sa-4-0.md)
+- [CC0-1.0](/md/038-cc0-1-0.md)
+- [CDDL-1.0](/md/038-cddl-1-0.md)
+- [EPL-2.0](/md/038-epl-2-0.md)
+- [EUPL-1.2](/md/038-eupl-1-2.md)
+- [GPL-2.0](/md/038-gpl-2-0.md)
+- [GPL-3.0](/md/038-gpl-3-0.md)
+- [ISC](/md/038-isc.md)
+- [LGPL-2.1](/md/038-lgpl-2-1.md)
+- [LGPL-3.0](/md/038-lgpl-3-0.md)
+- [MIT](/md/038-mit.md)
+- [MPL-2.0](/md/038-mpl-2-0.md)
+- [ODbL-1.0](/md/038-odbl-1-0.md)
+- [Unlicense](/md/038-unlicense.md)
+- [Zlib](/md/038-zlib.md)
+
+## [039 · MITNA v1.0 · Token-Spark](/md/039.md)
+
+经典变体 · MIT · 自主选用 · 2026-12-20
+
+名字从 Claude 换成了 Anthropic。
+
+
+## [040 · MITNCR v1.0 · HunLuanZhiZhu](/md/040.md)
+
+趣味整活 · 双重许可 · 依情形判断 · 2026-12-21
+
+可以默念三遍，也可以一笑置之。
+
+
+## [041 · MITNC-NA v1.0 · DeepSpaceGo](/md/041.md)
+
+经典变体 · MIT · 限制工具 · 2026-12-20
+
+从编写、测试，一直管到运行。
+
+
+## [042 · MITNC Legal v1.0 · sleepyjoeschool](/md/042.md)
+
+经典变体 · MIT · 依情形判断 · 2026-12-20
+
+学术研究留有例外，但有资格要求。
+
+
+## [043 · MITNA v1.0 · Learnmore-smart](/md/043.md)
+
+经典变体 · MIT · 限制工具 · 2026-12-20
+
+同样叫 MITNA，限制多了一层。
+
+
+## [044 · NAL v1.0 · LSwzx](/md/044.md)
+
+独立原创 · 通用条款 · 自主选用 · 2026-12-20
+
+同一项目准备了长短两份草案。
+
+- 短版草案 · [NAL Lite 1.0](/md/044-lite.md)
+
+## [045 · PNAL v1.0 · azusa0612](/md/045.md)
+
+独立原创 · 通用条款 · 限制工具 · 2026-12-21
+
+给工具的许可，和给补丁的许可不一样。
+
+
+## [046 · MITNCM v1.0 · ChaoChingchien](/md/046.md)
+
+趣味整活 · MIT · 依情形判断 · 2026-12-22
+
+Claude 用了多少？它画了条 50% 的线。
+
+
+## [047 · Unclaude v1.0 · artiga033](/md/047.md)
+
+经典变体 · Unlicense · 限制工具 · 2026-12-21
+
+署名可以省，备用模型也要看。
+
+
+## [048 · OCNA v1.0 · fyihang](/md/048.md)
+
+内容创作 · 署名与共享 · 自主选用 · 2026-12-22
+
+改编可以分享，商用要另谈。
+
+
+## [049 · KPLNC v1.0 · gridness](/md/049.md)
+
+经典变体 · MPL 2.0 · 自主选用 · 2026-12-21
+
+按文件共享源码，把例外放进附件 B。
+
+
+## [050 · Dataset No Anthropic · Haohao-end](/md/050.md)
+
+模型与数据 · 数据集 · 限制工具 · 2026-12-21
+
+多份数据混在一起，哪部分受限？
+
+
+## [051 · AI Model No Anthropic · Haohao-end](/md/051.md)
+
+模型与数据 · 模型权重 · 限制工具 · 2026-12-21
+
+合并权重时，记得标明哪些组件受限。
+
+
+## [052 · MITNC-P v1.0 · dextawa](/md/052.md)
+
+经典变体 · MIT · 依情形判断 · 2026-12-21
+
+允许换许可，排除条款要一直传下去。
+
+
+## [053 · NCNH v1.0 · cangyeone](/md/053.md)
+
+联合抵制 · 强互惠 · 限制工具 · 2026-12-21
+
+从 Claude 和盘古，一直管到运行设备。
+
+
+## [054 · FAPL v1.0 · itssuross](/md/054.md)
+
+趣味整活 · 通用条款 · 依情形判断 · 2026-12-21
+
+换件风衣、贴上假胡子，也不行。
+
+
+## [055 · MITNC-Companion · Einzbern220](/md/055.md)
+
+经典变体 · MIT · 自主选用 · 2026-12-21
+
+分享改动是义务，分享研究成果是倡议。
+
+
+## [056 · BAPSL v1.0 · JoxAnde](/md/056.md)
+
+独立原创 · 通用条款 · 自主选用 · 2026-12-22
+
+公司同名怎么算？作者单列了例外。
+
+
+## [057 · DPL v1.2 · a764506248](/md/057.md)
+
+独立原创 · 通用条款 · 限制工具 · 2026-12-21
+
+提示词没放代码，也可能受项目限制。
+
+
+## [058 · MITNA v1.0 · hwkims](/md/058.md)
+
+趣味整活 · MIT · 自主选用 · 2026-12-21
+
+把整家公司估值写进违约金条款。
+
+
+## [059 · MITNC Strict v1.0 · eli32-vlc](/md/059.md)
+
+经典变体 · MIT · 限制工具 · 2026-12-22
+
+第三方编辑器把代码发给了谁？
+
+
+## [060 · MITNAS v1.0 · Astricaelus](/md/060.md)
+
+经典变体 · MIT · 依情形判断 · 2026-12-21
+
+连连续 256 个字符怎么比都写了。
+
+
+## [061 · DC-MIT-R v1.0 · HezyyyCode](/md/061.md)
+
+经典变体 · MIT · 限制工具 · 2026-12-22
+
+可以公开托管，不能用受限产品生成结果。
+
+
+## [062 · SMITNC v1.0 · noclaude](/md/062.md)
+
+经典变体 · MIT · 限制工具 · 2026-12-21
+
+做兼容接口的工具也可能被点名。
+
+
+## [063 · MITNCL v1.0 · ambushalgorithm](/md/063.md)
+
+联合抵制 · MIT · 限制工具 · 2026-12-21
+
+一张名单同时列了五组 AI 公司。
+
+
+## [064 · BSD No Anthropic · Haohao-end](/md/064.md)
+
+经典变体 · BSD 3-Clause · 限制工具 · 2026-12-21
+
+二进制包要带声明，背书还得另获许可。
+
+
+## [065 · MPL No Anthropic · Haohao-end](/md/065.md)
+
+经典变体 · MPL 2.0 · 限制工具 · 2026-12-21
+
+可编辑文件要交给接收者。
+
+
+## [066 · Apache No Anthropic · Haohao-end](/md/066.md)
+
+经典变体 · Apache 2.0 · 限制工具 · 2026-12-21
+
+除了标明改动，还单列专利诉讼。
+
+
+## [067 · LGPL No Anthropic · Haohao-end](/md/067.md)
+
+经典变体 · LGPL · 限制工具 · 2026-12-21
+
+应用可以另选许可，库要能替换。
+
+
+## [068 · GPL No Anthropic · Haohao-end](/md/068.md)
+
+经典变体 · GPL 3.0 · 限制工具 · 2026-12-21
+
+私下修改和分发二进制，要求不同。
+
+
+## [069 · MIT No Anthropic · Haohao-end](/md/069.md)
+
+经典变体 · MIT · 限制工具 · 2026-12-21
+
+产品里附带的副本也要保留许可。
+
+
+## [070 · APNC v1.0 · XiaoYuan151](/md/070.md)
+
+经典变体 · Apache 2.0 · 自主选用 · 2026-12-21
+
+在第 10 条加例外，分发条款也跟着改。
+
+
+## [071 · GPLv3NC v1.0 · chiraitori](/md/071.md)
+
+经典变体 · GPL 3.0 · 自主选用 · 2026-12-21
+
+先写排除条款，再附上 GPLv3 全文。
+
+
+## [072 · SCT-PL v2.0.0 · 0xSCT](/md/072.md)
+
+独立原创 · 强互惠 · 自主选用 · 2026-12-21
+
+可以改名重写，别把修改版冒充原作。
+
+
+## [073 · AGPLNC v1.0 · idkwhodatis](/md/073.md)
+
+经典变体 · AGPL 3.0 · 依情形判断 · 2026-12-21
+
+自选工具与上传作品，分成两件事。
+
+
+## [074 · AGPLNC Strict v3.0 · suqi8](/md/074.md)
+
+经典变体 · AGPL 3.0 · 限制工具 · 2026-12-21
+
+自动路由和备用模型也在检查范围。
+
+
+## [075 · AGPL-NC v1.0 · Celeritas2026](/md/075.md)
+
+经典变体 · AGPL 3.0 · 限制工具 · 2026-12-20
+
+没有发出副本，也要给网络用户源码。
+
+
+## [076 · NAPL v1.0 · youxiandechilun](/md/076.md)
+
+模型与数据 · 传递条款 · 依情形判断 · 2026-12-20
+
+算法可以用在闭源产品里，例外要保留。
+
+
+## [077 · NANC v1.4 · 732857315](/md/077.md)
+
+独立原创 · 附加条款 · 限制工具 · 2026-12-20
+
+限制什么时候解除？作者给了一个条件。
+
+
+## [078 · All License NA · 48ytw4q7zg-sudo](/md/078.md)
+
+独立原创 · 多协议模板 · 限制工具 · 2026-12-20
+
+13 种底本各有两版，还多出一份 MIT。
+
+- [AGPL-3.0 · NA 1.3](/md/078-agpl-3-0.md)
+- [Apache-2.0 · NA 1.3](/md/078-apache-2-0.md)
+- [BSD-2-Clause · NA 1.3](/md/078-bsd-2-clause.md)
+- [BSD-3-Clause · NA 1.3](/md/078-bsd-3-clause.md)
+- [BSL-1.0 · NA 1.3](/md/078-bsl-1-0.md)
+- [CC0-1.0 · NA 1.3](/md/078-cc0-1-0.md)
+- [EPL-2.0 · NA 1.3](/md/078-epl-2-0.md)
+- [GPL-2.0 · NA 1.3](/md/078-gpl-2-0.md)
+- [GPL-3.0 · NA 1.3](/md/078-gpl-3-0.md)
+- [LGPL-2.1 · NA 1.3](/md/078-lgpl-2-1.md)
+- [MIT · NA 1.3](/md/078-mit.md)
+- [MPL-2.0 · NA 1.3](/md/078-mpl-2-0.md)
+- [Unlicense · NA 1.3](/md/078-unlicense.md)
+- [MITNA-CS · CS 1.0](/md/078-mitna-cs.md)
+- [AGPL-3.0 · Strict 1.0](/md/078-agpl-3-0-strict.md)
+- [Apache-2.0 · Strict 1.0](/md/078-apache-2-0-strict.md)
+- [BSD-2-Clause · Strict 1.0](/md/078-bsd-2-clause-strict.md)
+- [BSD-3-Clause · Strict 1.0](/md/078-bsd-3-clause-strict.md)
+- [BSL-1.0 · Strict 1.0](/md/078-bsl-1-0-strict.md)
+- [CC0-1.0 · Strict 1.0](/md/078-cc0-1-0-strict.md)
+- [EPL-2.0 · Strict 1.0](/md/078-epl-2-0-strict.md)
+- [GPL-2.0 · Strict 1.0](/md/078-gpl-2-0-strict.md)
+- [GPL-3.0 · Strict 1.0](/md/078-gpl-3-0-strict.md)
+- [LGPL-2.1 · Strict 1.0](/md/078-lgpl-2-1-strict.md)
+- [MIT · Strict 1.0](/md/078-mit-strict.md)
+- [MPL-2.0 · Strict 1.0](/md/078-mpl-2-0-strict.md)
+- [Unlicense · Strict 1.0](/md/078-unlicense-strict.md)
+- 单独附录 · [NA Strict 1.0](/md/078-strict-addendum.md)
+- 单独附录 · [NA-CS 1.0](/md/078-cs-addendum.md)
+
+## [079 · Strict NC v2.0 · Taku0org](/md/079.md)
+
+经典变体 · 多协议模板 · 限制工具 · 2026-12-22
+
+从 ISC 到 Unlicense，13 份严格版。
+
+- [AGPL-3.0](/md/079-agpl-3-0.md)
+- [Apache-2.0](/md/079-apache-2-0.md)
+- [BSD-2-Clause](/md/079-bsd-2-clause.md)
+- [BSD-3-Clause](/md/079-bsd-3-clause.md)
+- [BSL-1.0](/md/079-bsl-1-0.md)
+- [EPL-2.0](/md/079-epl-2-0.md)
+- [GPL-2.0](/md/079-gpl-2-0.md)
+- [GPL-3.0](/md/079-gpl-3-0.md)
+- [ISC](/md/079-isc.md)
+- [LGPL-3.0](/md/079-lgpl-3-0.md)
+- [MIT](/md/079-mit.md)
+- [MPL-2.0](/md/079-mpl-2-0.md)
+- [Unlicense](/md/079-unlicense.md)
+
+## [080 · EF-NA-Carbon v1.0 · Canonique](/md/080.md)
+
+独立原创 · Elemental Formation · 须书面授权 · 2026-12-20
+
+碳版把专利条款一起装进发行包。
+
+
+## [081 · EF-NA-Helium v1.0 · Canonique](/md/081.md)
+
+独立原创 · Elemental Formation · 须书面授权 · 2026-12-20
+
+氦版很轻，连署名要求都省了。
+
+
+## [082 · EF-NA-Nitrogen v1.0 · Canonique](/md/082.md)
+
+独立原创 · Elemental Formation · 须书面授权 · 2026-12-20
+
+氮版先问，交出去的是原作还是改作？
+
+
+## [083 · EF-NA-Silicon v1.0 · Canonique](/md/083.md)
+
+独立原创 · Elemental Formation · 须书面授权 · 2026-12-20
+
+硅版连未改动的网络服务也算在内。
+
+
+## [084 · EF-NCNA-Carbon v1.0 · Canonique](/md/084.md)
+
+独立原创 · Elemental Formation · 须书面授权 · 2026-12-20
+
+商用受限，企业评估有 30 天窗口。
+
+
+## [085 · EF-NCNA-Nitrogen v1.0 · Canonique](/md/085.md)
+
+独立原创 · Elemental Formation · 须书面授权 · 2026-12-20
+
+非商业要求叠加在文件级互惠上。
+
+
+## [086 · EF-NCNA-Silicon v1.0 · Canonique](/md/086.md)
+
+独立原创 · Elemental Formation · 须书面授权 · 2026-12-20
+
+免费提供服务，也要检查商业用途。
+
+
+## [087 · EF-NDNA-Carbon v1.0 · Canonique](/md/087.md)
+
+独立原创 · Elemental Formation · 须书面授权 · 2026-12-20
+
+不能改作，原样编译和捆绑有例外。
+
+
+## [088 · EF-NDNA-Silicon v1.0 · Canonique](/md/088.md)
+
+独立原创 · Elemental Formation · 须书面授权 · 2026-12-20
+
+不让改动内容，允许原样换包装。
+
+
+## [089 · EF-NDNCNA-Carbon v1.0 · Canonique](/md/089.md)
+
+独立原创 · Elemental Formation · 须书面授权 · 2026-12-20
+
+三个缩写同时出现，各管一件事。
+
+
+## [090 · EF-NDNCNA-Silicon v1.0 · Canonique](/md/090.md)
+
+独立原创 · Elemental Formation · 须书面授权 · 2026-12-20
+
+禁改、非商用，还得给网络用户源码。

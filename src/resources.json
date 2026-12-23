@@ -1,0 +1,296 @@
+[
+  {
+    "title": "vetolic",
+    "tag": "依赖扫描",
+    "description": "直接读取项目和已安装依赖里的许可文件，查找点名 AI 公司或限制模型训练的条款。",
+    "repo": "MikeFTV/vetolic",
+    "commit": "fecfacaf45dda3c4d630b69b2e2112c650eb0aa5",
+    "slug": "vetolic",
+    "kind": "工具与组件",
+    "locations": [
+      "vetolic/scanner.py",
+      "vetolic/rules.py"
+    ],
+    "related": [
+      1,
+      2,
+      5
+    ],
+    "usage": "给定项目目录，扫描器查找许可文件，规则表匹配自定义标识和文本。报告中的文件名和行号可用来复查原句。未安装的依赖、漏收的文件和新措辞可能没有命中。"
+  },
+  {
+    "title": "mitnc-guard",
+    "tag": "运行时组件",
+    "description": "为 MCP 服务、模型网关和 HTTP 请求提供策略检查。仓库还包含 Python 的 ASGI 和 LiteLLM 适配器。",
+    "repo": "currentai-org/mitnc-guard",
+    "commit": "92e111e2bf0c21d7b12aa2eda2b42a359fd47466",
+    "slug": "mitnc-guard",
+    "kind": "工具与组件",
+    "locations": [
+      "src/core/evaluate.ts",
+      "python/mitnc_guard/asgi.py",
+      "python/mitnc_guard/litellm.py"
+    ],
+    "related": [
+      1,
+      59
+    ],
+    "usage": "检查对象包括 MCP 客户端、HTTP 请求和模型路由。审计模式记录匹配结果，拦截模式按策略限制请求。默认策略比 MITNC 第 2(c) 款更严，不能用拦截结果推断用户是否违约。"
+  },
+  {
+    "title": "MITNC Pulse",
+    "tag": "采用快照",
+    "description": "按提交查看项目何时采用、更改或移除 MITNC。可通过 RSS 订阅，也能读取 JSON。",
+    "repo": "nagisanzenin/mitnc-pulse",
+    "commit": "302190060b1d5db3fd89dcaeba9b5215c6b34684",
+    "slug": "mitnc-pulse",
+    "kind": "工具与组件",
+    "locations": [
+      "verify.py",
+      "build.py",
+      "docs/api/v1.json"
+    ],
+    "related": [
+      1
+    ],
+    "usage": "核对一条变化时，先区分首次发现、改用和移除，再查发生变更的提交。RSS 适合订阅动态，JSON 适合比较快照。分批扫描会有延迟，首次发现时间可能晚于实际更改。"
+  },
+  {
+    "title": "mitnc-audit",
+    "tag": "供应链审计",
+    "description": "读取锁文件或软件物料清单（SBOM），对照 MITNC 与 Apache 2.0-NC 的记录。附 GitHub Action。",
+    "repo": "alesha-pro/mitnc-radar",
+    "commit": "a47fbf3cd2cce6521ed47cb3ffc868d0f61ed7f7",
+    "slug": "mitnc-audit",
+    "kind": "工具与组件",
+    "locations": [
+      "cli/src/scan.ts",
+      "cli/src/parsers/sbom.ts",
+      "action.yml"
+    ],
+    "related": [
+      1,
+      28
+    ],
+    "usage": "可从锁文件或软件物料清单定位依赖，再核对代码仓库里对应版本的许可。仓库同时跟踪 MITNC 与 Apache 2.0-NC。清单中的名字和包内实际许可可能不同，须核对分发版本。"
+  },
+  {
+    "title": "MITNC.fyi",
+    "tag": "采用追踪",
+    "description": "从中文看板和历史快照追踪迁移记录。仓库提供命令行工具，可在本地核对许可文件。",
+    "repo": "derick6/mitnc-fyi",
+    "commit": "c17ceaa86d1d7d52eed7c6eaefda3cb1c60c6976",
+    "slug": "mitnc-fyi",
+    "kind": "工具与组件",
+    "locations": [
+      "mitnc.py",
+      "collector/verify.py",
+      "collector/export.py"
+    ],
+    "related": [
+      1
+    ],
+    "usage": "命令行工具可以检查本地文件、导出数据或比较两份快照。比较时按仓库 ID 区分改名、加入、离开和缺失。获取新快照需要联网，已有快照可以在本地处理。"
+  },
+  {
+    "title": "MIT2MITNC",
+    "tag": "迁移工具",
+    "description": "用命令行或网页准备 MIT 到 MITNC 的变更，默认通过拉取请求审阅。迁移前需确认授权范围。",
+    "repo": "luoyeETH/mit2mitnc",
+    "commit": "2435a91cf2c5c728321006e54ec9146ebc660ca3",
+    "slug": "mit2mitnc",
+    "kind": "工具与组件",
+    "locations": [
+      "src/github/scanner.js",
+      "src/license/transformer.js",
+      "src/github/migrator.js"
+    ],
+    "related": [
+      1
+    ],
+    "usage": "扫描器筛选候选仓库，转换器准备许可变更，迁移模块负责提交。默认走拉取请求。维护者应先确认自己有权重新许可所有相关代码，保留第三方声明，并单独核对旧版授权。"
+  },
+  {
+    "title": "MITNC License Check",
+    "tag": "文本比对",
+    "description": "用 Python 对照 MITNC 1.0 模板。比对时忽略第一行匹配的版权声明，并统一空白字符。",
+    "repo": "christopheranzalone/mitnc-license-check",
+    "commit": "c656b0a64e3a4a4ee205b1bf170686e7c3da3281",
+    "slug": "mitnc-license-check",
+    "kind": "工具与组件",
+    "locations": [
+      "check.py",
+      "test_check.py"
+    ],
+    "related": [
+      1
+    ],
+    "usage": "输入为一个许可文件。脚本忽略首条匹配的版权声明，统一空白后与固定模板的摘要比较。它回答的是文本是否匹配，无法说明仓库的其他目录是否采用同样条款。"
+  },
+  {
+    "title": "No Claude Kit",
+    "tag": "条款草案",
+    "description": "按场景查阅中英双语草案，涵盖提示词、智能体技能、API、模型输出和商业合同附件。",
+    "repo": "CyberJoy1995/no-claude",
+    "commit": "f46eacc60c04e59c88b2ae4c379830a04ae182f2",
+    "slug": "no-claude-kit",
+    "kind": "工具与组件",
+    "locations": [
+      "kit/README.md",
+      "kit/index.json",
+      "kit/assets/prompts.md",
+      "kit/services/api.md"
+    ],
+    "related": [
+      1,
+      48,
+      50,
+      51
+    ],
+    "usage": "先确认材料类型和授权范围。独立许可仅供权利人评估新作品，合同附件须经双方纳入合同，自愿声明保留原许可。抓取规则只对相应渠道表达偏好或设置限制。下方提供整套双语讨论稿。"
+  },
+  {
+    "title": "No Anthropic Checker",
+    "tag": "仓库检查",
+    "description": "针对 Haohao-end 的许可系列，核对 LICENSE 文本指纹、README 链接和 LicenseRef 标识是否一致。",
+    "repo": "Haohao-end/no-anthropic-license-checker",
+    "commit": "b78508bbf151d19a7447ec2d7cba880fac919858",
+    "slug": "no-anthropic-checker",
+    "kind": "工具与组件",
+    "locations": [
+      "check.py",
+      "README.md"
+    ],
+    "related": [
+      50,
+      51,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69
+    ],
+    "usage": "输入为一个或多个仓库目录。脚本检查 LICENSE 指纹、README 的许可链接和 LicenseRef。它只认识内置版本，遇到新版本或自定义修改时要回到正文核对。"
+  },
+  {
+    "title": "MITNC Radar",
+    "tag": "项目追踪",
+    "description": "按根目录授权、子目录文件和徽章查看 MITNC 的采用记录。",
+    "repo": "flashclub/mitnc-radar",
+    "commit": "62ea99ee88cc968cca19f93ea8d9f9c972079324",
+    "site": "https://flashclub.github.io/mitnc-radar/",
+    "slug": "mitnc-radar",
+    "kind": "社区项目与创作",
+    "locations": [
+      "scripts/collect.py",
+      "data/repos.json",
+      "data/history.json"
+    ],
+    "related": [
+      1
+    ],
+    "usage": "查看采用记录时，先区分根目录许可、子目录许可和徽章。只出现徽章不足以推断整个仓库使用 MITNC。数据按快照收集，适合跟踪趋势。"
+  },
+  {
+    "title": "NoAnts",
+    "tag": "条款对比",
+    "description": "把多份 No Claude 文本放进一张表，逐项比较工具使用和例外。",
+    "repo": "sakura-madoromi/noants",
+    "commit": "04406ac8398188a1722356373621b194fe94606f",
+    "site": "https://noants.madoromi.dev/",
+    "slug": "noants",
+    "kind": "社区项目与创作",
+    "locations": [
+      "src/data/licenses.ts",
+      "data/licenses/mitnc-1.0.json"
+    ],
+    "related": [
+      1,
+      15,
+      24,
+      25,
+      37,
+      38
+    ],
+    "usage": "并排查看参与主体、工具使用、转交限制和例外。比较时先确认同名条目的作者与版本，再回到本图鉴的原文核对具体条件。"
+  },
+  {
+    "title": "MIT Minus",
+    "tag": "生成工具",
+    "description": "从一张像元素周期表的名单开始，选择想要排除的公司。",
+    "repo": "ctannh/mit-minus",
+    "commit": "f8d457726427328159f3c13a02556ea03d4cc9f5",
+    "site": "https://ctannh.github.io/mit-minus/",
+    "slug": "mit-minus",
+    "kind": "社区项目与创作",
+    "locations": [
+      "src/companies.js",
+      "src/generator.js",
+      "bin/mit-minus.mjs"
+    ],
+    "related": [
+      1,
+      63
+    ],
+    "usage": "从名单挑选排除对象，再生成定制文本。名单和模板可能变化，核对时应保留实际输出及生成日期，并检查是否仍可使用原许可名称。"
+  },
+  {
+    "title": "MITNC World 3D",
+    "tag": "社区创作",
+    "description": "看看开发者怎样把 GitHub 上的采用活动搬进中世纪战场。",
+    "repo": "stan270/mitnc-world-3d",
+    "commit": "9aae4d97af8c504e7ce0e182de8904ac89c9fa03",
+    "site": "https://github.com/stan270/mitnc-world-3d",
+    "slug": "mitnc-world-3d",
+    "kind": "社区项目与创作",
+    "locations": [
+      "js/data.js",
+      "js/history.js",
+      "data/fallback.json"
+    ],
+    "related": [
+      1
+    ],
+    "usage": "项目把公开 GitHub 活动转换成战场上的领地，支持展示历史数据。画面中的面积和单位是创作设定，不代表法律效力或已逐一核验的采用数量。"
+  },
+  {
+    "title": "No Claude Patch",
+    "tag": "配套工具",
+    "description": "了解仓库提示、工具权限和许可证各自能起什么作用。",
+    "repo": "azusa0612/no-claude-patch",
+    "commit": "7ce776e9cc6cfbda5d45ba6d31a88c4f1276e434",
+    "site": "https://github.com/azusa0612/no-claude-patch",
+    "slug": "no-claude-patch",
+    "kind": "社区项目与创作",
+    "locations": [
+      "ncp.py",
+      "patches/notice.patch",
+      "patches/dependency.patch",
+      "patches/strict.patch"
+    ],
+    "related": [
+      45
+    ],
+    "usage": "提示补丁用于传达贡献偏好，依赖补丁用于标注第三方材料，严格模式还会添加命令钩子。作者将部分补丁与生成工具分开授权。应用前要审查差异和执行行为。"
+  },
+  {
+    "title": "Awesome MITNC",
+    "tag": "项目名单",
+    "description": "按项目浏览 MITNC 的采用实例和维护者整理的资料。",
+    "repo": "manuelpaulo/awesome-mitnc",
+    "commit": "1da2535b5a03002776deda990a06dbff92d0e32e",
+    "site": "https://github.com/manuelpaulo/awesome-mitnc",
+    "slug": "awesome-mitnc",
+    "kind": "社区项目与创作",
+    "locations": [
+      "README.md",
+      "data.json",
+      "scripts/update_index.py"
+    ],
+    "related": [
+      1
+    ],
+    "usage": "按项目查找采用线索，再核对许可文件。维护者将索引记录与正文确认分开统计，结果会随收录范围和更新时间变化。"
+  }
+]

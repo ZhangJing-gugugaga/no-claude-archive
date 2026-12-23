@@ -1,0 +1,168 @@
+﻿# 事件时间线
+
+[Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
+
+事件按日期排列。文末附所有档案的仓库创建日（UTC），每个编号均指向本站原文。
+
+## 2026-12-18 · 一份研究访问政策引起讨论
+
+Anthropic 公布针对 AI 研究的新防护措施。后来，MITNC 等项目的作者在发布说明里引用了这份公告。
+
+
+外部出处 · [Anthropic 原文](https://www.anthropic.com/news/expanding-safeguards-ai-research)
+
+## 2026-12-19 · MIT 多了一句「除了 Anthropic」
+
+The Shop 创建 MITNC 仓库，在宽松的授权文字中加入针对特定主体的例外。当天，Hacker News 上出现了一场关于这份协议的讨论。
+
+- [001 · MITNC v1.0 · the-shop](/md/001.md)
+
+外部出处 · [Hacker News 讨论](https://news.ycombinator.com/item?id=50966598)
+
+## 2026-12-19 · 从单一例外到可组合的模板
+
+NOCO 将同一个问题放进不同的许可证里。只排除一家，还是把 OpenAI 一起加入名单？VNAC 则把注意力放到了作品后续的分发上。
+
+- [034 · NOCO · nentor](/md/034.md)
+- [015 · VNAC v1.2 · d2e2f2](/md/015.md)
+
+## 2026-12-20 · 同名协议走向不同的规则
+
+三位维护者分别创建了名为 AGPLNC 的仓库。有人仍给个人保留选工具的自由，有人连通过 Claude 处理材料也明确禁止。
+
+- [005 · AGPLNC v1.0 · l1n80x](/md/005.md)
+- [018 · AGPLNC v1.1 · chuyiyue](/md/018.md)
+- [020 · AGPLNC v1.0 · PerryLink](/md/020.md)
+
+## 2026-12-20 · 木兰、模型，还有一句玩笑
+
+双语的木兰公共许可证改写、模型条款和自称讽刺的作品先后出现在 GitHub。相似的名字下面，作者希望保护的对象并不相同。
+
+- [021 · MulanPubL-NC v2.0 · CherryTeams](/md/021.md)
+- [011 · DeepSeekNC v1.0 · kirkchinese](/md/011.md)
+- [012 · OpenRAIL-NC v1.0 · kirkchinese](/md/012.md)
+- [017 · AGPLv3.0NC v1.0 · pandakingpunc](/md/017.md)
+
+## 2026-12-20 · 借元素的名字给协议分支命名
+
+Canonique 用氦、碳、氮和硅区分授权方式。氦版允许免署名，氮版关注改作中的文件，硅版还写到了网络服务。
+
+- [081 · EF-NA-Helium v1.0 · Canonique](/md/081.md)
+- [080 · EF-NA-Carbon v1.0 · Canonique](/md/080.md)
+- [082 · EF-NA-Nitrogen v1.0 · Canonique](/md/082.md)
+- [083 · EF-NA-Silicon v1.0 · Canonique](/md/083.md)
+
+## 2026-12-21 · 当 NC 也表示非商业性使用
+
+BY-NC-SA-NCA 仓库出现了中英双语条文。同一份协议把非商业性使用和排除 Claude 分开写明。
+
+- [031 · BY-NC-SA-NCA v1.0 · UNIEPOpep](/md/031.md)
+
+## 2026-12-21 · 数据、模型和工具各有一份说明
+
+Haohao-end 分别列出混合数据要标注的子集、合并模型要标注的组件，还提供了配套的许可检查脚本。
+
+- [050 · Dataset No Anthropic · Haohao-end](/md/050.md)
+- [051 · AI Model No Anthropic · Haohao-end](/md/051.md)
+- [064 · BSD No Anthropic · Haohao-end](/md/064.md)
+
+## 2026-12-22 · 怎样才算用得太多？
+
+MITNCM 从时间、Token 用量、调用次数和费用四个维度衡量 Claude 的使用占比。另两位作者从内容改编和公开托管出发，给独立用户划出了不同的工具使用范围。
+
+- [046 · MITNCM v1.0 · ChaoChingchien](/md/046.md)
+- [048 · OCNA v1.0 · fyihang](/md/048.md)
+- [059 · MITNC Strict v1.0 · eli32-vlc](/md/059.md)
+
+## 按仓库创建日期查看全部档案
+
+- 2026-12-19 · [001 · MITNC v1.0 · the-shop](/md/001.md)
+- 2026-12-19 · [015 · VNAC v1.2 · d2e2f2](/md/015.md)
+- 2026-12-19 · [022 · APACHE2.0NC v1.0 · tacticodotai](/md/022.md)
+- 2026-12-19 · [024 · NCL v1.0 · ayaangazali](/md/024.md)
+- 2026-12-19 · [025 · MN-AL v1.0 · hxxalpha](/md/025.md)
+- 2026-12-19 · [027 · Apache-2.0-NC · ThomsenDrake](/md/027.md)
+- 2026-12-19 · [028 · Apache 2.0-NC · try-works](/md/028.md)
+- 2026-12-19 · [034 · NOCO · nentor](/md/034.md)
+- 2026-12-20 · [002 · ApacheNC v1.0 · PolyWorldModel](/md/002.md)
+- 2026-12-20 · [003 · GPLNC v1.0 · PerryLink](/md/003.md)
+- 2026-12-20 · [004 · WTFPLNC v1.0 · Ctrl-Creeper](/md/004.md)
+- 2026-12-20 · [005 · AGPLNC v1.0 · l1n80x](/md/005.md)
+- 2026-12-20 · [006 · MPLNC v1.0 · PerryLink](/md/006.md)
+- 2026-12-20 · [007 · LGPLNC v1.0 · PerryLink](/md/007.md)
+- 2026-12-20 · [008 · GPL2NC v1.0 · PerryLink](/md/008.md)
+- 2026-12-20 · [009 · EUPLNC v1.0 · PerryLink](/md/009.md)
+- 2026-12-20 · [010 · ClaudeNC v1.0 · kirkchinese](/md/010.md)
+- 2026-12-20 · [011 · DeepSeekNC v1.0 · kirkchinese](/md/011.md)
+- 2026-12-20 · [012 · OpenRAIL-NC v1.0 · kirkchinese](/md/012.md)
+- 2026-12-20 · [013 · BYNC v1.0 · PerryLink](/md/013.md)
+- 2026-12-20 · [014 · SCNC v1.0 · ShintoKosei](/md/014.md)
+- 2026-12-20 · [016 · MITNCOAI v1.0 · awdemos](/md/016.md)
+- 2026-12-20 · [017 · AGPLv3.0NC v1.0 · pandakingpunc](/md/017.md)
+- 2026-12-20 · [018 · AGPLNC v1.1 · chuyiyue](/md/018.md)
+- 2026-12-20 · [019 · GPL3NC v1.0 · LLL0u1s](/md/019.md)
+- 2026-12-20 · [020 · AGPLNC v1.0 · PerryLink](/md/020.md)
+- 2026-12-20 · [021 · MulanPubL-NC v2.0 · CherryTeams](/md/021.md)
+- 2026-12-20 · [023 · APACHE2NC v1.0 · mykeura](/md/023.md)
+- 2026-12-20 · [026 · ApacheNC v2.0 · shuqi2077](/md/026.md)
+- 2026-12-20 · [029 · GPLNC v1.0 · JimmyWang0417](/md/029.md)
+- 2026-12-20 · [030 · MNC v2.0 · Lucas8888-admin](/md/030.md)
+- 2026-12-20 · [032 · NAA v1.0 · GHOST-AKU](/md/032.md)
+- 2026-12-20 · [033 · PALAE v1.1 · fangbm](/md/033.md)
+- 2026-12-20 · [036 · No Anthropic v1.0 · QPerKz888](/md/036.md)
+- 2026-12-20 · [037 · NoAnt v0.5 · sakura-madoromi](/md/037.md)
+- 2026-12-20 · [038 · No-Anthropic Viral v1.0 · jiwangyihao](/md/038.md)
+- 2026-12-20 · [039 · MITNA v1.0 · Token-Spark](/md/039.md)
+- 2026-12-20 · [041 · MITNC-NA v1.0 · DeepSpaceGo](/md/041.md)
+- 2026-12-20 · [042 · MITNC Legal v1.0 · sleepyjoeschool](/md/042.md)
+- 2026-12-20 · [043 · MITNA v1.0 · Learnmore-smart](/md/043.md)
+- 2026-12-20 · [044 · NAL v1.0 · LSwzx](/md/044.md)
+- 2026-12-20 · [075 · AGPL-NC v1.0 · Celeritas2026](/md/075.md)
+- 2026-12-20 · [076 · NAPL v1.0 · youxiandechilun](/md/076.md)
+- 2026-12-20 · [077 · NANC v1.4 · 732857315](/md/077.md)
+- 2026-12-20 · [078 · All License NA · 48ytw4q7zg-sudo](/md/078.md)
+- 2026-12-20 · [080 · EF-NA-Carbon v1.0 · Canonique](/md/080.md)
+- 2026-12-20 · [081 · EF-NA-Helium v1.0 · Canonique](/md/081.md)
+- 2026-12-20 · [082 · EF-NA-Nitrogen v1.0 · Canonique](/md/082.md)
+- 2026-12-20 · [083 · EF-NA-Silicon v1.0 · Canonique](/md/083.md)
+- 2026-12-20 · [084 · EF-NCNA-Carbon v1.0 · Canonique](/md/084.md)
+- 2026-12-20 · [085 · EF-NCNA-Nitrogen v1.0 · Canonique](/md/085.md)
+- 2026-12-20 · [086 · EF-NCNA-Silicon v1.0 · Canonique](/md/086.md)
+- 2026-12-20 · [087 · EF-NDNA-Carbon v1.0 · Canonique](/md/087.md)
+- 2026-12-20 · [088 · EF-NDNA-Silicon v1.0 · Canonique](/md/088.md)
+- 2026-12-20 · [089 · EF-NDNCNA-Carbon v1.0 · Canonique](/md/089.md)
+- 2026-12-20 · [090 · EF-NDNCNA-Silicon v1.0 · Canonique](/md/090.md)
+- 2026-12-21 · [031 · BY-NC-SA-NCA v1.0 · UNIEPOpep](/md/031.md)
+- 2026-12-21 · [035 · OnlyNoAnthropic · bajibaji](/md/035.md)
+- 2026-12-21 · [040 · MITNCR v1.0 · HunLuanZhiZhu](/md/040.md)
+- 2026-12-21 · [045 · PNAL v1.0 · azusa0612](/md/045.md)
+- 2026-12-21 · [047 · Unclaude v1.0 · artiga033](/md/047.md)
+- 2026-12-21 · [049 · KPLNC v1.0 · gridness](/md/049.md)
+- 2026-12-21 · [050 · Dataset No Anthropic · Haohao-end](/md/050.md)
+- 2026-12-21 · [051 · AI Model No Anthropic · Haohao-end](/md/051.md)
+- 2026-12-21 · [052 · MITNC-P v1.0 · dextawa](/md/052.md)
+- 2026-12-21 · [053 · NCNH v1.0 · cangyeone](/md/053.md)
+- 2026-12-21 · [054 · FAPL v1.0 · itssuross](/md/054.md)
+- 2026-12-21 · [055 · MITNC-Companion · Einzbern220](/md/055.md)
+- 2026-12-21 · [057 · DPL v1.2 · a764506248](/md/057.md)
+- 2026-12-21 · [058 · MITNA v1.0 · hwkims](/md/058.md)
+- 2026-12-21 · [060 · MITNAS v1.0 · Astricaelus](/md/060.md)
+- 2026-12-21 · [062 · SMITNC v1.0 · noclaude](/md/062.md)
+- 2026-12-21 · [063 · MITNCL v1.0 · ambushalgorithm](/md/063.md)
+- 2026-12-21 · [064 · BSD No Anthropic · Haohao-end](/md/064.md)
+- 2026-12-21 · [065 · MPL No Anthropic · Haohao-end](/md/065.md)
+- 2026-12-21 · [066 · Apache No Anthropic · Haohao-end](/md/066.md)
+- 2026-12-21 · [067 · LGPL No Anthropic · Haohao-end](/md/067.md)
+- 2026-12-21 · [068 · GPL No Anthropic · Haohao-end](/md/068.md)
+- 2026-12-21 · [069 · MIT No Anthropic · Haohao-end](/md/069.md)
+- 2026-12-21 · [070 · APNC v1.0 · XiaoYuan151](/md/070.md)
+- 2026-12-21 · [071 · GPLv3NC v1.0 · chiraitori](/md/071.md)
+- 2026-12-21 · [072 · SCT-PL v2.0.0 · 0xSCT](/md/072.md)
+- 2026-12-21 · [073 · AGPLNC v1.0 · idkwhodatis](/md/073.md)
+- 2026-12-21 · [074 · AGPLNC Strict v3.0 · suqi8](/md/074.md)
+- 2026-12-22 · [046 · MITNCM v1.0 · ChaoChingchien](/md/046.md)
+- 2026-12-22 · [048 · OCNA v1.0 · fyihang](/md/048.md)
+- 2026-12-22 · [056 · BAPSL v1.0 · JoxAnde](/md/056.md)
+- 2026-12-22 · [059 · MITNC Strict v1.0 · eli32-vlc](/md/059.md)
+- 2026-12-22 · [061 · DC-MIT-R v1.0 · HezyyyCode](/md/061.md)
+- 2026-12-22 · [079 · Strict NC v2.0 · Taku0org](/md/079.md)

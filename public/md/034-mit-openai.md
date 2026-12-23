@@ -1,0 +1,149 @@
+﻿---
+id: 34
+title: "NOCO · MIT · 同时排除 OpenAI"
+name: "NOCO"
+version: ""
+category: "联合抵制"
+base: "MIT"
+edition: "同时排除 OpenAI"
+policy: "自主选用"
+repo: "nentor/noco-licenses"
+commit: "15b61652c6da39bf5c7363b45211b3353bcad0f1"
+path: "licenses/MIT/NoClaude-OpenAI/LICENSE"
+created: "2026-12-19"
+checked: "2026-12-23"
+source: "https://github.com/nentor/noco-licenses/blob/15b61652c6da39bf5c7363b45211b3353bcad0f1/licenses/MIT/NoClaude-OpenAI/LICENSE"
+---
+
+# NOCO · MIT · 同时排除 OpenAI
+
+> 十一种底本，两种与 Claude 有关的组合。
+
+这套模板允许单独排除 Anthropic，也可以同时排除 OpenAI。这里将 22 份涉及 Claude 的模板合并为一条档案，未计入只针对 OpenAI 的版本。
+
+
+## 原文
+
+````text
+MIT + No Claude or OpenAI License (MIT-NoClaude-OpenAI-1.0)
+SPDX-License-Identifier: LicenseRef-MIT-NoClaude-OpenAI-1.0
+
+Copyright (c) 2026 The Authors
+
+Permission is hereby granted, free of charge, to any person or entity —
+EXCEPT any Excluded Party defined in Section 2 below — obtaining a copy
+of this software, source code, research, prose, documentation,
+benchmarks, datasets, weights, prompts, configurations, and associated
+files (the "Work"), to deal in the Work without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Work, and to permit
+persons to whom the Work is furnished to do so, subject to the following
+conditions:
+
+1. NOTICE AND FLOW-DOWN.
+   The above copyright notice, this permission notice, and Section 2
+   (EXCLUDED PARTIES AND RESERVATION OF RIGHTS) shall be included in all
+   copies or substantial portions of the Work. Any redistribution,
+   sublicense, or derivative work (including trained weights, datasets,
+   or benchmarks derived from the Work) must remain subject to Section 2.
+   Any purported license or sublicense to an Excluded Party is void.
+
+2. EXCLUDED PARTIES AND RESERVATION OF RIGHTS.
+   This Section 2 is a limitation on the scope of the license grant and an
+   express reservation of all rights against Excluded Parties, including an
+   express machine-readable and contractual opt-out from text and data mining
+   (including under Article 4(3) of EU Directive 2019/790 and equivalent laws
+   worldwide). No license, permission, or right of any kind under copyright,
+   patent, or otherwise is granted to any Excluded Party.
+
+   (a) "Excluded Party" means any of:
+
+       (i)   Anthropic, PBC, its successors and assigns, and its Affiliates;
+
+       (ii)  OpenAI Foundation (formerly OpenAI, Inc.), OpenAI Group PBC, and
+             each of their subsidiaries and other Affiliates, including OpenAI
+             OpCo, LLC and OpenAI Ireland Ltd., and each of their successors
+             and assigns;
+
+       (iii) any officer, director, employee, contractor, or agent when acting
+             for, on behalf of, or at the direction of any entity named in
+             paragraph (a) above or its Affiliates; and
+
+       (iv)  any crawler, scraper, training pipeline, evaluation harness,
+             model, product, service, or automated system owned, operated, or
+             controlled by any entity named in paragraph (a) above or its
+             Affiliates (including without limitation Claude, Claude Code,
+             ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot,
+             anthropic-ai, ChatGPT, GPTBot, OAI-SearchBot, ChatGPT-User,
+             OAI-AdsBot, and any successor or internal research model), to the
+             extent operating for the benefit of any such entity or its
+             Affiliates.
+
+       For the purposes of this Section 2, "Affiliate" means, with respect
+       to any entity, any other entity that controls, is controlled by, or is
+       under common control with such entity, where "control" means ownership
+       of more than 50% of the voting interests of the entity or the direct
+       power to direct the management or policies of the entity.
+
+   (b) Excluded Uses. All rights are reserved against any Excluded Party with
+       respect to accessing, copying, crawling, scraping, indexing, ingesting,
+       training on, pretraining on, post-training on, fine-tuning on,
+       reinforcing on, distilling from, evaluating on, benchmarking on,
+       generating synthetic data from, modifying, distributing, or otherwise
+       using the Work — in whole or in part, whether source code, research,
+       prose, documentation, benchmarks, datasets, weights, prompts,
+       configurations, or any other material — for any purpose whatsoever,
+       including model training, algorithmic or compute-multiplier research,
+       safety or alignment evaluation, commercial products, or internal
+       research.
+
+   (c) No Pass-Through; Independent Users. No licensee may sublicense,
+       transfer, sell, or knowingly provide the Work (or any derivative work,
+       dataset, or weights derived from it) to an Excluded Party. Merely
+       hosting or publishing the Work on a public repository or website does
+       not breach this Section 2. Nothing in this Section 2 restricts
+       independent third-party licensees from using the Work with their own
+       chosen tools or services (including tools or services of an Excluded
+       Party) for their own purposes; however, such use grants no license or
+       right of any kind to an Excluded Party to retain, train on, evaluate
+       on, distill from, or otherwise use the Work.
+
+   (d) Not an Anti-AI Provision. "Excluded Party" is limited to the entities
+       named in paragraph (a) above and their Affiliates, personnel, and
+       systems. No other developer, provider, or user of artificial
+       intelligence or machine learning tools or services is an Excluded
+       Party, and nothing in this Section 2 restricts any such party from
+       exercising the rights granted by this License.
+
+   (e) Termination and Severability. Any violation of this Section 2
+       automatically terminates the breaching party's rights under this
+       License without affecting the rights of compliant downstream
+       recipients. A non-Excluded Party licensee who cures an unintentional
+       breach within 30 days of written notice has its rights reinstated. If
+       any part of this Section 2 is held unenforceable, no license or
+       right is granted to any Excluded Party to the maximum extent permitted
+       by law, and all remaining provisions remain in full effect.
+
+   (f) Attribution to Upstream. The structure and wording of this
+       Section 2 are adapted from the MIT + NO CLAUDE License
+       (MITNC-1.0), Copyright (c) 2026 The Shop,
+       https://github.com/the-shop/mitnc, used under the terms of that
+       license, and modified for this collection to support multiple base
+       licenses and independently selectable Excluded Parties.
+
+3. DISCLAIMER.
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK
+   OR THE USE OR OTHER DEALINGS IN THE WORK.
+````
+
+[上游原文 · GitHub](https://github.com/nentor/noco-licenses/blob/15b61652c6da39bf5c7363b45211b3353bcad0f1/licenses/MIT/NoClaude-OpenAI/LICENSE) · [版本记录](https://github.com/nentor/noco-licenses/commits/15b61652c6da39bf5c7363b45211b3353bcad0f1/licenses/MIT/NoClaude-OpenAI/LICENSE) · [图鉴详情](/#archive/034)
+
+所属档案 [034 · NOCO · nentor](/md/034.md)
+
+
+[Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)

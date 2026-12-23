@@ -4,7 +4,13 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#f7f5ed" />
-    <meta name="description" content="No Claude 协议图鉴。按作者、协议家族和用途浏览社区变体，查阅原始条款和事件记录。" />
+    <meta
+      name="description"
+      content="No Claude 协议图鉴。按作者、协议家族和用途浏览社区变体，查阅原始条款和事件记录。"
+    />
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="Agent 纯文本索引" />
+    <link rel="alternate" type="text/markdown" href="/md/index.md" title="协议与模板原文" />
+    <link rel="alternate" type="application/json" href="/md/catalog.json" title="NC Archive 资料清单" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="canonical" href="https://nc.moonzj.com/" />
     <meta property="og:url" content="https://nc.moonzj.com/" />
@@ -13,7 +19,19 @@
     <title>NC Archive · 全球 No Claude 协议图鉴</title>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <h1>NC Archive · No Claude 协议图鉴</h1>
+      <p>以下站内资料可直接读取，无需运行 JavaScript。</p>
+      <ul>
+        <li><a href="/llms.txt">Agent 纯文本索引（llms.txt）</a></li>
+        <li><a href="/md/index.md">协议与模板原文</a></li>
+        <li><a href="/md/families.md">协议家族树</a></li>
+        <li><a href="/md/components.md">组件与社区项目</a></li>
+        <li><a href="/md/timeline.md">事件时间线</a></li>
+        <li><a href="/md/catalog.json">JSON 清单</a></li>
+        <li><a href="/llms-full.txt">全文合集</a></li>
+      </ul>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

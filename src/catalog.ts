@@ -4,7 +4,7 @@ export type Entry = (typeof records)[number]
 export const archive = records
 export const categories = ['全部', '经典变体', '独立原创', '模型与数据', '内容创作', '联合抵制', '趣味整活']
 export const creators = new Set(archive.map((entry) => owner(entry))).size
-export const checked = '2026.12.21'
+export const checked = '2026.12.23'
 export const groups = Object.groupBy(archive, (entry) => entry.base)
 export const groupNames = Object.keys(groups)
 export const templates = [
@@ -45,6 +45,42 @@ export const profiles = [
   'Unlicense',
   'Zlib',
 ]
+const naBases = [
+  'AGPL-3.0',
+  'Apache-2.0',
+  'BSD-2-Clause',
+  'BSD-3-Clause',
+  'BSL-1.0',
+  'CC0-1.0',
+  'EPL-2.0',
+  'GPL-2.0',
+  'GPL-3.0',
+  'LGPL-2.1',
+  'MIT',
+  'MPL-2.0',
+  'Unlicense',
+]
+const strictBases = [
+  'AGPL-3.0',
+  'Apache-2.0',
+  'BSD-2-Clause',
+  'BSD-3-Clause',
+  'BSL-1.0',
+  'EPL-2.0',
+  'GPL-2.0',
+  'GPL-3.0',
+  'ISC',
+  'LGPL-3.0',
+  'MIT',
+  'MPL-2.0',
+  'Unlicense',
+]
+export function editions(entry: Entry) {
+  if (entry.name === 'NOCO') return ['仅排除 Anthropic', '同时排除 OpenAI']
+  if (entry.name === 'All License NA') return ['NA 与 MITNA-CS', 'Strict 1.0']
+  return []
+}
+
 export function templatePaths(entry: Entry, both = false): [string, string][] {
   if (entry.name === 'NOCO')
     return templates.map((base) => [
@@ -52,6 +88,15 @@ export function templatePaths(entry: Entry, both = false): [string, string][] {
       'licenses/' + base + '/NoClaude' + (both ? '-OpenAI' : '') + '/LICENSE',
     ])
   if (entry.name === 'No-Anthropic Viral') return profiles.map((base) => [base, 'licenses/' + base + '.txt'])
+  if (entry.name === 'All License NA') {
+    const paths: [string, string][] = naBases.map((base) => [
+      base,
+      'licenses/' + base + (both ? '_NA_STRICT.md' : '_NA.md'),
+    ])
+    if (!both) paths.push(['MITNA-CS', 'licenses/MITna-cs.md'])
+    return paths
+  }
+  if (entry.name === 'Strict NC') return strictBases.map((base) => [base, base + 'NC/LICENSE'])
   return []
 }
 
@@ -66,6 +111,15 @@ export function repoUrl(entry: Entry) {
 }
 export function sourceUrl(entry: Entry, file?: string) {
   return repoUrl(entry) + '/blob/' + entry.commit + '/' + (file || entry.path + '#L' + entry.line)
+}
+const mdSlug = (s: string) =>
+  s
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+export function mdUrl(entry: Entry, base?: string, alternate = false) {
+  const suffix = alternate ? (entry.name === 'NOCO' ? '-openai' : '-strict') : ''
+  return '/md/' + number(entry) + (base ? '-' + mdSlug(base) + suffix : '') + '.md'
 }
 
 const normalize = (s: string) => s.toLowerCase().replace(/[\s._\-/]/g, '')
@@ -83,7 +137,7 @@ export function search(entries: Entry[], category: string, query: string) {
       entry.tagline,
       entry.story,
       ...templatePaths(entry).map(([base]) => base),
-      entry.name === 'No-Anthropic Viral' ? 'Boost Eclipse' : '',
+      entry.base === '多协议模板' && entry.name !== 'NOCO' ? 'Boost Eclipse' : '',
     ].map(normalize)
     return terms.every((term) => haystack.some((value) => value.includes(term)))
   })

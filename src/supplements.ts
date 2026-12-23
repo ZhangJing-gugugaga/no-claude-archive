@@ -1,0 +1,35 @@
+export const supplements = [
+  {
+    id: 1,
+    title: 'zee-rp',
+    kind: '采用实例',
+    url: '/md/001-zee-rp.md',
+    repo: 'LilZeeCN/zee-rp',
+    commit: '9e6d236bb96d819060c54ac9ffebe4cee841566f',
+    path: 'LICENSE',
+  },
+  {
+    id: 1,
+    title: 'open-knowledge-mitnc',
+    kind: '采用实例',
+    url: '/md/001-open-knowledge.md',
+    repo: 'wwxxzz666/open-knowledge-mitnc',
+    commit: 'b90bea3702df64bf3443c3093e16c6e7ce9e8eb5',
+    path: 'LICENSE',
+  },
+  { id: 44, title: 'NAL Lite 1.0', kind: '短版草案', url: '/md/044-lite.md', path: 'LICENSE-LITE' },
+  {
+    id: 78,
+    title: 'NA Strict 1.0',
+    kind: '单独附录',
+    url: '/md/078-strict-addendum.md',
+    path: 'licenses/NA-STRICT-1.0-ADDENDUM.md',
+  },
+  {
+    id: 78,
+    title: 'NA-CS 1.0',
+    kind: '单独附录',
+    url: '/md/078-cs-addendum.md',
+    path: 'licenses/NA-CS-1.0-addendum.md',
+  },
+]

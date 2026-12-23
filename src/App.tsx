@@ -17,15 +17,18 @@ import {
   ArrowUp,
   GitFork,
 } from 'lucide-react'
-import { About, Community, Specimen, Timeline, Tree } from './Atlas'
+import { supplements } from './supplements'
+import { About, AgentGuide, Community, Specimen, Timeline, Tree } from './Atlas'
 import {
   archive,
   categories,
   checked,
+  editions,
   creators,
   groupNames,
   number,
   owner,
+  mdUrl,
   randomEntry,
   readSaved,
   repoUrl,
@@ -41,10 +44,11 @@ const pages = {
   tree: '家族树',
   timeline: '时间线',
   community: '社区周边',
+  agent: 'Agent 文档',
   saved: '我的收藏',
 }
 type Page = keyof typeof pages
-const tabs = ['archive', 'tree', 'timeline', 'community'] as const
+const tabs = ['archive', 'tree', 'timeline', 'community', 'agent'] as const
 
 function readRoute() {
   const [segment, id] = location.hash.slice(1).split('/')
@@ -54,7 +58,14 @@ function readRoute() {
 
 function GithubMark({ size = 18 }: { size?: number }) {
   return (
-    <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      aria-hidden="true"
+      focusable="false"
+    >
       <path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.41-5.25 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z" />
     </svg>
   )
@@ -215,6 +226,7 @@ function Details({
   const index = pool.indexOf(entry)
   const author = owner(entry)
   const options = templatePaths(entry, both)
+  const extras = supplements.filter((s) => s.id === entry.id)
   const siblings = archive.filter((other) => other.name === entry.name && other.id !== entry.id)
   async function copy() {
     try {
@@ -261,17 +273,17 @@ function Details({
           <dd>{entry.base}</dd>
         </div>
         <div>
-          <dt>个人使用 Claude</dt>
+          <dt>{entry.base === 'Elemental Formation' ? '被排除方使用作品' : '个人使用 Claude'}</dt>
           <dd className="accent">{entry.policy}</dd>
         </div>
       </dl>
       <p className="story">{entry.story}</p>
       {options.length > 0 && (
         <section className="noco">
-          <h3>查看模板原文</h3>
-          {entry.name === 'NOCO' && (
+          <h3>模板原文 · 本站 MD</h3>
+          {editions(entry).length > 0 && (
             <div className="switch">
-              {['仅排除 Anthropic', '同时排除 OpenAI'].map((text, i) => (
+              {editions(entry).map((text, i) => (
                 <button key={text} aria-pressed={both === !!i} onClick={() => setBoth(!!i)}>
                   {text}
                 </button>
@@ -279,8 +291,8 @@ function Details({
             </div>
           )}
           <div className="references">
-            {options.map(([base, path]) => (
-              <a href={sourceUrl(entry, path)} target="_blank" rel="noreferrer" key={base}>
+            {options.map(([base]) => (
+              <a href={mdUrl(entry, base, both)} target="_blank" rel="noreferrer" key={base}>
                 {base} <ArrowUpRight size={14} />
               </a>
             ))}
@@ -298,36 +310,44 @@ function Details({
           ))}
         </div>
       )}
-      {entry.id === 1 && (
+      {extras.length > 0 && (
         <div className="references related">
-          采用实例
-          <a
-            href="https://github.com/LilZeeCN/zee-rp/blob/9e6d236bb96d819060c54ac9ffebe4cee841566f/LICENSE"
-            target="_blank"
-            rel="noreferrer"
-          >
-            zee-rp <ArrowUpRight size={14} />
-          </a>
-          <a
-            href="https://github.com/wwxxzz666/open-knowledge-mitnc/blob/b90bea3702df64bf3443c3093e16c6e7ce9e8eb5/LICENSE"
-            target="_blank"
-            rel="noreferrer"
-          >
-            open-knowledge-mitnc <ArrowUpRight size={14} />
-          </a>
+          {extras[0].kind}
+          {extras.map((s) => (
+            <span className="extra-links" key={s.url}>
+              <a href={s.url} target="_blank" rel="noreferrer">
+                {s.title} · MD
+              </a>
+              <a
+                href={
+                  s.repo
+                    ? 'https://github.com/' + s.repo + '/blob/' + s.commit + '/' + s.path
+                    : sourceUrl(entry, s.path)
+                }
+                aria-label={s.title + ' 上游原文'}
+                title="上游原文"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <ArrowUpRight size={15} />
+              </a>
+            </span>
+          ))}
         </div>
       )}
-      {entry.name === 'NAL' && (
-        <div className="references">
-          <a href={sourceUrl(entry, 'LICENSE-LITE')} target="_blank" rel="noreferrer">
-            另读 Lite 草案 <ArrowUpRight size={14} />
-          </a>
-        </div>
-      )}
-      <p className="caution">社区文本 · 中文解读仅供查阅，请以对应版本的原文为准。</p>
+      <p className="caution">站内 MD 收录核对时的原文。上游原文与版本记录在 GitHub 打开。</p>
       <div className="detail-actions">
         <a className="solid" href={sourceUrl(entry)} target="_blank" rel="noreferrer">
-          查看原文 <ExternalLink size={16} />
+          上游原文 <ExternalLink size={16} />
+        </a>
+        <a
+          className="history-link"
+          aria-label="Markdown 原文"
+          href={mdUrl(entry)}
+          target="_blank"
+          rel="noreferrer"
+        >
+          站内 MD <ArrowUpRight size={15} />
         </a>
         <a
           className="history-link"
@@ -470,6 +490,8 @@ export default function App() {
         <Tree open={open} />
       ) : page === 'community' ? (
         <Community />
+      ) : page === 'agent' ? (
+        <AgentGuide open={open} />
       ) : page === 'timeline' ? (
         <Timeline open={open} />
       ) : (

@@ -1,9 +1,11 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { existsSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import {
   archive,
   categories,
+  editions,
+  mdUrl,
   number,
   owner,
   randomEntry,
@@ -18,8 +20,11 @@ test('档案编号和上游来源唯一，每份档案都有对应图版和提�
   for (const e of archive) {
     assert.ok(categories.slice(1).includes(e.category))
     assert.match(e.commit, /^[0-9a-f]{40}(?:[0-9a-f]{24})?$/)
-    assert.match(sourceUrl(e), /^https:\/\/github\.com\/[^/]+\/[^/]+\/blob\/[0-9a-f]{40}(?:[0-9a-f]{24})?\/.+#L[1-9]\d*$/)
-    assert.equal(new URL(sourceUrl(e)).pathname, "/" + e.repo + "/blob/" + e.commit + "/" + e.path)
+    assert.match(
+      sourceUrl(e),
+      /^https:\/\/github\.com\/[^/]+\/[^/]+\/blob\/[0-9a-f]{40}(?:[0-9a-f]{24})?\/.+#L[1-9]\d*$/,
+    )
+    assert.equal(new URL(sourceUrl(e)).pathname, '/' + e.repo + '/blob/' + e.commit + '/' + e.path)
     assert.ok(existsSync('public/plate-' + Math.ceil(e.id / 9) + '.webp'))
     assert.ok(e.name && e.story && e.policy && e.tagline)
   }
@@ -43,7 +48,17 @@ test('模板按上游目录去重，检索可找到只存在于套装中的底�
       [...templatePaths(e), ...templatePaths(e, true)].map(([, path]) => sourceUrl(e, path)),
     ),
   )
-  assert.equal(urls.size, 44)
+  assert.equal(urls.size, 84)
+  for (const [name, count] of [
+    ['NOCO', 22],
+    ['No-Anthropic Viral', 22],
+    ['All License NA', 27],
+    ['Strict NC', 13],
+  ]) {
+    const entry = archive.find((e) => e.name === name)
+    const paths = [false, true].flatMap((alt) => templatePaths(entry, alt).map(([, path]) => path))
+    assert.equal(new Set(paths).size, count)
+  }
   assert.ok([...urls].every((url) => !url.includes('/NoOpenAI/')))
   for (const term of ['CC0', 'Unlicense', 'EPL-2.0', 'BSL-1.0', 'Zlib'])
     assert.ok(search(archive, '全部', term).some((e) => e.name === 'No-Anthropic Viral'))
@@ -59,3 +74,91 @@ test('随机浏览尊重筛选，不连续重复，有且仅有一条时仍可�
   assert.equal(randomEntry(pool.slice(0, 1), pool[0]), pool[0])
 })
 
+test('各版本模板与独立档案的 MD 路径唯一，内容对应指定提交、文件和证据行', () => {
+  const documents = new Set()
+  function verify(entry, url, file) {
+    assert.ok(!documents.has(url), url)
+    documents.add(url)
+    const text = readFileSync('public' + url, 'utf8').replaceAll('\r\n', '\n')
+    assert.ok(text.includes('source: "' + sourceUrl(entry, file) + '"'), url)
+    const body = text.split(/\n`{4,5}text\n/)[1]
+    assert.match(body, /anthropic|claude/i, url)
+    if (!file) assert.ok(body.split('\n')[entry.line - 1]?.trim(), url)
+  }
+  for (const entry of archive) {
+    verify(entry, mdUrl(entry))
+    for (const alt of editions(entry).length ? [false, true] : [false]) {
+      for (const [base, file] of templatePaths(entry, alt)) verify(entry, mdUrl(entry, base, alt), file)
+    }
+  }
+  assert.equal(documents.size, archive.length + 84)
+})
+
+test('Agent 从 llms.txt 仅沿站内路径能到达全部文档和组件', () => {
+  const read = (url) => new TextDecoder('utf-8', { fatal: true }).decode(readFileSync('public' + url))
+  const catalog = JSON.parse(read('/md/catalog.json'))
+  const { documents, components, guides } = catalog
+  assert.equal(documents.length, 219)
+  assert.equal(components.length, 15)
+  const paths = [...guides, ...documents.map((d) => d.url), ...components.map((r) => r.url)]
+  assert.equal(new Set(paths).size, paths.length)
+  const seen = new Set(['/llms.txt'])
+  for (const url of seen) {
+    const body = read(url)
+    if (!url.endsWith('.md') && url !== '/llms.txt') continue
+    const guide = body.replace(/^(\x60{4,})text\r?\n[\s\S]*?^\1\r?$/gm, '')
+    for (const [, href] of guide.matchAll(/\]\((\/[^)]+)\)/g)) {
+      if (!href.startsWith('/#')) seen.add(href)
+    }
+  }
+  const all = read('/llms-full.txt')
+  for (const path of paths) {
+    assert.ok(seen.has(path), path)
+    assert.ok(all.includes('## ' + path + '\n\n' + read(path).trimEnd()), path)
+  }
+  for (const url of ['/md/catalog.json', '/llms-full.txt']) assert.ok(seen.has(url))
+  for (const d of documents) {
+    const md = read(d.url)
+    assert.ok(md.includes('source: ' + JSON.stringify(d.source)), d.url)
+    assert.ok(d.source.includes('/' + d.repo + '/blob/' + d.commit + '/' + d.path), d.url)
+    assert.match(md, /^## 原文\r?\n\r?\n\x60{4,}text\r?\n[\s\S]+/m)
+  }
+})
+
+test('网页与文档使用相同的组件、家族和时间线数据', async () => {
+  const { events } = await import('../src/events.ts')
+  const read = (url) => readFileSync('public' + url, 'utf8')
+  const catalog = JSON.parse(read('/md/catalog.json'))
+  const resources = JSON.parse(readFileSync('src/resources.json', 'utf8'))
+  assert.equal(catalog.events.length, events.length)
+  assert.deepEqual(
+    catalog.components.map((c) => c.slug),
+    resources.map((c) => c.slug),
+  )
+  for (const event of events) assert.ok(read('/md/timeline.md').includes(event.body))
+  for (const e of archive)
+    for (const file of ['index', 'families', 'timeline']) {
+      assert.ok(read('/md/' + file + '.md').includes('(' + mdUrl(e) + ')'), e.name)
+    }
+  for (const r of resources) {
+    const doc = read('/md/components/' + r.slug + '.md')
+    assert.ok(doc.includes(r.usage) && doc.includes(r.commit), r.slug)
+    for (const loc of r.locations) assert.ok(doc.includes(r.repo + '/blob/' + r.commit + '/' + loc))
+    for (const id of r.related) assert.ok(doc.includes('(' + mdUrl(archive.find((e) => e.id === id)) + ')'))
+  }
+})
+
+test('静态服务器缺少 charset 时仍可识别中文，JSON 保持标准 UTF-8', () => {
+  const raw = readFileSync('public/md/catalog.json', 'utf8')
+  const { guides, documents, components } = JSON.parse(raw)
+  for (const url of [
+    ...guides,
+    '/llms.txt',
+    '/llms-full.txt',
+    ...[...documents, ...components].map((d) => d.url),
+  ]) {
+    const text = readFileSync('public' + url, 'utf8')
+    assert.equal(text.charCodeAt(0), 0xfeff, url)
+    assert.notEqual(text.charCodeAt(1), 0xfeff, url)
+  }
+})
