@@ -4,7 +4,7 @@ kind: "短版草案"
 repo: "LSwzx/not-anthropic-license"
 commit: "820da1930ece071863d1eb199a058fefd241d46e"
 path: "LICENSE-LITE"
-checked: "2026-12-23"
+checked: "2026-12-25"
 source: "https://github.com/LSwzx/not-anthropic-license/blob/820da1930ece071863d1eb199a058fefd241d46e/LICENSE-LITE"
 ---
 

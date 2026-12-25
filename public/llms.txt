@@ -1,6 +1,6 @@
 ﻿# NC Archive · No Claude 协议图鉴
 
-> 截至 2026-12-23，本期整理了 90 份档案、84 份套装模板、5 份补充文本、40 份 No Claude Kit 材料和 14 项工具及社区项目。
+> 截至 2026-12-25，本期整理了 97 份档案、141 份套装模板、9 份补充文本、40 份 No Claude Kit 材料和 14 项工具及社区项目。
 
 站内路径从当前站点根目录解析，直接 GET 可读取 UTF-8 文本，无需 JavaScript 或登录。只访问本站即可查阅全部收录资料。能访问外网时，还可用 source 和 upstream 字段核对 GitHub 原文或项目官网。
 
@@ -130,3 +130,10 @@
 - [088 · EF-NDNA-Silicon v1.0 · Canonique](/md/088.md) · 不让改动内容，允许原样换包装。
 - [089 · EF-NDNCNA-Carbon v1.0 · Canonique](/md/089.md) · 三个缩写同时出现，各管一件事。
 - [090 · EF-NDNCNA-Silicon v1.0 · Canonique](/md/090.md) · 禁改、非商用，还得给网络用户源码。
+- [091 · GPLNC v1.0 · CodeOfMe](/md/091.md) · GPL 的传播义务，配上针对 Anthropic 的排除条款。
+- [092 · AGPLNA v3.1 · StarsailsClover](/md/092.md) · 将许可成立与实际访问事件绑定。
+- [093 · CIC-NA v1.0 · ProgrammedSoul](/md/093.md) · 让创作者选择署名、商业使用和改作条件，同时排除 Anthropic。
+- [094 · ALNC v2.0 · Kyf-eng](/md/094.md) · Apache 风格专利授权，明确禁止把覆盖材料交给 Claude。
+- [095 · NC-X v1.0 · xiaLingLuo](/md/095.md) · 同一套严格排除逻辑，应用于多种底本。
+- [096 · APACHENC v1.0 · monikalnbo](/md/096.md) · 将 Apache 原文与 NO CLAUDE 排除部分分开。
+- [097 · ApacheNC v1.0 · Kaiser0733](/md/097.md) · 在 Apache 的九条之后追加排除 Anthropic 的第十条。

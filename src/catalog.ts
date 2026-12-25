@@ -4,7 +4,7 @@ export type Entry = (typeof records)[number]
 export const archive = records
 export const categories = ['全部', '经典变体', '独立原创', '模型与数据', '内容创作', '联合抵制', '趣味整活']
 export const creators = new Set(archive.map((entry) => owner(entry))).size
-export const checked = '2026.12.23'
+export const checked = '2026.12.25'
 export const groups: Record<string, Entry[]> = Object.create(null)
 for (const entry of archive) (groups[entry.base] ??= []).push(entry)
 export const groupNames = Object.keys(groups)
@@ -97,6 +97,8 @@ export function templatePaths(entry: Entry, both = false): [string, string][] {
     if (!both) paths.push(['MITNA-CS', 'licenses/MITna-cs.md'])
     return paths
   }
+  if (entry.name === 'CIC-NA') return ["CIC-NA-BY", "CIC-NA-BY-NC", "CIC-NA-BY-NC-ND", "CIC-NA-BY-NC-SA", "CIC-NA-BY-ND", "CIC-NA-BY-SA", "CIC-NA-NC", "CIC-NA-NC-ND", "CIC-NA-NC-SA", "CIC-NA-ND", "CIC-NA-SA"].map((base) => [base, 'licenses/' + base + '-1.0.txt'])
+  if (entry.name === 'NC-X') return ["0BSD", "AFL-3.0", "AGPL-3.0-only", "Apache-2.0", "Artistic-2.0", "BSD-2-Clause-Patent", "BSD-2-Clause", "BSD-3-Clause-Clear", "BSD-3-Clause", "BSD-4-Clause", "BSL-1.0", "BlueOak-1.0.0", "CC-BY-4.0", "CC-BY-SA-4.0", "CC0-1.0", "CECILL-2.1", "CERN-OHL-P-2.0", "CERN-OHL-S-2.0", "CERN-OHL-W-2.0", "ECL-2.0", "EPL-1.0", "EPL-2.0", "EUPL-1.1", "EUPL-1.2", "GFDL-1.3-only", "GPL-2.0-only", "GPL-3.0-only", "ISC", "LGPL-2.1-only", "LGPL-3.0-only", "LPPL-1.3c", "MIT-0", "MPL-2.0", "MS-PL", "MS-RL", "MulanPSL-2.0", "NCSA", "ODbL-1.0", "OFL-1.1", "OSL-3.0", "PostgreSQL", "UPL-1.0", "Unlicense", "Vim", "WTFPL", "Zlib"].map((base) => [base, 'xversion-licenses/' + base + '-x.txt'])
   if (entry.name === 'Strict NC') return strictBases.map((base) => [base, base + 'NC/LICENSE'])
   return []
 }

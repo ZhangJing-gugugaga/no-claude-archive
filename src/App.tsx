@@ -382,11 +382,11 @@ function Details({
       )}
       {extras.length > 0 && (
         <div className="references related">
-          {extras[0].kind}
+          补充资料
           {extras.map((s) => (
             <span className="extra-links" key={s.url}>
               <a href={s.url} target="_blank" rel="noreferrer">
-                {s.title} · MD
+                {s.kind} · {s.title} · MD
               </a>
               <a
                 href={

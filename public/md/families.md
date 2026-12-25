@@ -26,7 +26,7 @@
 - [063 · MITNCL v1.0 · ambushalgorithm](/md/063.md) · 限制工具 · 一张名单同时列了五组 AI 公司。
 - [069 · MIT No Anthropic · Haohao-end](/md/069.md) · 限制工具 · 产品里附带的副本也要保留许可。
 
-## Apache 2.0 · 11
+## Apache 2.0 · 14
 
 - [002 · ApacheNC v1.0 · PolyWorldModel](/md/002.md) · 自主选用 · 名叫 Apache，读起来却像 MIT。
 - [022 · APACHE2.0NC v1.0 · tacticodotai](/md/022.md) · 依情形判断 · 无意违规，还有三十天的补救期。
@@ -39,19 +39,23 @@
 - [037 · NoAnt v0.5 · sakura-madoromi](/md/037.md) · 依情形判断 · 看材料送往哪里，也看工具叫什么。
 - [066 · Apache No Anthropic · Haohao-end](/md/066.md) · 限制工具 · 除了标明改动，还单列专利诉讼。
 - [070 · APNC v1.0 · XiaoYuan151](/md/070.md) · 自主选用 · 在第 10 条加例外，分发条款也跟着改。
+- [094 · ALNC v2.0 · Kyf-eng](/md/094.md) · 限制工具 · Apache 风格专利授权，明确禁止把覆盖材料交给 Claude。
+- [096 · APACHENC v1.0 · monikalnbo](/md/096.md) · 自主选用 · 将 Apache 原文与 NO CLAUDE 排除部分分开。
+- [097 · ApacheNC v1.0 · Kaiser0733](/md/097.md) · 依情形判断 · 在 Apache 的九条之后追加排除 Anthropic 的第十条。
 
-## GPL 3.0 · 4
+## GPL 3.0 · 5
 
 - [003 · GPLNC v1.0 · PerryLink](/md/003.md) · 限制工具 · 共享源码，但别让 Claude 经手。
 - [019 · GPL3NC v1.0 · LLL0u1s](/md/019.md) · 限制工具 · 从公司到每位用户，限制跟着作品走。
 - [068 · GPL No Anthropic · Haohao-end](/md/068.md) · 限制工具 · 私下修改和分发二进制，要求不同。
 - [071 · GPLv3NC v1.0 · chiraitori](/md/071.md) · 自主选用 · 先写排除条款，再附上 GPLv3 全文。
+- [091 · GPLNC v1.0 · CodeOfMe](/md/091.md) · 自主选用 · GPL 的传播义务，配上针对 Anthropic 的排除条款。
 
 ## WTFPL · 1
 
 - [004 · WTFPLNC v1.0 · Ctrl-Creeper](/md/004.md) · 自主选用 · 想干什么都行？有一个例外。
 
-## AGPL 3.0 · 7
+## AGPL 3.0 · 8
 
 - [005 · AGPLNC v1.0 · l1n80x](/md/005.md) · 自主选用 · 改完放在服务器上，源码也要让用户看。
 - [017 · AGPLv3.0NC v1.0 · pandakingpunc](/md/017.md) · 讽刺作品 · 作者把「请别用」写在了最前面。
@@ -60,6 +64,7 @@
 - [073 · AGPLNC v1.0 · idkwhodatis](/md/073.md) · 依情形判断 · 自选工具与上传作品，分成两件事。
 - [074 · AGPLNC Strict v3.0 · suqi8](/md/074.md) · 限制工具 · 自动路由和备用模型也在检查范围。
 - [075 · AGPL-NC v1.0 · Celeritas2026](/md/075.md) · 限制工具 · 没有发出副本，也要给网络用户源码。
+- [092 · AGPLNA v3.1 · StarsailsClover](/md/092.md) · 依情形判断 · 将许可成立与实际访问事件绑定。
 
 ## MPL 2.0 · 3
 
@@ -127,12 +132,14 @@
 - [032 · NAA v1.0 · GHOST-AKU](/md/032.md) · 自主选用 · 把排除条款拆下来，单独做成附录。
 - [077 · NANC v1.4 · 732857315](/md/077.md) · 限制工具 · 限制什么时候解除？作者给了一个条件。
 
-## 多协议模板 · 4
+## 多协议模板 · 6
 
 - [034 · NOCO · nentor](/md/034.md) · 自主选用 · 十一种底本，两种与 Claude 有关的组合。
 - [038 · No-Anthropic Viral v1.0 · jiwangyihao](/md/038.md) · 限制工具 · 22 份不同的文本，共用一套传递规则。
 - [078 · All License NA · 48ytw4q7zg-sudo](/md/078.md) · 限制工具 · 13 种底本各有两版，还多出一份 MIT。
 - [079 · Strict NC v2.0 · Taku0org](/md/079.md) · 限制工具 · 从 ISC 到 Unlicense，13 份严格版。
+- [093 · CIC-NA v1.0 · ProgrammedSoul](/md/093.md) · 自主选用 · 让创作者选择署名、商业使用和改作条件，同时排除 Anthropic。
+- [095 · NC-X v1.0 · xiaLingLuo](/md/095.md) · 限制工具 · 同一套严格排除逻辑，应用于多种底本。
 
 ## 保留声明 · 1
 

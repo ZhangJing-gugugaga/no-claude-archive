@@ -74,6 +74,14 @@ MITNCM 从时间、Token 用量、调用次数和费用四个维度衡量 Claude
 - [048 · OCNA v1.0 · fyihang](/md/048.md)
 - [059 · MITNC Strict v1.0 · eli32-vlc](/md/059.md)
 
+## 2026-12-24 · MITNC 从 No Claude 转向 No Capture
+
+The Shop 发布 MITNC 1.1，将点名排除替换为针对不对称研究限制和 VIP 能力门槛的行为规则，并保留 1.0 原文。本站按系列跟踪后续版本，不另增编号。
+
+- [001 · MITNC v1.0 · the-shop](/md/001.md)
+
+外部出处 · [上游提交](https://github.com/the-shop/mitnc/commit/8dea197056e82416279401cd7223d6ff8ad0f198)
+
 ## 按仓库创建日期查看全部档案
 
 - 2026-12-19 · [001 · MITNC v1.0 · the-shop](/md/001.md)
@@ -132,6 +140,10 @@ MITNCM 从时间、Token 用量、调用次数和费用四个维度衡量 Claude
 - 2026-12-20 · [088 · EF-NDNA-Silicon v1.0 · Canonique](/md/088.md)
 - 2026-12-20 · [089 · EF-NDNCNA-Carbon v1.0 · Canonique](/md/089.md)
 - 2026-12-20 · [090 · EF-NDNCNA-Silicon v1.0 · Canonique](/md/090.md)
+- 2026-12-20 · [092 · AGPLNA v3.1 · StarsailsClover](/md/092.md)
+- 2026-12-20 · [093 · CIC-NA v1.0 · ProgrammedSoul](/md/093.md)
+- 2026-12-20 · [094 · ALNC v2.0 · Kyf-eng](/md/094.md)
+- 2026-12-20 · [097 · ApacheNC v1.0 · Kaiser0733](/md/097.md)
 - 2026-12-21 · [031 · BY-NC-SA-NCA v1.0 · UNIEPOpep](/md/031.md)
 - 2026-12-21 · [035 · OnlyNoAnthropic · bajibaji](/md/035.md)
 - 2026-12-21 · [040 · MITNCR v1.0 · HunLuanZhiZhu](/md/040.md)
@@ -166,3 +178,6 @@ MITNCM 从时间、Token 用量、调用次数和费用四个维度衡量 Claude
 - 2026-12-22 · [059 · MITNC Strict v1.0 · eli32-vlc](/md/059.md)
 - 2026-12-22 · [061 · DC-MIT-R v1.0 · HezyyyCode](/md/061.md)
 - 2026-12-22 · [079 · Strict NC v2.0 · Taku0org](/md/079.md)
+- 2026-12-22 · [091 · GPLNC v1.0 · CodeOfMe](/md/091.md)
+- 2026-12-22 · [095 · NC-X v1.0 · xiaLingLuo](/md/095.md)
+- 2026-12-24 · [096 · APACHENC v1.0 · monikalnbo](/md/096.md)

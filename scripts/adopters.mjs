@@ -13,7 +13,7 @@ const date = (s) => assert.ok(typeof s === 'string' && s.endsWith('Z') && Number
 const revision = /^(?:[a-f0-9]{40}|[a-f0-9]{64})$/
 date(raw.updated)
 const repositories = raw.repositories
-  .filter((r) => r.fork === false && r.license === 'MITNC')
+  .filter((r) => r.fork === false && r.license === 'MITNC' && r.version === '1.0')
   .map(({ id, name, owner, language, stars, events, checked, stale, head, path }) => {
     const { type, date: adopted, previous, seen, sha, target } = events.at(-1)
     assert.equal(target, 'MITNC')
@@ -22,7 +22,7 @@ const repositories = raw.repositories
     assert.match(head, revision)
     assert.match(sha, revision)
     assert.ok([id, owner, stars].every(Number.isSafeInteger))
-    assert.ok(['Migrated', 'Added', 'Born', 'Unknown'].includes(type))
+    assert.ok(['Migrated', 'Added', 'Born', 'Unknown', 'Downgraded'].includes(type))
     assert.ok(typeof language === 'string' && typeof previous === 'string')
     for (const t of [checked, seen, adopted]) date(t)
     return { id, name, owner, language, stars, type, previous, adopted, seen, checked,

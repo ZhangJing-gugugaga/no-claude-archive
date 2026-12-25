@@ -19,7 +19,7 @@
 | 路径 | 用途 |
 | --- | --- |
 | [`/llms.txt`](public/llms.txt) | 阅读路线、全部档案和组件入口 |
-| [`/md/index.md`](public/md/index.md) | 按编号、作者与版本查找 90 份档案、84 份模板和 5 份补充文本 |
+| [`/md/index.md`](public/md/index.md) | 按编号、作者与版本查找 97 份档案、141 份模板和 9 份补充文本 |
 | [`/md/001.md`](public/md/001.md) | 单份档案示例，含中文解读、完整原文和固定提交 |
 | [`/md/families.md`](public/md/families.md) | 按底本或创作思路分组的家族树 |
 | [`/md/components.md`](public/md/components.md) | 9 项工具与组件、5 项社区项目的说明和链接 |
@@ -51,7 +51,7 @@
 
 使用 `npm run adopters` 从 [上游 API](https://mitncpulse.dev/api/v1.json) 更新，遵守上游至少五分钟的请求间隔。也可运行 `npm run adopters -- 快照文件路径` 导入已有原始快照。同步生成 `public/mitnc.json` 和 `src/adoption-summary.json`，两者应一起构建。保留 [nagisanzenin 的 MITNC-1.0 许可与第 2 条限制](public/notices/mitnc-pulse.txt)，导出文件的 notice 字段含完整文本。未复制各仓库的许可文件。
 
-按 repositories 逐行读取。adopted 是最后一次采用提交的 UTC 时间，seen 是追踪器发现该事件的时间，趋势按 seen 累计，含补录。原协议占比只在最后一次事件为 Migrated 的仓库中计算。Added 表示父提交没有检测到支持的根许可文件，Born 为初始提交，Unknown 为来源未定。stale 表示复核失败，保留上次结果。按 name 拼接 GitHub 仓库地址，`/blob/{head}/{path}` 查快照原文，`/commit/{sha}` 查采用提交。
+按 repositories 逐行读取。adopted 是最后一次采用提交的 UTC 时间，seen 是追踪器发现该事件的时间，趋势按 seen 累计，含补录。原协议占比只在最后一次事件为 Migrated 的仓库中计算。Added 表示父提交没有检测到支持的根许可文件，Born 为初始提交，Unknown 为来源未定；Downgraded 表示从 1.1 回退到 1.0，不计入 Migrated 迁移来源。stale 表示复核失败，保留上次结果。按 name 拼接 GitHub 仓库地址，`/blob/{head}/{path}` 查快照原文，`/commit/{sha}` 查采用提交。
 
 ## 元素周期表
 
@@ -61,18 +61,18 @@
 
 ## 数据口径
 
-2026-12-23 核对。90 条档案来自 65 个 GitHub 仓库所有者，含个人和组织。分支归类说明文本所借鉴的底本或创作思路。这个目录记录了公开检索到的社区文本，无法代表全网完整数量。日期是上游仓库创建日（UTC）。协议草案、附录和讽刺作品也可以入藏，正文中说明其性质。针对主体限制使用的条款不符合 OSI 开放源代码定义第 5 条。
+2026-12-25 核对。97 条档案来自 72 个 GitHub 仓库所有者，含个人和组织。分支归类说明文本所借鉴的底本或创作思路。这个目录记录了公开检索到的社区文本，无法代表全网完整数量。日期是上游仓库创建日（UTC）。协议草案、附录和讽刺作品也可以入藏，正文中说明其性质。针对主体限制使用的条款不符合 OSI 开放源代码定义第 5 条。
 
 - 识别同名条目时，核对作者、原文路径和提交。普通采用实例不单独编号。
-- NOCO 在 11 种底本上各收录两种排除组合。No-Anthropic Viral 的 22 份独立文本按一个系列展示。All License NA 另有 13 种底本的两个版本和 MITNA-CS。Strict NC 有 13 份模板。四套合计 84 份模板，已归入对应档案，不能与 90 相加。
+- NOCO 在 11 种底本上各收录两种排除组合。No-Anthropic Viral 的 22 份独立文本按一个系列展示。All License NA 另有 13 种底本的两个版本和 MITNA-CS。Strict NC 有 13 份模板。CIC-NA 另有 11 份选项文本，NC-X 另有 46 份自创 X 版底本，均排除与根 LICENSE 相同的原文。六套合计 141 份模板，已归入对应档案，不能与 97 相加。MITNC v1.1（No Capture）、AGPLv3.0NC 1.1、AGPL-3.0-NC 改名文本及 FAPL 1.1 作为已有档案的后续版本收录，原主档与编号不变。
 - 社区周边单独展示 9 项工具与组件、5 项社区项目。
-- 版本记录和正文链接均从本次核对的提交出发。工具使用一栏是中文摘要，详细限制和例外以作者原文为准。
+- 采用统计使用 MITNC Pulse 明确标记为 1.0 且非 fork 的仓库；1.1 与其他版本不混入 1.0 统计。版本记录和正文链接均从本次核对的提交出发。工具使用一栏是中文摘要，详细限制和例外以作者原文为准。
 - 站点为静态快照，站内副本可独立阅读。
 
 ## 维护
 
 1. 在 src/archive.json 追加记录。保留已有数字 ID，收藏和详情地址依赖它。核对实际协议文件、GitHub 返回的完整提交 ID（40 或 64 位）、证据行号、仓库创建日和文本标题。请勿把未验证的 README 徽章列作实际采用。
-2. src/catalog.ts 维护分类、模板路径、搜索规则和核对日期。src/events.ts 维护事件，src/resources.json 维护组件说明、核对提交、仓库路径和关联档案。src/supplements.ts 维护 NAL Lite、两份独立附录和两个采用实例。src/Atlas.tsx 负责展示。新增版本前先检查同名记录与原文差异。
+2. src/catalog.ts 维护分类、模板路径、搜索规则和核对日期。src/events.ts 维护事件，src/resources.json 维护组件说明、核对提交、仓库路径和关联档案。src/supplements.ts 维护 MITNC 1.1 后续版本、NAL Lite、两份独立附录和两个采用实例。src/Atlas.tsx 负责展示。新增版本前先检查同名记录与原文差异。
 3. public/plate-N.webp 每张 3 × 3，条目按编号从左到右、从上到下取图。每九个新条目需增加一张独立图版。public/instruments.webp 用于社区工具图示。public/archivist.webp 与图版为本次生成的插画，均非作者官方标志。
 4. 数据变更后依次执行 `npm run md`、`npm test`、`npm run lint` 和 `npm run build`。检查 Git 差异中的提交、正文与数量，在桌面和手机宽度下检验站内与上游链接。
 

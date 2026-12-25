@@ -2,7 +2,7 @@
 
 [Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
 
-工具与组件 · 采用快照 · 核对日期 2026-12-23
+工具与组件 · 采用快照 · 核对日期 2026-12-25
 
 按提交查看项目何时采用、更改或移除 MITNC。可通过 RSS 订阅，也能读取 JSON。
 

@@ -92,6 +92,8 @@ test('许可预览只改变颜色，不使用参考实现品牌，保留九种�
 
 test('档案编号和上游来源唯一，每份档案都有对应图版和提交记录', () => {
   assert.equal(new Set(archive.map(number)).size, archive.length)
+  const names = [...new Set(archive.map(e => e.base))]
+  assert.equal(new Set(names.map(name => name.toLowerCase().replace(/[^a-z0-9\u4e00-\u9fff]/g, ''))).size, names.length)
   assert.equal(new Set(archive.map((e) => e.repo + '/' + e.path)).size, archive.length)
   for (const e of archive) {
     assert.ok(categories.slice(1).includes(e.category))
@@ -124,12 +126,14 @@ test('模板按上游目录去重，检索可找到只存在于套装中的底�
       [...templatePaths(e), ...templatePaths(e, true)].map(([, path]) => sourceUrl(e, path)),
     ),
   )
-  assert.equal(urls.size, 84)
+  assert.equal(urls.size, 141)
   for (const [name, count] of [
     ['NOCO', 22],
     ['No-Anthropic Viral', 22],
     ['All License NA', 27],
     ['Strict NC', 13],
+    ['CIC-NA', 11],
+    ['NC-X', 46],
   ]) {
     const entry = archive.find((e) => e.name === name)
     const paths = [false, true].flatMap((alt) => templatePaths(entry, alt).map(([, path]) => path))
@@ -167,14 +171,14 @@ test('各版本模板与独立档案的 MD 路径唯一，内容对应指定提�
       for (const [base, file] of templatePaths(entry, alt)) verify(entry, mdUrl(entry, base, alt), file)
     }
   }
-  assert.equal(documents.size, archive.length + 84)
+  assert.equal(documents.size, archive.length + 141)
 })
 
 test('Agent 从 llms.txt 仅沿站内路径能到达全部文档和组件', () => {
   const read = (url) => new TextDecoder('utf-8', { fatal: true }).decode(readFileSync('public' + url))
   const catalog = JSON.parse(read('/md/catalog.json'))
   const { documents, components, guides } = catalog
-  assert.equal(documents.length, 219)
+  assert.equal(documents.length, 287)
   assert.equal(components.length, 14)
   const paths = [...guides, ...documents.map((d) => d.url), ...components.map((r) => r.url)]
   assert.equal(new Set(paths).size, paths.length)

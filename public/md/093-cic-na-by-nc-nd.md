@@ -1,0 +1,139 @@
+﻿---
+id: 93
+title: "CIC-NA v1.0 · CIC-NA-BY-NC-ND"
+name: "CIC-NA"
+version: "1.0"
+category: "内容创作"
+base: "CIC-NA-BY-NC-ND"
+policy: "自主选用"
+repo: "ProgrammedSoul/CIC-NA"
+commit: "9883d575d0ffa400f6086fc682bf48da7d6162c9"
+path: "licenses/CIC-NA-BY-NC-ND-1.0.txt"
+created: "2026-12-20"
+checked: "2026-12-25"
+source: "https://github.com/ProgrammedSoul/CIC-NA/blob/9883d575d0ffa400f6086fc682bf48da7d6162c9/licenses/CIC-NA-BY-NC-ND-1.0.txt"
+---
+
+# CIC-NA v1.0 · CIC-NA-BY-NC-ND
+
+> 让创作者选择署名、商业使用和改作条件，同时排除 Anthropic。
+
+该系列借鉴 Creative Commons 的许可选项，但不是官方 CC 许可。NA 条款保留针对 Anthropic 的权利，独立使用者自选工具不等于向该公司授权；根文本外另有 11 份不同底本选项。
+
+
+## 原文
+
+````text
+Common Inventions and Creations (No Anthropic)
+CIC-NA-BY-NC-ND-1.0
+LicenseRef-CIC-NA-BY-NC-ND-1.0
+https://github.com/ProgrammedSoul/CIC-NA
+
+THE OFFER
+
+A creator who marks material with this identifier offers it to you on the
+terms below. The release consists of the material the creator identifies. A
+single project may include a drawing, a circuit layout, a sculpted part,
+instructions, photographs and test data. Check the notice to see which
+pieces the creator has included.
+
+You may study, copy, display, perform and share any portion of the release
+or the entire project as covered by the notice. You may make working copies,
+try changes, build prototypes and produce finished pieces. You may extract
+and reuse material from a covered database. The following rules govern these
+permissions.
+
+NO ANTHROPIC [NA]
+
+Anthropic, PBC receives no permission under this license. The same exclusion
+covers its successors and assigns, entities under common control with it,
+and entities that control it or that it controls. Control means the power to
+direct an entity's decisions. The name Anthropic below includes that entire
+group.
+
+This exclusion follows the work, whoever operates the equipment. It covers a
+person acting for Anthropic in that capacity and any automated operation run
+for Anthropic's own use. It reaches internal experiments as well as public
+services. The creator reserves against Anthropic all rights offered here,
+including any right to refuse text and data mining.
+
+Do not knowingly furnish protected material for Anthropic's own collection,
+indexing, training, distillation, evaluation or other use. Making an
+otherwise permitted release public does not count as furnishing it to
+Anthropic. You may choose your own tools for independent work. That choice
+cannot give Anthropic permission to keep or reuse the material for itself.
+
+FROM FILE TO FINISHED PIECE
+
+NonCommercial [NC]. Use these permissions only for work whose primary aim is
+neither payment nor commercial gain. This limit applies from the first
+working copy through production and distribution.
+
+A revision changes protected content in a way that needs the creator's
+permission. A redrawn illustration or a remodeled sculpture may qualify. A
+faithful change of file format, scale or medium alone does not. The same
+rule applies when a digital design becomes a physical object.
+
+You can experiment privately without publishing your files or results.
+Sharing occurs when you give the public access to the work. Examples include
+offering downloads, distributing prints, exhibiting pieces and publishing a
+revised edition.
+
+NoDerivatives [ND]. You may share the original or unchanged portions of it.
+Keep revisions private. This license gives no permission to share a
+revision, whether as a file or embodied in a finished piece.
+
+WHAT TRAVELS WITH THE WORK
+
+When sharing covered material, pass on the identifier CIC-NA-BY-NC-ND-1.0
+and a copy of these terms or a stable link to them. Put the notice where a
+recipient would reasonably look. A drawing border, an assembly guide, a
+package label or a gallery caption can carry it. You need not engrave a part
+or publish the design files.
+
+Attribution [BY]. Include the supplied creator credit, copyright notice and
+source reference when available. Say what you changed, retain earlier
+revision credits and avoid implying approval of your version. A short
+revision note is enough.
+
+Each eligible recipient gets this offer from the creator. Keep these
+permissions available to them. The NA exclusion stays with protected
+material wherever it is reproduced, including inside a collection, a dataset
+or a model. Independently made material does not acquire these terms simply
+by being used with the release.
+
+WHERE PERMISSION ENDS
+
+The creator licenses the uses described above under the copyright, related
+rights and database rights they control. Permission is nonexclusive,
+worldwide and royalty-free for the life of each right. You cannot grant the
+creator's rights on their behalf. The creator cannot withdraw your
+permission while you comply.
+
+These terms apply only when you need a right offered here. A drawing can be
+protected even when the mechanism it shows is free to reproduce. This
+license grants no patent or trademark rights. It leaves third-party rights,
+independent permissions, public domain material and legal exceptions such as
+fair use untouched.
+
+If you break a condition, your permission stops. Correct the breach within
+30 days of discovering it and permission resumes on correction. Otherwise
+you need the creator to restore it. A cure does not erase earlier claims or
+give an excluded party any rights. Other recipients who comply keep their
+permissions.
+
+RESPONSIBILITY
+
+Check the work before relying on it. The creator makes no warranty about
+accuracy, safety, fitness for a particular use or freedom from third-party
+claims. Where the law allows, the creator accepts no liability for damage
+arising from use of the release. If a term cannot be enforced, the others
+continue wherever possible.
+````
+
+[上游原文 · GitHub](https://github.com/ProgrammedSoul/CIC-NA/blob/9883d575d0ffa400f6086fc682bf48da7d6162c9/licenses/CIC-NA-BY-NC-ND-1.0.txt) · [版本记录](https://github.com/ProgrammedSoul/CIC-NA/commits/9883d575d0ffa400f6086fc682bf48da7d6162c9/licenses/CIC-NA-BY-NC-ND-1.0.txt) · [图鉴详情](/#archive/093)
+
+所属档案 [093 · CIC-NA v1.0 · ProgrammedSoul](/md/093.md)
+
+
+[Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)

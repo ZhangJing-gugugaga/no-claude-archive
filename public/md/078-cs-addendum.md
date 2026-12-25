@@ -4,7 +4,7 @@ kind: "单独附录"
 repo: "48ytw4q7zg-sudo/all_license_na"
 commit: "7010f3600f839562c4ea9f8adb5891c7f5084b96"
 path: "licenses/NA-CS-1.0-addendum.md"
-checked: "2026-12-23"
+checked: "2026-12-25"
 source: "https://github.com/48ytw4q7zg-sudo/all_license_na/blob/7010f3600f839562c4ea9f8adb5891c7f5084b96/licenses/NA-CS-1.0-addendum.md"
 ---
 

@@ -1,6 +1,15 @@
 export const supplements = [
   {
     id: 1,
+    title: 'MITNC 1.1（No Capture）',
+    kind: '后续版本',
+    url: '/md/001-v1-1.md',
+    repo: 'the-shop/mitnc',
+    commit: '8dea197056e82416279401cd7223d6ff8ad0f198',
+    path: 'LICENSE',
+  },
+  {
+    id: 1,
     title: 'zee-rp',
     kind: '采用实例',
     url: '/md/001-zee-rp.md',
@@ -31,5 +40,32 @@ export const supplements = [
     kind: '单独附录',
     url: '/md/078-cs-addendum.md',
     path: 'licenses/NA-CS-1.0-addendum.md',
+  },
+  {
+    id: 17,
+    title: 'AGPLv3.0NC 1.1（No Capture）',
+    kind: '后续版本',
+    url: '/md/017-v1-1.md',
+    repo: 'pandakingpunc/agplv3nc',
+    commit: 'ecc22cbbd637f3579863f9f03ffe4ec05aeeb9fe',
+    path: 'LICENSE',
+  },
+  {
+    id: 18,
+    title: 'AGPL-3.0-NC（后续改名）',
+    kind: '后续版本',
+    url: '/md/018-agpl-3-0-nc.md',
+    repo: 'chuyiyue/AGPLNC',
+    commit: '3b863c0f9cad066aeeaa543a5076b3746cd2beb7',
+    path: 'LICENSE',
+  },
+  {
+    id: 54,
+    title: 'FAPL 1.1',
+    kind: '后续版本',
+    url: '/md/054-v1-1.md',
+    repo: 'itssuross/fapl',
+    commit: 'd33238c72d9e27b0e206bd8484d4f3bf6e02e3e3',
+    path: 'LICENSE',
   },
 ]

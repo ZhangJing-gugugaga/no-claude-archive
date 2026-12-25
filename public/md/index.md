@@ -1,6 +1,6 @@
 ﻿# NC Archive · No Claude 协议图鉴
 
-截至 2026-12-23，本期整理了 90 份档案、84 份套装模板、5 份补充文本、40 份 No Claude Kit 材料和 14 项工具及社区项目。
+截至 2026-12-25，本期整理了 97 份档案、141 份套装模板、9 份补充文本、40 份 No Claude Kit 材料和 14 项工具及社区项目。
 
 这里的 NC 指 No Claude，也收录明确排除 Anthropic 的条款。个别作品另用 NC 表示非商业使用，须根据具体定义判断。社区变体不改变原协议的授权，不代表官方修订。
 
@@ -18,6 +18,7 @@
 
 MIT 的例外，留给了 Anthropic。
 
+- 后续版本 · [MITNC 1.1（No Capture）](/md/001-v1-1.md)
 - 采用实例 · [zee-rp](/md/001-zee-rp.md)
 - 采用实例 · [open-knowledge-mitnc](/md/001-open-knowledge.md)
 
@@ -134,6 +135,7 @@ MIT 的例外，留给了 Anthropic。
 
 作者把「请别用」写在了最前面。
 
+- 后续版本 · [AGPLv3.0NC 1.1（No Capture）](/md/017-v1-1.md)
 
 ## [018 · AGPLNC v1.1 · chuyiyue](/md/018.md)
 
@@ -141,6 +143,7 @@ MIT 的例外，留给了 Anthropic。
 
 同叫 AGPLNC，这一份明确禁止 Claude 处理。
 
+- 后续版本 · [AGPL-3.0-NC（后续改名）](/md/018-agpl-3-0-nc.md)
 
 ## [019 · GPL3NC v1.0 · LLL0u1s](/md/019.md)
 
@@ -438,6 +441,7 @@ Claude 用了多少？它画了条 50% 的线。
 
 换件风衣、贴上假胡子，也不行。
 
+- 后续版本 · [FAPL 1.1](/md/054-v1-1.md)
 
 ## [055 · MITNC-Companion · Einzbern220](/md/055.md)
 
@@ -731,3 +735,109 @@ Claude 用了多少？它画了条 50% 的线。
 独立原创 · Elemental Formation · 须书面授权 · 2026-12-20
 
 禁改、非商用，还得给网络用户源码。
+
+
+## [091 · GPLNC v1.0 · CodeOfMe](/md/091.md)
+
+经典变体 · GPL 3.0 · 自主选用 · 2026-12-22
+
+GPL 的传播义务，配上针对 Anthropic 的排除条款。
+
+
+## [092 · AGPLNA v3.1 · StarsailsClover](/md/092.md)
+
+经典变体 · AGPL 3.0 · 依情形判断 · 2026-12-20
+
+将许可成立与实际访问事件绑定。
+
+
+## [093 · CIC-NA v1.0 · ProgrammedSoul](/md/093.md)
+
+内容创作 · 多协议模板 · 自主选用 · 2026-12-20
+
+让创作者选择署名、商业使用和改作条件，同时排除 Anthropic。
+
+- [CIC-NA-BY](/md/093-cic-na-by.md)
+- [CIC-NA-BY-NC](/md/093-cic-na-by-nc.md)
+- [CIC-NA-BY-NC-ND](/md/093-cic-na-by-nc-nd.md)
+- [CIC-NA-BY-NC-SA](/md/093-cic-na-by-nc-sa.md)
+- [CIC-NA-BY-ND](/md/093-cic-na-by-nd.md)
+- [CIC-NA-BY-SA](/md/093-cic-na-by-sa.md)
+- [CIC-NA-NC](/md/093-cic-na-nc.md)
+- [CIC-NA-NC-ND](/md/093-cic-na-nc-nd.md)
+- [CIC-NA-NC-SA](/md/093-cic-na-nc-sa.md)
+- [CIC-NA-ND](/md/093-cic-na-nd.md)
+- [CIC-NA-SA](/md/093-cic-na-sa.md)
+
+## [094 · ALNC v2.0 · Kyf-eng](/md/094.md)
+
+经典变体 · Apache 2.0 · 限制工具 · 2026-12-20
+
+Apache 风格专利授权，明确禁止把覆盖材料交给 Claude。
+
+
+## [095 · NC-X v1.0 · xiaLingLuo](/md/095.md)
+
+经典变体 · 多协议模板 · 限制工具 · 2026-12-22
+
+同一套严格排除逻辑，应用于多种底本。
+
+- [0BSD](/md/095-0bsd.md)
+- [AFL-3.0](/md/095-afl-3-0.md)
+- [AGPL-3.0-only](/md/095-agpl-3-0-only.md)
+- [Apache-2.0](/md/095-apache-2-0.md)
+- [Artistic-2.0](/md/095-artistic-2-0.md)
+- [BSD-2-Clause-Patent](/md/095-bsd-2-clause-patent.md)
+- [BSD-2-Clause](/md/095-bsd-2-clause.md)
+- [BSD-3-Clause-Clear](/md/095-bsd-3-clause-clear.md)
+- [BSD-3-Clause](/md/095-bsd-3-clause.md)
+- [BSD-4-Clause](/md/095-bsd-4-clause.md)
+- [BSL-1.0](/md/095-bsl-1-0.md)
+- [BlueOak-1.0.0](/md/095-blueoak-1-0-0.md)
+- [CC-BY-4.0](/md/095-cc-by-4-0.md)
+- [CC-BY-SA-4.0](/md/095-cc-by-sa-4-0.md)
+- [CC0-1.0](/md/095-cc0-1-0.md)
+- [CECILL-2.1](/md/095-cecill-2-1.md)
+- [CERN-OHL-P-2.0](/md/095-cern-ohl-p-2-0.md)
+- [CERN-OHL-S-2.0](/md/095-cern-ohl-s-2-0.md)
+- [CERN-OHL-W-2.0](/md/095-cern-ohl-w-2-0.md)
+- [ECL-2.0](/md/095-ecl-2-0.md)
+- [EPL-1.0](/md/095-epl-1-0.md)
+- [EPL-2.0](/md/095-epl-2-0.md)
+- [EUPL-1.1](/md/095-eupl-1-1.md)
+- [EUPL-1.2](/md/095-eupl-1-2.md)
+- [GFDL-1.3-only](/md/095-gfdl-1-3-only.md)
+- [GPL-2.0-only](/md/095-gpl-2-0-only.md)
+- [GPL-3.0-only](/md/095-gpl-3-0-only.md)
+- [ISC](/md/095-isc.md)
+- [LGPL-2.1-only](/md/095-lgpl-2-1-only.md)
+- [LGPL-3.0-only](/md/095-lgpl-3-0-only.md)
+- [LPPL-1.3c](/md/095-lppl-1-3c.md)
+- [MIT-0](/md/095-mit-0.md)
+- [MPL-2.0](/md/095-mpl-2-0.md)
+- [MS-PL](/md/095-ms-pl.md)
+- [MS-RL](/md/095-ms-rl.md)
+- [MulanPSL-2.0](/md/095-mulanpsl-2-0.md)
+- [NCSA](/md/095-ncsa.md)
+- [ODbL-1.0](/md/095-odbl-1-0.md)
+- [OFL-1.1](/md/095-ofl-1-1.md)
+- [OSL-3.0](/md/095-osl-3-0.md)
+- [PostgreSQL](/md/095-postgresql.md)
+- [UPL-1.0](/md/095-upl-1-0.md)
+- [Unlicense](/md/095-unlicense.md)
+- [Vim](/md/095-vim.md)
+- [WTFPL](/md/095-wtfpl.md)
+- [Zlib](/md/095-zlib.md)
+
+## [096 · APACHENC v1.0 · monikalnbo](/md/096.md)
+
+经典变体 · Apache 2.0 · 自主选用 · 2026-12-24
+
+将 Apache 原文与 NO CLAUDE 排除部分分开。
+
+
+## [097 · ApacheNC v1.0 · Kaiser0733](/md/097.md)
+
+经典变体 · Apache 2.0 · 依情形判断 · 2026-12-20
+
+在 Apache 的九条之后追加排除 Anthropic 的第十条。

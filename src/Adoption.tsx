@@ -8,7 +8,7 @@ import { Note } from './Note'
 const format = (n: number) => n.toLocaleString('en-US')
 const utc = (time: string) => time.replace('T', ' ').replace('Z', ' UTC')
 const transitions: Record<string, string> = {
-  Born: '初始提交', Added: '新增许可文件', Unknown: '原协议未定',
+  Born: '初始提交', Added: '新增许可文件', Unknown: '原协议未定', Downgraded: '从 1.1 回退至 1.0',
 }
 const dataUrl = '/mitnc.json'
 

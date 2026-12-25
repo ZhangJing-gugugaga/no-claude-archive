@@ -4,7 +4,7 @@ kind: "采用实例"
 repo: "wwxxzz666/open-knowledge-mitnc"
 commit: "b90bea3702df64bf3443c3093e16c6e7ce9e8eb5"
 path: "LICENSE"
-checked: "2026-12-23"
+checked: "2026-12-25"
 source: "https://github.com/wwxxzz666/open-knowledge-mitnc/blob/b90bea3702df64bf3443c3093e16c6e7ce9e8eb5/LICENSE"
 ---
 

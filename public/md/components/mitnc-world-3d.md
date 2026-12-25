@@ -2,7 +2,7 @@
 
 [Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
 
-社区项目与创作 · 社区创作 · 核对日期 2026-12-23
+社区项目与创作 · 社区创作 · 核对日期 2026-12-25
 
 看看开发者怎样把 GitHub 上的采用活动搬进中世纪战场。
 

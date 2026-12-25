@@ -56,4 +56,12 @@ export const events = [
     body: 'MITNCM 从时间、Token 用量、调用次数和费用四个维度衡量 Claude 的使用占比。另两位作者从内容改编和公开托管出发，给独立用户划出了不同的工具使用范围。',
     ids: [46, 48, 59],
   },
+  {
+    date: '12.24',
+    title: 'MITNC 从 No Claude 转向 No Capture',
+    body: 'The Shop 发布 MITNC 1.1，将点名排除替换为针对不对称研究限制和 VIP 能力门槛的行为规则，并保留 1.0 原文。本站按系列跟踪后续版本，不另增编号。',
+    ids: [1],
+    url: 'https://github.com/the-shop/mitnc/commit/8dea197056e82416279401cd7223d6ff8ad0f198',
+    link: '上游提交',
+  },
 ]

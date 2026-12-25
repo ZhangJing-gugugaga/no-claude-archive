@@ -2,7 +2,7 @@
 
 [Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
 
-社区项目与创作 · 条款对比 · 核对日期 2026-12-23
+社区项目与创作 · 条款对比 · 核对日期 2026-12-25
 
 把多份 No Claude 文本放进一张表，逐项比较工具使用和例外。
 
