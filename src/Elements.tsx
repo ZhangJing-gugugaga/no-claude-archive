@@ -4,6 +4,7 @@ import { BASE_LICENSES, COLUMN_GROUPS, COMPANIES, PRESETS } from '../vendor/mit-
 import { buildEquation, normalizeConfig } from '../vendor/mit-minus/generator.js'
 import { licensePreview } from './license-preview'
 import { Note } from './Note'
+import { PERIODIC_TABLE_HASH } from './routes'
 
 const companies = [...COMPANIES].sort((a, b) => a.atomic - b.atomic)
 const presetNames: Record<string, string> = {
@@ -71,7 +72,7 @@ export function Elements() {
   if (noAiGlobal) params.set('noai', '1')
   if (selectedIds.length) params.set('ban', selectedIds.join(','))
   const search = params.toString()
-  const link = 'https://nc.moonzj.com/' + (search ? '?' + search : '') + '#zjt'
+  const link = 'https://nc.moonzj.com/' + (search ? '?' + search : '') + PERIODIC_TABLE_HASH
   const selected = companies.filter(c => selectedIds.includes(c.id))
   function change(part: Partial<typeof choices>) {
     setCopy('')

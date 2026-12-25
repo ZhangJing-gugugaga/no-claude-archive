@@ -22,6 +22,8 @@ import { supplements } from './supplements'
 import { About, AgentGuide, Community, Specimen, Timeline, Tree } from './Atlas'
 import { Adopters } from './Adoption'
 import { Elements } from './Elements'
+import { pages, parseRoute, type Page } from './routes'
+import { Forbidden } from './Forbidden'
 import {
   archive,
   categories,
@@ -42,27 +44,13 @@ import {
   type Entry,
 } from './catalog'
 
-const pages = {
-  archive: '协议图鉴',
-  adopters: '采用者图鉴',
-  zjt: '元素周期表',
-  tree: '家族树',
-  timeline: '时间线',
-  community: '社区周边',
-  agent: 'Agent 文档',
-  saved: '我的收藏',
-}
-type Page = keyof typeof pages
 const menus = [
-  { label: '探索', items: ['tree', 'timeline', 'zjt'] },
+  { label: '探索', items: ['tree', 'timeline', 'periodic-table'] },
   { label: '资料', items: ['community', 'agent'] },
 ] as const
 
 function readRoute() {
-  if (location.hash === '#elements') return { page: 'zjt' as const, id: undefined }
-  const [segment, id] = location.hash.slice(1).split('/')
-  const page = Object.hasOwn(pages, segment) ? (segment as Page) : 'archive'
-  return { page, id }
+  return parseRoute(location.hash)
 }
 
 function GithubMark({ size = 18 }: { size?: number }) {
@@ -494,7 +482,7 @@ export default function App() {
         select('全部')
         window.scrollTo(0, 0)
       }
-      if (location.hash === '#elements') history.replaceState(history.state, '', '#zjt')
+      if (next.page === '403' && location.hash !== '#403') history.replaceState(history.state, '', '#403')
       setRoute(next)
     }
     function shortcuts(e: KeyboardEvent) {
@@ -510,7 +498,7 @@ export default function App() {
         input.current.focus()
       }
     }
-    if (location.hash === '#elements') navigate()
+    if (page === '403' && location.hash !== '#403') navigate()
     window.addEventListener('hashchange', navigate)
     window.addEventListener('keydown', shortcuts)
     return () => {
@@ -540,7 +528,7 @@ export default function App() {
     }
   }
   function show(id: string) {
-    const url = '#' + page + '/' + id
+    const url = '#' + (page === '403' ? 'archive' : page) + '/' + id
     if (modal) history.replaceState(history.state, '', url)
     else history.pushState({ fromArchive: true }, '', url)
     setRoute(readRoute())
@@ -557,9 +545,11 @@ export default function App() {
   return (
     <>
       <Header page={page} count={saved.length} />
-      {page === 'adopters' ? (
+      {page === '403' ? (
+        <Forbidden />
+      ) : page === 'adopters' ? (
         <Adopters />
-      ) : page === 'zjt' ? (
+      ) : page === 'periodic-table' ? (
         <Elements />
       ) : page === 'tree' ? (
         <Tree open={open} />

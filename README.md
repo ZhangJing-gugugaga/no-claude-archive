@@ -55,7 +55,7 @@
 
 ## 元素周期表
 
-在「探索」下打开 [元素周期表](https://nc.moonzj.com/#zjt)。旧链接仍可打开并保留配方参数。选定底本和企业后，许可文本默认展开在下方，按四级配色显示：灰色为底本原文，绿色为新增或改写，红色为全面 AI 限制，橙色为所选企业。切换「纯文本」或「复制全文」可获取未加标记的生成结果。
+在「探索」下打开 [元素周期表](https://nc.moonzj.com/#periodic-table)。分享链接保留配方参数。选定底本和企业后，许可文本默认展开在下方，按四级配色显示：灰色为底本原文，绿色为新增或改写，红色为全面 AI 限制，橙色为所选企业。切换「纯文本」或「复制全文」可获取未加标记的生成结果。
 
 40 个元素、预设和生成逻辑在本地运行，分享链接只含本站参数。底本菜单使用 [Radix Select](https://www.radix-ui.com/primitives/docs/components/select)（MIT），逐词比较使用 [jsdiff](https://github.com/kpdecker/jsdiff)（BSD-3-Clause）。
 

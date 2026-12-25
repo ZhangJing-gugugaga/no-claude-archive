@@ -771,8 +771,7 @@ footer span {
   display: none;
   scroll-margin-top: 110px;
 }
-.print-edition > div[id]:target,
-.print-edition > #elements:target + #zjt {
+.print-edition > div[id]:target {
   display: block;
 }
 .print-edition > :target ~ main,
@@ -1900,4 +1899,72 @@ dd a {
   * {
     transition: none !important;
   }
+}
+
+/* 403: a decommissioned catalogue card, marked by the archive stamp. */
+.forbidden-page {
+  min-height: 72vh;
+  display: grid;
+  align-items: center;
+  padding-block: clamp(34px, 7vw, 100px);
+}
+.forbidden-file {
+  overflow: hidden;
+  border: 1px solid var(--ink);
+  background: var(--card);
+  box-shadow: 6px 6px 0 var(--line);
+}
+.forbidden-meta,
+.forbidden-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 14px clamp(16px, 3.2vw, 44px);
+  font: 500 11px/1.5 var(--mono);
+  letter-spacing: .04em;
+}
+.forbidden-meta { border-bottom: 1px solid var(--line); }
+.forbidden-bottom { border-top: 1px solid var(--line); }
+.forbidden-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 16px;
+  padding: clamp(24px, 5vw, 70px) clamp(16px, 4vw, 54px);
+}
+.forbidden-copy { position: relative; z-index: 1; }
+.forbidden-copy .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--red);
+  font: 500 12px var(--mono);
+}
+.forbidden-copy h1 { font-size: clamp(28px, 4vw, 56px); line-height: 1.22; margin: 15px 0; }
+.forbidden-copy p { max-width: 38ch; margin-bottom: 24px; color: var(--muted); font-size: 15px; line-height: 1.85; }
+.forbidden-exhibit { position: relative; isolation: isolate; min-width: 0; display: grid; place-items: center; }
+.forbidden-number { font-family: var(--display); font-size: clamp(96px, 18vw, 240px); line-height: 1; letter-spacing: -.045em; color: var(--ink); }
+.forbidden-exhibit img { width: 94%; max-height: 185px; object-fit: contain; height: auto; margin-top: -25px; }
+.forbidden-label {
+  position: absolute;
+  top: 23%;
+  right: 1%;
+  border: 3px double var(--red);
+  padding: 10px 13px;
+  color: var(--red);
+  background: var(--card);
+  transform: rotate(-12deg);
+  font: 400 clamp(18px, 3vw, 42px)/1 var(--display);
+  text-align: center;
+  box-shadow: 2px 2px 0 var(--red);
+}
+.forbidden-label span { display: block; font: 500 9px/1.5 var(--mono); margin-top: 6px; }
+.forbidden-barcode { width: 100px; height: 18px; background: repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 4px,var(--ink) 4px 5px,transparent 5px 8px); }
+@media (max-width: 720px) {
+  .forbidden-layout { grid-template-columns: 1fr; }
+  .forbidden-exhibit { grid-row: 1; }
+  .forbidden-exhibit img { max-height: 120px; margin-top: -12px; }
+  .forbidden-bottom { font-size: 10px; }
 }

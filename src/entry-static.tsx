@@ -2,6 +2,7 @@ import { renderToStaticMarkup } from 'react-dom/server'
 import { Card, Header, Hero } from './App'
 import { Adopters } from './Adoption'
 import { Elements } from './Elements'
+import { Forbidden } from './Forbidden'
 import { About, AgentGuide, Community, Timeline } from './Atlas'
 import { archive, groups, number, owner } from './catalog'
 
@@ -11,8 +12,8 @@ export function render() {
     <div className="print-edition">
       <Header />
       <div id="adopters"><Adopters /></div>
-      <span id="elements" hidden />
-      <div id="zjt"><Elements /></div>
+      <div id="403"><Forbidden /></div>
+      <div id="periodic-table"><Elements /></div>
       <div id="tree" className="wrap subpage">
         <div className="intro">
           <span className="eyebrow">FAMILY TREE</span>

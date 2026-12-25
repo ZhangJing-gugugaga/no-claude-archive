@@ -6,6 +6,7 @@ import { initialFilters, selectRepos, summarize } from '../src/adopters.ts'
 import { BASE_LICENSES, COMPANIES } from '../vendor/mit-minus/companies.js'
 import { buildEquation, generateLicense, normalizeConfig } from '../vendor/mit-minus/generator.js'
 import { licensePreview, localizeLicense } from '../src/license-preview.ts'
+import { parseRoute, PERIODIC_TABLE_HASH } from '../src/routes.ts'
 import {
   archive,
   categories,
@@ -26,8 +27,10 @@ test('生产 HTML 直接呈现图鉴并保留正式站点的 Agent 入口', asyn
   assert.ok(html.includes('class="crab" src="/archivist.webp"'))
   assert.equal(html.match(/<article class="card"/g)?.length, archive.length)
   assert.ok(html.includes('href="#agent"') && html.includes('id="agent"'))
-  assert.ok(html.includes('id="adopters"') && html.includes('id="zjt"'))
-  assert.ok(html.includes('href="#zjt"') && !html.includes('href="#elements"'))
+  assert.ok(html.includes('id="adopters"') && html.includes('id="periodic-table"'))
+  assert.ok(!html.includes('id="zjt"') && !html.includes('id="elements"'))
+  assert.ok(html.includes('id="403"') && html.includes('档案入口已封存'))
+  assert.ok(html.includes('href="#periodic-table"') && !html.includes('href="#zjt"') && !html.includes('href="#elements"'))
   assert.ok(!html.includes('MIT Minus') && !html.includes('mit-minus'))
   assert.ok(html.includes('生成的许可文本'))
   assert.equal(html.match(/class="element family-/g)?.length, COMPANIES.length)
@@ -38,6 +41,17 @@ test('生产 HTML 直接呈现图鉴并保留正式站点的 Agent 入口', asyn
     assert.ok(html.includes('id="archive/' + number(e) + '"'))
     assert.ok(html.includes('href="' + mdUrl(e) + '"'))
   }
+})
+
+test('元素周期表仅保留标准英文路由，失效入口进入 403', () => {
+  for (const old of ['#elements', '#zjt', '#unknown']) {
+    assert.deepEqual(parseRoute(old), { page: '403', id: undefined })
+  }
+  assert.deepEqual(parseRoute(PERIODIC_TABLE_HASH), { page: 'periodic-table', id: undefined })
+  assert.deepEqual(parseRoute('#403'), { page: '403', id: undefined })
+  assert.deepEqual(parseRoute('#archive/001'), { page: 'archive', id: '001' })
+  assert.deepEqual(parseRoute('#browse'), { page: 'archive', id: undefined })
+  assert.deepEqual(parseRoute(''), { page: 'archive', id: undefined })
 })
 
 test('采用者快照可重算，仓库、账号、迁移、复查口径一致', () => {
