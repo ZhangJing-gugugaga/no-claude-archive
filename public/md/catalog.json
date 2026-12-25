@@ -294,6 +294,9 @@
       "line": 84,
       "kind": "档案",
       "url": "/md/016.md",
+      "source_status": "archived_unreachable",
+      "source_http_status": 404,
+      "source_last_verified": "2026-12-23",
       "source": "https://github.com/awdemos/mitncoai/blob/0079ed9b4aa8fc2194d9e808b9d0ddfffb05b1e4/LICENSE#L84"
     },
     {

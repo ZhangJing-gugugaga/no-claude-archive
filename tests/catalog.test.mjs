@@ -238,3 +238,19 @@ test('静态服务器缺少 charset 时仍可识别中文，JSON 保持标准 UT
     assert.notEqual(text.charCodeAt(1), 0xfeff, url)
   }
 })
+
+test('原始来源下线时仅接受可追溯到同一固定提交和路径的已归档原文', async () => {
+  const { parseArchivedSource, readArchivedSource } = await import('../scripts/archive-snapshot.mjs')
+  const entry = archive.find((e) => e.id === 16)
+  const identity = { repo: entry.repo, commit: entry.commit, path: entry.path }
+  const md = readFileSync('public/md/016.md', 'utf8')
+  const snapshot = parseArchivedSource(md, identity)
+  assert.ok(snapshot.text.includes('MITNCOAI'))
+  assert.match(snapshot.verified, /^\d{4}-\d{2}-\d{2}$/)
+  assert.equal(parseArchivedSource(md, { ...identity, commit: '0'.repeat(40) }), null)
+  assert.equal(parseArchivedSource(md, { ...identity, path: 'README.md' }), null)
+  assert.equal(parseArchivedSource(md, { ...identity, repo: 'unrelated/repository' }), null)
+  assert.equal(parseArchivedSource('# 缺少来源元数据', identity), null)
+  const committed = readArchivedSource(process.cwd(), identity)
+  if (existsSync('.git')) assert.ok(committed && committed.text === snapshot.text)
+})
