@@ -1,0 +1,119 @@
+name: NC Archive publish
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'src/**'
+      - 'public/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'index.html'
+      - 'vite.config.ts'
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: 'Publish after verification (false = build and SSH probe only)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+concurrency:
+  group: nc-archive-production
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - name: Regenerate docs when archive sources changed
+        env:
+          BEFORE: ${{ github.event.before }}
+          PUBLISH: ${{ inputs.publish }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          regenerate=false
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
+            [[ "$PUBLISH" != true ]] || regenerate=true
+          elif ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            regenerate=true
+          elif ! git diff --quiet "$BEFORE" "$GITHUB_SHA" -- src/archive.json src/resources.json src/events.ts src/supplements.ts src/catalog.ts; then
+            regenerate=true
+          fi
+          if [[ "$regenerate" == true ]]; then
+            npm run md
+            if [[ -n "$(git status --porcelain -- public/md public/llms.txt public/llms-full.txt)" ]]; then
+              echo 'Generated docs differ from committed content; refusing publication' >&2
+              exit 1
+            fi
+          fi
+      - run: npm test
+      - run: npm run lint
+      - run: npm run build
+      - name: Authenticate, deploy atomically, and verify
+        env:
+          DEPLOY_KEY: ${{ secrets.NC_DEPLOY_SSH_KEY }}
+          KNOWN_HOSTS: ${{ secrets.NC_DEPLOY_KNOWN_HOSTS }}
+          PUBLISH: ${{ inputs.publish }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          umask 077
+          key="$(mktemp "$RUNNER_TEMP/nc-key.XXXXXX")"
+          known="$(mktemp "$RUNNER_TEMP/nc-known.XXXXXX")"
+          trap 'rm -f "$key" "$known"' EXIT
+          printf '%s\n' "$DEPLOY_KEY" | tr -d '\r' > "$key"
+          printf '%s\n' "$KNOWN_HOSTS" | tr -d '\r' > "$known"
+          unset DEPLOY_KEY KNOWN_HOSTS
+          ssh_cmd=(ssh -T -o BatchMode=yes -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o GlobalKnownHostsFile=/dev/null -o "UserKnownHostsFile=$known" -o ConnectTimeout=15 -i "$key" nc-deploy@155.103.157.18)
+          printf 'probe\n' | "${ssh_cmd[@]}"
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch && "$PUBLISH" != true ]]; then
+            echo 'Dry run: build, SSH authentication and atomic-exchange probe passed; live site unchanged.'
+            exit 0
+          fi
+          latest="$(git ls-remote https://github.com/ZhangJing-gugugaga/no-claude-archive.git refs/heads/main | cut -f1)"
+          if [[ "$latest" != "$GITHUB_SHA" ]]; then
+            echo 'Main has advanced; cancelling stale release.'
+            exit 1
+          fi
+          release="$GITHUB_SHA-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          { printf 'deploy %s\n' "$release"; tar -C dist -czf - .; } | "${ssh_cmd[@]}"
+          if ! python3 - <<'PY'
+          import concurrent.futures, hashlib, pathlib, subprocess, tempfile, urllib.parse
+          root = pathlib.Path('dist')
+          paths = [p for p in root.rglob('*') if p.is_file()]
+          def verify(p):
+              relative = p.relative_to(root).as_posix()
+              url = 'https://nc.moonzj.com/' + ('' if relative == 'index.html' else urllib.parse.quote(relative))
+              digest = hashlib.sha256(p.read_bytes()).hexdigest()
+              with tempfile.NamedTemporaryFile() as received:
+                  result = subprocess.run(['curl','--fail','--silent','--show-error','--retry','2','--max-time','30','--header','Accept-Encoding: identity','--header','Cache-Control: no-cache','--output',received.name,'--write-out','%{http_code}',url],capture_output=True,text=True)
+                  if result.returncode != 0 or result.stdout != '200':
+                      raise RuntimeError(f'HTTP verification failed: {relative} ({result.stdout})')
+                  received.seek(0)
+                  if hashlib.sha256(received.read()).hexdigest() != digest:
+                      raise RuntimeError(f'Content mismatch: {relative}')
+              return relative
+          with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+              verified = list(pool.map(verify, paths))
+          print(f'Verified HTTP 200 and SHA-256 for {len(verified)} site files, including /, /md/index.md and /llms.txt.')
+          PY
+          then
+            echo 'Verification failed; requesting rollback of this exact release.' >&2
+            printf 'rollback %s\n' "$release" | "${ssh_cmd[@]}"
+            exit 1
+          fi
+          echo "Published and verified $release"
