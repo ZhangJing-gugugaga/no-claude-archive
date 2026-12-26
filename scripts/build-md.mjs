@@ -2,6 +2,9 @@ import { events } from '../src/events.ts'
 import { supplements } from '../src/supplements.ts'
 import resources from '../src/resources.json' with { type: 'json' }
 import { execFile } from 'node:child_process'
+import { createHash } from 'node:crypto'
+import { rawSourceUrl, sourceLink, sourceHistoryUrl, sourceHostLabel } from '../src/sources.ts'
+import collectionManifest from '../src/collection-manifest.json' with { type: 'json' }
 import { readArchivedSource } from './archive-snapshot.mjs'
 import { promisify } from 'node:util'
 import { archive, sourceUrl, checked as checkedDate, editions, mdUrl, templatePaths } from '../src/catalog.ts'
@@ -39,23 +42,20 @@ const curl = promisify(execFile)
 const pad = (id) => String(id).padStart(3, '0')
 const cache = new Map()
 const archived = new Map()
-const sourceKey = (repo, commit, file) => repo + '@' + commit + ':' + file
-const archivedInfo = (repo, commit, file) => archived.get(sourceKey(repo, commit, file))
+const sourceKey = (repo, commit, file, host = 'github') => host + ':' + repo + '@' + commit + ':' + file
+const archivedInfo = (repo, commit, file, host) => archived.get(sourceKey(repo, commit, file, host))
+const collectionHashes = new Map(collectionManifest.map(e => [e.path, e.sha256]))
 const sourceNotice = (info) => info ? [
   '> 来源状态：上游固定提交当前返回 HTTP ' + info.http + '；以下原文为 ' + info.verified + ' 核验的站内历史快照，未完成此次在线原文复核。',
   '',
 ] : []
 
-async function fetchText(repo, commit, file) {
-  const key = sourceKey(repo, commit, file)
+async function fetchText(repo, commit, file, host = 'github', expectedSha256) {
+  const key = sourceKey(repo, commit, file, host)
+  expectedSha256 ??= repo === 'totalwindupflightsystems/license-collection' ? collectionHashes.get(file) : undefined
   if (cache.has(key)) return cache.get(key)
-  const url =
-    'https://raw.githubusercontent.com/' +
-    repo +
-    '/' +
-    commit +
-    '/' +
-    file.split('/').map(encodeURIComponent).join('/')
+  const identity = { repo, commit, path: file, source_host: host, source_sha256: expectedSha256 }
+  const url = rawSourceUrl(identity)
   let last
   const statuses = []
   for (let attempt = 0; attempt < 3; attempt++) {
@@ -69,6 +69,7 @@ async function fetchText(repo, commit, file) {
       statuses.push(status)
       const text = match ? stdout.slice(0, match.index) : ''
       if (status === 200 && text.trim()) {
+        if (expectedSha256 && createHash('sha256').update(text, 'utf8').digest('hex') !== expectedSha256) throw new Error('SHA-256 mismatch for ' + key)
         cache.set(key, text)
         return text
       }
@@ -80,7 +81,7 @@ async function fetchText(repo, commit, file) {
   }
   // A transient network failure is never interpreted as a removed source.
   if (statuses.length === 3 && statuses.every((n) => n === 404 || n === 410)) {
-    const snapshot = readArchivedSource(root, { repo, commit, path: file })
+    const snapshot = readArchivedSource(root, identity)
     if (snapshot) {
       const info = { verified: snapshot.verified, http: statuses[statuses.length - 1] }
       archived.set(key, info)
@@ -99,7 +100,8 @@ function doc({ entry, base, edition, file, text, links = [] }) {
     (base ? ' · ' + base : '') +
     (edition ? ' · ' + edition : '')
   const evidence = !base
-  const snapshot = archivedInfo(entry.repo, entry.commit, file)
+  const sha256 = entry.name === 'NOCLAUDE License Collection' ? collectionHashes.get(file) : (file === entry.path ? entry.source_sha256 : undefined)
+  const snapshot = archivedInfo(entry.repo, entry.commit, file, entry.source_host)
   const source = sourceUrl(entry, evidence ? undefined : file)
   const fence = codeFence(text)
   const front = [
@@ -113,6 +115,8 @@ function doc({ entry, base, edition, file, text, links = [] }) {
     ...(edition ? ['edition: ' + JSON.stringify(edition)] : []),
     'policy: ' + JSON.stringify(entry.policy),
     'repo: ' + JSON.stringify(entry.repo),
+    ...(entry.source_host ? ['source_host: ' + JSON.stringify(entry.source_host)] : []),
+    ...(sha256 ? ['source_sha256: ' + JSON.stringify(sha256)] : []),
     'commit: ' + JSON.stringify(entry.commit),
     'path: ' + JSON.stringify(file),
     ...(evidence ? ['evidence_line: ' + entry.line] : []),
@@ -140,9 +144,9 @@ function doc({ entry, base, edition, file, text, links = [] }) {
     text.replace(/\s+$/, ''),
     fence,
     '',
-    link('上游原文 · GitHub', source) +
+    link('上游原文 · ' + sourceHostLabel(entry), source) +
       ' · ' +
-      link('版本记录', 'https://github.com/' + entry.repo + '/commits/' + entry.commit + '/' + file) +
+      link('版本记录', sourceHistoryUrl({ ...entry, path: file })) +
       ' · ' +
       link('图鉴详情', '/#archive/' + pad(entry.id)),
     '',
@@ -198,7 +202,7 @@ const entries = archive.map((entry) => {
 
 // Resolve every pinned source before replacing any published documents.
 const pending = entries.flatMap(({ entry, options }) =>
-  [entry.path, ...options.map((item) => item.file)].map((file) => [entry.repo, entry.commit, file]),
+  [entry.path, ...options.map((item) => item.file)].map((file) => [entry.repo, entry.commit, file, entry.source_host, file === entry.path ? entry.source_sha256 : undefined]),
 )
 pending.push(...extra.map((s) => [s.repo, s.commit, s.path]))
 await Promise.all(
@@ -210,14 +214,14 @@ await Promise.all(
 for (const { entry, options } of entries) {
   const { id, repo, commit } = entry
   const lines = []
-  const primary = await fetchText(repo, commit, entry.path)
+  const primary = await fetchText(repo, commit, entry.path, entry.source_host, entry.source_sha256)
   if (!primary.split('\n')[entry.line - 1]?.trim()) throw new Error('Missing evidence for ' + id)
   documents.push({ ...entry, kind: '档案', url: mdUrl(entry) })
   for (const { base, edition, file, url } of options) {
-    const text = await fetchText(repo, commit, file)
+    const text = await fetchText(repo, commit, file, entry.source_host)
     const title = base + (edition ? ' · ' + edition : '')
     save(url, doc({ entry, base, edition, file, text }))
-    documents.push({ id, kind: '模板', title, base, edition, url, repo, commit, path: file })
+    documents.push({ id, kind: '模板', title, base, edition, url, repo, commit, path: file, ...(entry.source_host ? { source_host: entry.source_host } : {}), ...(entry.name === 'NOCLAUDE License Collection' ? { source_sha256: collectionHashes.get(file) } : {}) })
     lines.push('- ' + link(title, url))
   }
   save(mdUrl(entry), doc({ entry, file: entry.path, text: primary, links: lines }))
@@ -228,7 +232,7 @@ for (const { entry, options } of entries) {
     '',
     entry.tagline,
     '',
-    ...sourceNotice(archivedInfo(entry.repo, entry.commit, entry.path)),
+    ...sourceNotice(archivedInfo(entry.repo, entry.commit, entry.path, entry.source_host)),
     ...lines,
     ...extra.filter((s) => s.id === id).map((s) => '- ' + s.kind + ' · ' + link(s.title, s.url)),
     '',
@@ -429,7 +433,7 @@ save(
     '',
     '> ' + overview[2],
     '',
-    '站内路径从当前站点根目录解析，直接 GET 可读取 UTF-8 文本，无需 JavaScript 或登录。只访问本站即可查阅全部收录资料。能访问外网时，还可用 source 和 upstream 字段核对 GitHub 原文或项目官网。',
+    '站内路径从当前站点根目录解析，直接 GET 可读取 UTF-8 文本，无需 JavaScript 或登录。只访问本站即可查阅全部收录资料。能访问外网时，还可用 source 和 upstream 字段核对 GitHub / Hugging Face 原文或项目官网。',
     '',
     '## 阅读路线',
     '',
@@ -450,10 +454,9 @@ save(
   ].join('\n'),
 )
 for (const d of documents) {
-  const snapshot = archivedInfo(d.repo, d.commit, d.path)
+  const snapshot = archivedInfo(d.repo, d.commit, d.path, d.source_host)
   if (snapshot) Object.assign(d, { source_status: 'archived_unreachable', source_http_status: snapshot.http, source_last_verified: snapshot.verified })
-  d.source =
-    'https://github.com/' + d.repo + '/blob/' + d.commit + '/' + d.path + (d.line ? '#L' + d.line : '')
+  d.source = sourceLink(d)
 }
 save(
   '/md/catalog.json',

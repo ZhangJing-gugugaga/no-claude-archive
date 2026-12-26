@@ -4,7 +4,7 @@
 
 按底本或起草思路归类。归入同一组不代表互相授权、继承或兼容。多协议模板的各个底本见套装目录。
 
-## MIT · 19
+## MIT · 21
 
 - [001 · MITNC v1.0 · the-shop](/md/001.md) · 自主选用 · MIT 的例外，留给了 Anthropic。
 - [016 · MITNCOAI v1.0 · awdemos](/md/016.md) · 自主选用 · 名单里又多了一家公司。
@@ -25,8 +25,10 @@
 - [062 · SMITNC v1.0 · noclaude](/md/062.md) · 限制工具 · 做兼容接口的工具也可能被点名。
 - [063 · MITNCL v1.0 · ambushalgorithm](/md/063.md) · 限制工具 · 一张名单同时列了五组 AI 公司。
 - [069 · MIT No Anthropic · Haohao-end](/md/069.md) · 限制工具 · 产品里附带的副本也要保留许可。
+- [098 · MITNC-R1 v1.0 + R1 · SheungYuPau](/md/098.md) · 限制工具 · 同一份授权，把严格工具限制直接写进附加条款。
+- [104 · PNAL v1.0 · LoopyBrainie](/md/104.md) · 依情形判断 · 同一个 PNAL 缩写，这份强调可验证的零数据留存。
 
-## Apache 2.0 · 14
+## Apache 2.0 · 15
 
 - [002 · ApacheNC v1.0 · PolyWorldModel](/md/002.md) · 自主选用 · 名叫 Apache，读起来却像 MIT。
 - [022 · APACHE2.0NC v1.0 · tacticodotai](/md/022.md) · 依情形判断 · 无意违规，还有三十天的补救期。
@@ -42,6 +44,7 @@
 - [094 · ALNC v2.0 · Kyf-eng](/md/094.md) · 限制工具 · Apache 风格专利授权，明确禁止把覆盖材料交给 Claude。
 - [096 · APACHENC v1.0 · monikalnbo](/md/096.md) · 自主选用 · 将 Apache 原文与 NO CLAUDE 排除部分分开。
 - [097 · ApacheNC v1.0 · Kaiser0733](/md/097.md) · 依情形判断 · 在 Apache 的九条之后追加排除 Anthropic 的第十条。
+- [105 · NAL v1.0 · LoyalAI](/md/105.md) · 限制工具 · 模型署名与自动化联用限制写进第 10、11 条。
 
 ## GPL 3.0 · 5
 
@@ -85,7 +88,7 @@
 
 - [009 · EUPLNC v1.0 · PerryLink](/md/009.md) · 限制工具 · 留下互惠，拿掉原版的兼容清单。
 
-## 通用条款 · 6
+## 通用条款 · 7
 
 - [010 · ClaudeNC v1.0 · kirkchinese](/md/010.md) · 限制工具 · 换了模型，Claude Code 还算 Claude 吗？
 - [044 · NAL v1.0 · LSwzx](/md/044.md) · 自主选用 · 同一项目准备了长短两份草案。
@@ -93,6 +96,7 @@
 - [054 · FAPL v1.0 · itssuross](/md/054.md) · 依情形判断 · 换件风衣、贴上假胡子，也不行。
 - [056 · BAPSL v1.0 · JoxAnde](/md/056.md) · 自主选用 · 公司同名怎么算？作者单列了例外。
 - [057 · DPL v1.2 · a764506248](/md/057.md) · 限制工具 · 提示词没放代码，也可能受项目限制。
+- [099 · PANC v1.0 · FaKeOcEaNcAt](/md/099.md) · 限制工具 · 专利许可与明确拒绝未验证的额外授权并列。
 
 ## DeepSeek License · 1
 
@@ -132,7 +136,7 @@
 - [032 · NAA v1.0 · GHOST-AKU](/md/032.md) · 自主选用 · 把排除条款拆下来，单独做成附录。
 - [077 · NANC v1.4 · 732857315](/md/077.md) · 限制工具 · 限制什么时候解除？作者给了一个条件。
 
-## 多协议模板 · 6
+## 多协议模板 · 7
 
 - [034 · NOCO · nentor](/md/034.md) · 自主选用 · 十一种底本，两种与 Claude 有关的组合。
 - [038 · No-Anthropic Viral v1.0 · jiwangyihao](/md/038.md) · 限制工具 · 22 份不同的文本，共用一套传递规则。
@@ -140,6 +144,7 @@
 - [079 · Strict NC v2.0 · Taku0org](/md/079.md) · 限制工具 · 从 ISC 到 Unlicense，13 份严格版。
 - [093 · CIC-NA v1.0 · ProgrammedSoul](/md/093.md) · 自主选用 · 让创作者选择署名、商业使用和改作条件，同时排除 Anthropic。
 - [095 · NC-X v1.0 · xiaLingLuo](/md/095.md) · 限制工具 · 同一套严格排除逻辑，应用于多种底本。
+- [106 · NOCLAUDE License Collection · totalwindupflightsystems](/md/106.md) · 依情形判断 · 一套 141 份改名草案，明确只排除许可人自己的授权。
 
 ## 保留声明 · 1
 
@@ -165,7 +170,7 @@
 
 - [064 · BSD No Anthropic · Haohao-end](/md/064.md) · 限制工具 · 二进制包要带声明，背书还得另获许可。
 
-## Elemental Formation · 11
+## Elemental Formation · 15
 
 - [080 · EF-NA-Carbon v1.0 · Canonique](/md/080.md) · 须书面授权 · 碳版把专利条款一起装进发行包。
 - [081 · EF-NA-Helium v1.0 · Canonique](/md/081.md) · 须书面授权 · 氦版很轻，连署名要求都省了。
@@ -178,3 +183,7 @@
 - [088 · EF-NDNA-Silicon v1.0 · Canonique](/md/088.md) · 须书面授权 · 不让改动内容，允许原样换包装。
 - [089 · EF-NDNCNA-Carbon v1.0 · Canonique](/md/089.md) · 须书面授权 · 三个缩写同时出现，各管一件事。
 - [090 · EF-NDNCNA-Silicon v1.0 · Canonique](/md/090.md) · 须书面授权 · 禁改、非商用，还得给网络用户源码。
+- [100 · EF-NA-Neon v1.0 · Canonique](/md/100.md) · 须书面授权 · 氖版区分改作与独立依赖。
+- [101 · EF-NCNA-Neon v1.0 · Canonique](/md/101.md) · 须书面授权 · 氖版的改作互惠，加上非商业使用边界。
+- [102 · EF-NDNA-Neon v1.0 · Canonique](/md/102.md) · 须书面授权 · 原样运行可以，内容改作不可。
+- [103 · EF-NDNCNA-Neon v1.0 · Canonique](/md/103.md) · 须书面授权 · 非商用、禁改作和排除 Anthropic 相互独立。

@@ -2,7 +2,7 @@
 
 [Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
 
-工具与组件 · 迁移工具 · 核对日期 2026-12-25
+工具与组件 · 迁移工具 · 核对日期 2026-12-26
 
 用命令行或网页准备 MIT 到 MITNC 的变更，默认通过拉取请求审阅。迁移前需确认授权范围。
 

@@ -1,12 +1,14 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { existsSync, readFileSync } from 'node:fs'
+import { createHash } from 'node:crypto'
 import { build } from 'vite'
 import { initialFilters, selectRepos, summarize } from '../src/adopters.ts'
 import { BASE_LICENSES, COMPANIES } from '../vendor/mit-minus/companies.js'
 import { buildEquation, generateLicense, normalizeConfig } from '../vendor/mit-minus/generator.js'
 import { licensePreview, localizeLicense } from '../src/license-preview.ts'
 import { parseRoute, PERIODIC_TABLE_HASH } from '../src/routes.ts'
+import { rawSourceUrl, sourceHost, sourceHistoryUrl } from '../src/sources.ts'
 import {
   archive,
   categories,
@@ -108,14 +110,12 @@ test('档案编号和上游来源唯一，每份档案都有对应图版和提�
   assert.equal(new Set(archive.map(number)).size, archive.length)
   const names = [...new Set(archive.map(e => e.base))]
   assert.equal(new Set(names.map(name => name.toLowerCase().replace(/[^a-z0-9\u4e00-\u9fff]/g, ''))).size, names.length)
-  assert.equal(new Set(archive.map((e) => e.repo + '/' + e.path)).size, archive.length)
+  assert.equal(new Set(archive.map((e) => sourceHost(e) + ':' + e.repo + '/' + e.path)).size, archive.length)
   for (const e of archive) {
     assert.ok(categories.slice(1).includes(e.category))
     assert.match(e.commit, /^[0-9a-f]{40}(?:[0-9a-f]{24})?$/)
-    assert.match(
-      sourceUrl(e),
-      /^https:\/\/github\.com\/[^/]+\/[^/]+\/blob\/[0-9a-f]{40}(?:[0-9a-f]{24})?\/.+#L[1-9]\d*$/,
-    )
+    if (sourceHost(e) === 'github') assert.match(sourceUrl(e), /^https:\/\/github\.com\/[^/]+\/[^/]+\/blob\/[0-9a-f]{40}(?:[0-9a-f]{24})?\/.+#L[1-9]\d*$/)
+    else assert.match(sourceUrl(e), /^https:\/\/huggingface\.co\/[^/]+\/[^/]+\/blob\/[0-9a-f]{40}\/.+$/)
     assert.equal(new URL(sourceUrl(e)).pathname, '/' + e.repo + '/blob/' + e.commit + '/' + e.path)
     assert.ok(existsSync('public/plate-' + Math.ceil(e.id / 9) + '.webp'))
     assert.ok(e.name && e.story && e.policy && e.tagline)
@@ -140,7 +140,7 @@ test('模板按上游目录去重，检索可找到只存在于套装中的底�
       [...templatePaths(e), ...templatePaths(e, true)].map(([, path]) => sourceUrl(e, path)),
     ),
   )
-  assert.equal(urls.size, 141)
+  assert.equal(urls.size, 281)
   for (const [name, count] of [
     ['NOCO', 22],
     ['No-Anthropic Viral', 22],
@@ -148,6 +148,7 @@ test('模板按上游目录去重，检索可找到只存在于套装中的底�
     ['Strict NC', 13],
     ['CIC-NA', 11],
     ['NC-X', 46],
+    ['NOCLAUDE License Collection', 140],
   ]) {
     const entry = archive.find((e) => e.name === name)
     const paths = [false, true].flatMap((alt) => templatePaths(entry, alt).map(([, path]) => path))
@@ -185,14 +186,14 @@ test('各版本模板与独立档案的 MD 路径唯一，内容对应指定提�
       for (const [base, file] of templatePaths(entry, alt)) verify(entry, mdUrl(entry, base, alt), file)
     }
   }
-  assert.equal(documents.size, archive.length + 141)
+  assert.equal(documents.size, archive.length + 281)
 })
 
 test('Agent 从 llms.txt 仅沿站内路径能到达全部文档和组件', () => {
   const read = (url) => new TextDecoder('utf-8', { fatal: true }).decode(readFileSync('public' + url))
   const catalog = JSON.parse(read('/md/catalog.json'))
   const { documents, components, guides } = catalog
-  assert.equal(documents.length, 287)
+  assert.equal(documents.length, 440)
   assert.equal(components.length, 14)
   const paths = [...guides, ...documents.map((d) => d.url), ...components.map((r) => r.url)]
   assert.equal(new Set(paths).size, paths.length)
@@ -215,6 +216,7 @@ test('Agent 从 llms.txt 仅沿站内路径能到达全部文档和组件', () =
     const md = read(d.url)
     assert.ok(md.includes('source: ' + JSON.stringify(d.source)), d.url)
     assert.ok(d.source.includes('/' + d.repo + '/blob/' + d.commit + '/' + d.path), d.url)
+    if (d.source_sha256) assert.ok(md.includes('source_sha256: ' + JSON.stringify(d.source_sha256)), d.url)
     assert.match(md, /^## 原文\r?\n\r?\n\x60{4,}text\r?\n[\s\S]+/m)
   }
 })
@@ -268,7 +270,39 @@ test('原始来源下线时仅接受可追溯到同一固定提交和路径的�
   assert.equal(parseArchivedSource(md, { ...identity, commit: '0'.repeat(40) }), null)
   assert.equal(parseArchivedSource(md, { ...identity, path: 'README.md' }), null)
   assert.equal(parseArchivedSource(md, { ...identity, repo: 'unrelated/repository' }), null)
+  assert.equal(parseArchivedSource(md, { ...identity, source_host: 'huggingface' }), null)
   assert.equal(parseArchivedSource('# 缺少来源元数据', identity), null)
   const committed = readArchivedSource(process.cwd(), identity)
   if (existsSync('.git')) assert.ok(committed && committed.text === snapshot.text)
+})
+
+
+test('跨来源模型许可保持固定链接、校验指纹与主机隔离；合集 141 个文件按一套归档', async () => {
+  const { parseArchivedSource } = await import('../scripts/archive-snapshot.mjs')
+  const entry = archive.find(e => e.id === 105)
+  assert.equal(sourceHost(entry), 'huggingface')
+  assert.equal(rawSourceUrl(entry), 'https://huggingface.co/LoyalAI/Loyal-Puli-30B/resolve/75c00d400dfd904dec1863482e2ccaa988502300/LICENSE-NAL.txt')
+  assert.equal(sourceHistoryUrl(entry), 'https://huggingface.co/LoyalAI/Loyal-Puli-30B/commit/75c00d400dfd904dec1863482e2ccaa988502300')
+  assert.throws(() => rawSourceUrl({ ...entry, source_host: 'other' }), /Unsupported source host/)
+  const md = readFileSync('public/md/105.md', 'utf8')
+  assert.ok(parseArchivedSource(md, entry)?.text.includes('Model attribution'))
+  assert.equal(parseArchivedSource(md, { ...entry, source_host: 'github' }), null)
+  assert.equal(parseArchivedSource(md, { ...entry, source_sha256: '0'.repeat(64) }), null)
+  assert.equal(parseArchivedSource(md.replace('Model attribution.', 'Modified attribution.'), entry), null)
+  const base = readFileSync('public/md/001.md', 'utf8')
+  const section = /^2\. NO CLAUDE[\s\S]*?(?=^3\. DISCLAIMER)/m.exec(base)?.[0]
+  assert.ok(section)
+  assert.equal(createHash('sha256').update(section.replace(/\s+/g, ' ').trim()).digest('hex'), '50f278c88ac08acfabff004c795c58701bb031246ab908c7f6a151572288d360')
+  const docs = JSON.parse(readFileSync('public/md/catalog.json', 'utf8')).documents
+  const manifest = JSON.parse(readFileSync('src/collection-manifest.json', 'utf8'))
+  assert.equal(manifest.length, 141)
+  assert.equal(new Set(manifest.map(e => e.sha256)).size, 141)
+  const series = docs.filter(d => d.id === 106)
+  assert.equal(series.length, 141)
+  for (const item of manifest) {
+    const doc = series.find(d => d.path === item.path)
+    assert.equal(doc?.source_sha256, item.sha256)
+    const raw = parseArchivedSource(readFileSync('public' + doc.url, 'utf8'), doc)
+    assert.equal(createHash('sha256').update(raw?.text || '', 'utf8').digest('hex'), item.sha256)
+  }
 })

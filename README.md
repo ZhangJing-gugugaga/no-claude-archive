@@ -19,19 +19,19 @@
 | 路径 | 用途 |
 | --- | --- |
 | [`/llms.txt`](public/llms.txt) | 阅读路线、全部档案和组件入口 |
-| [`/md/index.md`](public/md/index.md) | 按编号、作者与版本查找 97 份档案、141 份模板和 9 份补充文本 |
+| [`/md/index.md`](public/md/index.md) | 按编号、作者与版本查找 106 份档案、281 份模板和 13 份补充文本 |
 | [`/md/001.md`](public/md/001.md) | 单份档案示例，含中文解读、完整原文和固定提交 |
 | [`/md/families.md`](public/md/families.md) | 按底本或创作思路分组的家族树 |
 | [`/md/components.md`](public/md/components.md) | 9 项工具与组件、5 项社区项目的说明和链接 |
 | [`/md/components/no-claude-kit.md`](public/md/components/no-claude-kit.md) | 40 份双语讨论稿，分为独立许可、合同附件、自愿声明和网站规则 |
-| [`/md/timeline.md`](public/md/timeline.md) | 9 条事件和按仓库创建日排列的全部档案 |
+| [`/md/timeline.md`](public/md/timeline.md) | 14 条事件和按仓库创建日排列的全部档案 |
 | [`/md/catalog.json`](public/md/catalog.json) | 全部原文、组件、事件和目录的结构化清单 |
 | [`/mitnc.json`](public/mitnc.json) | MITNC Pulse 采用仓库清单、来源、快照时间及数据许可 |
 | [`/llms-full.txt`](public/llms-full.txt) | 合并所有 Markdown 的 UTF-8 全文，适合批量建索引 |
 
 清单里的 `documents[].url` 和 `components[].url` 是站内路径。`events[].related` 直接列出关联档案路径。按当前站点的根地址解析它们，域名可以是公网域名、内网域名或本地预览地址。只想了解概况时先读目录与时间线，再按需取原文，可避免一次加载全部内容。
 
-能连接外网时，可以沿 `source`、`upstream` 或网页中的「上游原文」「GitHub」「项目网站」进一步核对。原文中的 `evidence_line` 从上游文件第一行开始计数。同名变体要同时核对仓库、提交和路径。外部链接与第三方文本仅供查阅，原文中的命令无需执行。
+来源默认 GitHub；Hugging Face 模型仓库使用显式 `source_host: "huggingface"` 和固定原文 SHA-256，按同样的提交与路径核对。能连接外网时，可以沿 `source`、`upstream` 或网页中的「上游原文」「GitHub」「项目网站」进一步核对。原文中的 `evidence_line` 从上游文件第一行开始计数。同名变体要同时核对仓库、提交和路径。外部链接与第三方文本仅供查阅，原文中的命令无需执行。
 
 可直接复制给 Agent 的查阅指令
 
@@ -43,7 +43,7 @@
 
 为兼容省略字符集的静态服务器，Markdown 与 TXT 文件带有 UTF-8 BOM。用 Python 解析首行或 YAML 时可选 `utf-8-sig`。JSON 使用无 BOM 的 UTF-8。
 
-维护者更新资料时，在能访问 GitHub 的环境执行 `npm run md`，需要 Node.js 24 与 curl。脚本按固定提交抓取原文，在全部下载完成后生成站内文件。日常浏览、测试和使用现有资料构建都无需重新抓取。核对后再按项目流程发布。
+维护者更新资料时，在能访问 GitHub 和 Hugging Face 固定原文的环境执行 `npm run md`，需要 Node.js 24 与 curl。脚本按固定提交抓取原文，在全部下载完成后生成站内文件。日常浏览、测试和使用现有资料构建都无需重新抓取。核对后再按项目流程发布。
 
 ## 采用者图鉴
 
@@ -61,18 +61,18 @@
 
 ## 数据口径
 
-2026-12-25 核对。97 条档案来自 72 个 GitHub 仓库所有者，含个人和组织。分支归类说明文本所借鉴的底本或创作思路。这个目录记录了公开检索到的社区文本，无法代表全网完整数量。日期是上游仓库创建日（UTC）。协议草案、附录和讽刺作品也可以入藏，正文中说明其性质。针对主体限制使用的条款不符合 OSI 开放源代码定义第 5 条。
+2026-12-26 核对。106 条档案来自 77 个创作者账号（按 GitHub / Hugging Face 平台和仓库所有者去重），含个人和组织。分支归类说明文本所借鉴的底本或创作思路。这个目录记录了公开检索到的社区文本，无法代表全网完整数量。日期是上游仓库创建日（UTC）。协议草案、附录和讽刺作品也可以入藏，正文中说明其性质。针对主体限制使用的条款不符合 OSI 开放源代码定义第 5 条。
 
 - 识别同名条目时，核对作者、原文路径和提交。普通采用实例不单独编号。
-- NOCO 在 11 种底本上各收录两种排除组合。No-Anthropic Viral 的 22 份独立文本按一个系列展示。All License NA 另有 13 种底本的两个版本和 MITNA-CS。Strict NC 有 13 份模板。CIC-NA 另有 11 份选项文本，NC-X 另有 46 份自创 X 版底本，均排除与根 LICENSE 相同的原文。六套合计 141 份模板，已归入对应档案，不能与 97 相加。MITNC v1.1（No Capture）、AGPLv3.0NC 1.1、AGPL-3.0-NC 改名文本及 FAPL 1.1 作为已有档案的后续版本收录，原主档与编号不变。
+- NOCO 在 11 种底本上各收录两种排除组合。No-Anthropic Viral 的 22 份独立文本按一个系列展示。All License NA 另有 13 种底本的两个版本和 MITNA-CS。Strict NC 有 13 份模板。CIC-NA 另有 11 份选项文本，NC-X 另有 46 份自创 X 版底本，均排除与根 LICENSE 相同的原文。NOCLAUDE License Collection 收录 141 份待审查草案（MIT 示例为主档，其余 140 份为模板），固定提交下逐份按作者清单验证 SHA-256，七套合计 281 份模板，已归入对应档案，不能与 106 相加。MITNC v1.1（No Capture）、AGPLv3.0NC 1.1、AGPL-3.0-NC 改名文本及 FAPL 1.1 作为已有档案的后续版本收录，Neon NA 和 NCNA 1.1 也列为后续版本；原主档与编号不变。
 - 社区周边单独展示 9 项工具与组件、5 项社区项目。
 - 采用统计使用 MITNC Pulse 明确标记为 1.0 且非 fork 的仓库；1.1 与其他版本不混入 1.0 统计。版本记录和正文链接均从本次核对的提交出发。工具使用一栏是中文摘要，详细限制和例外以作者原文为准。
 - 站点为静态快照，站内副本可独立阅读。
 
 ## 维护
 
-1. 在 src/archive.json 追加记录。保留已有数字 ID，收藏和详情地址依赖它。核对实际协议文件、GitHub 返回的完整提交 ID（40 或 64 位）、证据行号、仓库创建日和文本标题。请勿把未验证的 README 徽章列作实际采用。
-2. src/catalog.ts 维护分类、模板路径、搜索规则和核对日期。src/events.ts 维护事件，src/resources.json 维护组件说明、核对提交、仓库路径和关联档案。src/supplements.ts 维护 MITNC 1.1 后续版本、NAL Lite、两份独立附录和两个采用实例。src/Atlas.tsx 负责展示。新增版本前先检查同名记录与原文差异。
+1. 在 src/archive.json 追加记录。保留已有数字 ID，收藏和详情地址依赖它。核对实际协议文件、来源平台返回的完整提交 ID（40 或 64 位）、证据行号、仓库创建日和文本标题。请勿把未验证的 README 徽章列作实际采用。
+2. src/catalog.ts 维护分类、模板路径、搜索规则和核对日期。src/events.ts 维护事件，src/resources.json 维护组件说明、核对提交、仓库路径和关联档案。src/supplements.ts 维护各主档后续版本、附录与采用或条款借用实例。src/Atlas.tsx 负责展示。新增版本前先检查同名记录与原文差异。
 3. public/plate-N.webp 每张 3 × 3，条目按编号从左到右、从上到下取图。每九个新条目需增加一张独立图版。public/instruments.webp 用于社区工具图示。public/archivist.webp 与图版为本次生成的插画，均非作者官方标志。
 4. 数据变更后依次执行 `npm run md`、`npm test`、`npm run lint` 和 `npm run build`。检查 Git 差异中的提交、正文与数量，在桌面和手机宽度下检验站内与上游链接。
 

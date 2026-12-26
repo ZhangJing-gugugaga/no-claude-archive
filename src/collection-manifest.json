@@ -1,0 +1,707 @@
+[
+  {
+    "base": "0BSD",
+    "path": "variants/0BSD.no-claude.txt",
+    "sha256": "90be70f541a5e874632225403ac2b21df0dd7e263b6ce900af2c4b607f9cf0b3"
+  },
+  {
+    "base": "AAL",
+    "path": "variants/AAL.no-claude.txt",
+    "sha256": "c25d52e0ea86c6461506337b32a16793519d95c7855c0e59af526636f8e2b32f"
+  },
+  {
+    "base": "AFL-1.1",
+    "path": "variants/AFL-1.1.no-claude.txt",
+    "sha256": "25b1d851fb4b7c02400d148ad476b805712398863ee55f5e338d80bb131bf105"
+  },
+  {
+    "base": "AFL-1.2",
+    "path": "variants/AFL-1.2.no-claude.txt",
+    "sha256": "ad24edb279742505ad9d1c17ceda0744575d39efaa62f13ca6dd2507c16a1fba"
+  },
+  {
+    "base": "AFL-2.0",
+    "path": "variants/AFL-2.0.no-claude.txt",
+    "sha256": "8d2649d80ade1956a208540276547edfefec673d63399c8cdbd48fdc41bd2b47"
+  },
+  {
+    "base": "AFL-2.1",
+    "path": "variants/AFL-2.1.no-claude.txt",
+    "sha256": "04dd78a6db8c95e6dc93e0db95eeea36f21797a06631c16cc985857be62f373d"
+  },
+  {
+    "base": "AFL-3.0",
+    "path": "variants/AFL-3.0.no-claude.txt",
+    "sha256": "c94526769f1bfd398d1805ad945a02f857127660331abd24af5bd254f879a1fd"
+  },
+  {
+    "base": "AGPL-3.0-only",
+    "path": "variants/AGPL-3.0-only.no-claude.txt",
+    "sha256": "81517f5bc030853f10853ef891d2420c4912bc7fe51454288206653b344aafa3"
+  },
+  {
+    "base": "AGPL-3.0-or-later",
+    "path": "variants/AGPL-3.0-or-later.no-claude.txt",
+    "sha256": "d6ab583de9be7a443025a08491edb5d2a6ae5c8a5aff238ef1614e429ca6752f"
+  },
+  {
+    "base": "ALGLIB-Documentation",
+    "path": "variants/ALGLIB-Documentation.no-claude.txt",
+    "sha256": "07f24bea75c8dc1a6774df863dc6ad3afda60540cf770abab820ffb7282c4b0c"
+  },
+  {
+    "base": "Apache-1.1",
+    "path": "variants/Apache-1.1.no-claude.txt",
+    "sha256": "db262b4f47cbf4e519a15c4889ab7bd78e071beeab79f67b8ab87894fa79909b"
+  },
+  {
+    "base": "Apache-2.0",
+    "path": "variants/Apache-2.0.no-claude.txt",
+    "sha256": "4e7d8c56e260dcec78a352333860dbe56b676910edb36d1f7405ae6d318d86a8"
+  },
+  {
+    "base": "APL-1.0",
+    "path": "variants/APL-1.0.no-claude.txt",
+    "sha256": "76168dc0dcf259435ac4d697a35dd973f8969eda14edc792f8c304cd1e287f15"
+  },
+  {
+    "base": "APSL-1.0",
+    "path": "variants/APSL-1.0.no-claude.txt",
+    "sha256": "640a55f43b495427b9e5cdd54e9730973dce64ad9d46b72c1a6a6592aadc12c7"
+  },
+  {
+    "base": "APSL-1.1",
+    "path": "variants/APSL-1.1.no-claude.txt",
+    "sha256": "7a4e1e3cfb9398bfcaaf11007d707128cb5f61269f388d68e4365fa251de414c"
+  },
+  {
+    "base": "APSL-1.2",
+    "path": "variants/APSL-1.2.no-claude.txt",
+    "sha256": "a5e112f67b9003f48aebd3fd7d174be24fd521a612dce33a515312f6aaa04397"
+  },
+  {
+    "base": "APSL-2.0",
+    "path": "variants/APSL-2.0.no-claude.txt",
+    "sha256": "199f507b2c268aeb30ba5c5cdb91697113b644dad44e755d14296797a651d2f7"
+  },
+  {
+    "base": "Artistic-1.0",
+    "path": "variants/Artistic-1.0.no-claude.txt",
+    "sha256": "0b424df63efe1bac7bfc469835c5a13fa60429fe299cf5ba881f3ea4aa8333bc"
+  },
+  {
+    "base": "Artistic-1.0-cl8",
+    "path": "variants/Artistic-1.0-cl8.no-claude.txt",
+    "sha256": "aa00434a8c8354241da47d626a0af49718146fd7404bfe98f0d56d11a79d8705"
+  },
+  {
+    "base": "Artistic-1.0-Perl",
+    "path": "variants/Artistic-1.0-Perl.no-claude.txt",
+    "sha256": "19c114d0393b4386e9685026e9418dd63a40349584b2f3eed8353c1bdd7c2793"
+  },
+  {
+    "base": "Artistic-2.0",
+    "path": "variants/Artistic-2.0.no-claude.txt",
+    "sha256": "71451ebdf30aef399848df7337259fe5ac91adee64bcd26d46cfaa2a72c10be4"
+  },
+  {
+    "base": "BlueOak-1.0.0",
+    "path": "variants/BlueOak-1.0.0.no-claude.txt",
+    "sha256": "a2c341335cfe57aa51ed245cce62cfc378363cb3d005969a8fbf90116f8392d0"
+  },
+  {
+    "base": "BSD-1-Clause",
+    "path": "variants/BSD-1-Clause.no-claude.txt",
+    "sha256": "0f05adb03fd0ec06d7a1fc1d0147a84b02f867c5936c416470aad0fc4e28fe33"
+  },
+  {
+    "base": "BSD-2-Clause",
+    "path": "variants/BSD-2-Clause.no-claude.txt",
+    "sha256": "92a199682167e586176d713f663593f8aca9038b0fa108fb4d5b73a5d3cb054d"
+  },
+  {
+    "base": "BSD-2-Clause-Patent",
+    "path": "variants/BSD-2-Clause-Patent.no-claude.txt",
+    "sha256": "01a76202c1d402c163e5f5e578f08e66255e92bdddc0aa2fdcd81718a0be75f2"
+  },
+  {
+    "base": "BSD-3-Clause",
+    "path": "variants/BSD-3-Clause.no-claude.txt",
+    "sha256": "a908cf194de1262712ed3b85d8455c953a111f0082b6755a748c481640ce7ff6"
+  },
+  {
+    "base": "BSD-3-Clause-LBNL",
+    "path": "variants/BSD-3-Clause-LBNL.no-claude.txt",
+    "sha256": "2aba2ad975db3a36e52097faaa0cc9227fdb7df5a150c4e98c7a7438b7385b70"
+  },
+  {
+    "base": "BSD-3-Clause-Open-MPI",
+    "path": "variants/BSD-3-Clause-Open-MPI.no-claude.txt",
+    "sha256": "1481696f867f7ee4e464dbd65c1fc37751999d791ca39ab36854de8724cc8c60"
+  },
+  {
+    "base": "BSD-ask-to-endorse",
+    "path": "variants/BSD-ask-to-endorse.no-claude.txt",
+    "sha256": "1c81207e6d8cce61c583e556a64e9172eda7cd43e7ad91d38c892a7ad8c53e5a"
+  },
+  {
+    "base": "BSL-1.0",
+    "path": "variants/BSL-1.0.no-claude.txt",
+    "sha256": "1493b5d3f76bf60d7573cd6d6c268932d01cc51124bbd8e8e19b060890523794"
+  },
+  {
+    "base": "CAL-1.0",
+    "path": "variants/CAL-1.0.no-claude.txt",
+    "sha256": "2d657153ce603c032d621959a191397246309b53b35beb1ec767994a6aadc8e2"
+  },
+  {
+    "base": "CAL-1.0-Combined-Work-Exception",
+    "path": "variants/CAL-1.0-Combined-Work-Exception.no-claude.txt",
+    "sha256": "8398ab27c689e96a65e9f070169ea7e17fd79ba4acada246001977b87a30189b"
+  },
+  {
+    "base": "CATOSL-1.1",
+    "path": "variants/CATOSL-1.1.no-claude.txt",
+    "sha256": "b890e3d7feadc0241b4a5dca3fe4895c4130a9c367021e441c19b33c07b7d3a6"
+  },
+  {
+    "base": "CDDL-1.0",
+    "path": "variants/CDDL-1.0.no-claude.txt",
+    "sha256": "0c786bc9316eb5614a44c621c7af101c632df7a752419273bb858633f0cba472"
+  },
+  {
+    "base": "CDDL-1.1",
+    "path": "variants/CDDL-1.1.no-claude.txt",
+    "sha256": "e94453fd61534b3fce6b649c9db6c189ede26264192e6c22b010cd42b8cf1c38"
+  },
+  {
+    "base": "CECILL-2.1",
+    "path": "variants/CECILL-2.1.no-claude.txt",
+    "sha256": "8765db46675498e24d3a1ee554e63ab89e2165e0a204b0e93aac12b1ae4ba24d"
+  },
+  {
+    "base": "CERN-OHL-P-2.0",
+    "path": "variants/CERN-OHL-P-2.0.no-claude.txt",
+    "sha256": "408de2a7f97167947107cd6a6dcb206bcdcab77254417c9ae26e9fd42a177934"
+  },
+  {
+    "base": "CERN-OHL-S-2.0",
+    "path": "variants/CERN-OHL-S-2.0.no-claude.txt",
+    "sha256": "fb7bec9cdb71333062442ca841213d4251a80ecd6d90b880b8967fa2fd2f34b1"
+  },
+  {
+    "base": "CERN-OHL-W-2.0",
+    "path": "variants/CERN-OHL-W-2.0.no-claude.txt",
+    "sha256": "e737eae8afd362e54c8d2169c5331e75e3f56dc027eb12b72ff8cc5359b27ec2"
+  },
+  {
+    "base": "CNRI-Python",
+    "path": "variants/CNRI-Python.no-claude.txt",
+    "sha256": "95842e94ea1c5f5dd41ef7ee197090d8336cab02c5725f0f4f276c7488e30bb5"
+  },
+  {
+    "base": "CNRI-Python-GPL-Compatible",
+    "path": "variants/CNRI-Python-GPL-Compatible.no-claude.txt",
+    "sha256": "3425b551e1a9a17fc40c97d3ac32b7ae93bfcf1adfca7289a1ead0208bda9cdd"
+  },
+  {
+    "base": "CPAL-1.0",
+    "path": "variants/CPAL-1.0.no-claude.txt",
+    "sha256": "9a0686cbb637358064f05349e30cc401dda70a8876264ff381d8051feed814fb"
+  },
+  {
+    "base": "CPL-1.0",
+    "path": "variants/CPL-1.0.no-claude.txt",
+    "sha256": "2bfd1fd98d5caffc7fa264fed2918e37a9c05ee11d75b47eb9370a6731c99201"
+  },
+  {
+    "base": "CUA-OPL-1.0",
+    "path": "variants/CUA-OPL-1.0.no-claude.txt",
+    "sha256": "1478b53c989c91523ac2943f36493548f42f831f5733dfa765bf16f520dc5438"
+  },
+  {
+    "base": "curl",
+    "path": "variants/curl.no-claude.txt",
+    "sha256": "2a26982c994dfc34ee54a10532a16db1255b1a5c929a7f091a1e86b2a87962b2"
+  },
+  {
+    "base": "ECL-1.0",
+    "path": "variants/ECL-1.0.no-claude.txt",
+    "sha256": "55d6a06d2b940676179e63bd1a0a41de03c7cd9fb923cbad4d008aad47b05a21"
+  },
+  {
+    "base": "ECL-2.0",
+    "path": "variants/ECL-2.0.no-claude.txt",
+    "sha256": "18460a4d092a294eca577f85a5fc8da93a3a24b00db8fbd59bb8d0a6a6b5cf76"
+  },
+  {
+    "base": "EFL-1.0",
+    "path": "variants/EFL-1.0.no-claude.txt",
+    "sha256": "fff324bdab737a1e5229ed1ec3ba97f651ea14d97d03524ee4a578fa7ece6407"
+  },
+  {
+    "base": "EFL-2.0",
+    "path": "variants/EFL-2.0.no-claude.txt",
+    "sha256": "7b276cee35e34f5b3dafbef021d028003877326527b130feb208606da2f721de"
+  },
+  {
+    "base": "Entessa",
+    "path": "variants/Entessa.no-claude.txt",
+    "sha256": "76d34e34734879f79451587e2f7c7927060d73c60733f52d8e6898c1dbdfb728"
+  },
+  {
+    "base": "EPL-1.0",
+    "path": "variants/EPL-1.0.no-claude.txt",
+    "sha256": "321970873222bd2a230190d14454ccbb0bd55b883b37215c25e6a1eed863b596"
+  },
+  {
+    "base": "EPL-2.0",
+    "path": "variants/EPL-2.0.no-claude.txt",
+    "sha256": "053ab753f6e49857ff525fc1597f757e9545400384aea6c7e7c65f9f04a97b4f"
+  },
+  {
+    "base": "EUDatagrid",
+    "path": "variants/EUDatagrid.no-claude.txt",
+    "sha256": "fa1d35103c366f28347d59fb3b4d0ddbfe7e11056d084f3b1d3105ff50497cb6"
+  },
+  {
+    "base": "EUPL-1.1",
+    "path": "variants/EUPL-1.1.no-claude.txt",
+    "sha256": "54aee0472466a161e86c23e8bfa25ebebc478798aa8e212e432cea7142029c8f"
+  },
+  {
+    "base": "EUPL-1.2",
+    "path": "variants/EUPL-1.2.no-claude.txt",
+    "sha256": "51c2c25c3780f6bdb9afd6ba7ddb2f92e9129cb52ccd95e9d72f9f0ae1a76e37"
+  },
+  {
+    "base": "Fair",
+    "path": "variants/Fair.no-claude.txt",
+    "sha256": "52676f292a1312190149ab662d539b506976cdea6368434f1426e61404a71fc9"
+  },
+  {
+    "base": "Frameworx-1.0",
+    "path": "variants/Frameworx-1.0.no-claude.txt",
+    "sha256": "d399675257b2c551bb720aa89386f7f0d8688e7b777bfc4580eab6e16bf1999b"
+  },
+  {
+    "base": "GPL-2.0-only",
+    "path": "variants/GPL-2.0-only.no-claude.txt",
+    "sha256": "a3fa5aff28e00fe87360643c60246a7c3c3e4649fa2b4e74c215600f2b7c4a16"
+  },
+  {
+    "base": "GPL-2.0-or-later",
+    "path": "variants/GPL-2.0-or-later.no-claude.txt",
+    "sha256": "2948f0155d95ea82ebc057be32747f918bc06674d1ed173ce940409341489a99"
+  },
+  {
+    "base": "GPL-3.0-only",
+    "path": "variants/GPL-3.0-only.no-claude.txt",
+    "sha256": "2f440f7c08073d36fcd46b15a76682e0389cb8cc0f5ab088cb2d6ff0b503ea94"
+  },
+  {
+    "base": "GPL-3.0-or-later",
+    "path": "variants/GPL-3.0-or-later.no-claude.txt",
+    "sha256": "486f80b0d0b889b582fbe5d0bc680766806a0f58a4bf4849dd345f6d806dffc6"
+  },
+  {
+    "base": "HPND",
+    "path": "variants/HPND.no-claude.txt",
+    "sha256": "27dd5014731e718828e71db2abac0f18339c946634dd67b10232092f80244051"
+  },
+  {
+    "base": "ICU",
+    "path": "variants/ICU.no-claude.txt",
+    "sha256": "f65e694e7be5e43ba2fde3bb54819c2a94b4e6b82bcc7bb5dfc8856ddd814b53"
+  },
+  {
+    "base": "Intel",
+    "path": "variants/Intel.no-claude.txt",
+    "sha256": "5c943e25e9c753b1a69f5ebc666fb0bd638600ed0ba8fe929f7a80fb584a5c8f"
+  },
+  {
+    "base": "IPA",
+    "path": "variants/IPA.no-claude.txt",
+    "sha256": "071fa59154f7966181d4577dd745b777df84f32ca8b3d7a6ae1ae68919d63095"
+  },
+  {
+    "base": "IPL-1.0",
+    "path": "variants/IPL-1.0.no-claude.txt",
+    "sha256": "145fbeec34052b97b585f706d90bdaf07a11d3b4c8aacf621528a1ce3a5a5a3f"
+  },
+  {
+    "base": "ISC",
+    "path": "variants/ISC.no-claude.txt",
+    "sha256": "55d6ea2171b60038860027936aa687f7436aa7ce2922af3c2df01ec291e77a64"
+  },
+  {
+    "base": "Jam",
+    "path": "variants/Jam.no-claude.txt",
+    "sha256": "3a725fef8f8be420444191c618d737770585d1d66c2b2ccfb03fd0fce8eef492"
+  },
+  {
+    "base": "LGPL-2.0-only",
+    "path": "variants/LGPL-2.0-only.no-claude.txt",
+    "sha256": "9217f21cdaf0a25236c3f5b9d1a2f440d752375c5d93bd7d57f5e35e477628e0"
+  },
+  {
+    "base": "LGPL-2.0-or-later",
+    "path": "variants/LGPL-2.0-or-later.no-claude.txt",
+    "sha256": "e487de7547c527ecb38e201e95fb0bbf8703f0e959d6559622d1566fed5cbefd"
+  },
+  {
+    "base": "LGPL-2.1-only",
+    "path": "variants/LGPL-2.1-only.no-claude.txt",
+    "sha256": "e0591f1a5115d8b83b315f879318c0611f38b62be4ae8bc35d4b9661780f4df9"
+  },
+  {
+    "base": "LGPL-2.1-or-later",
+    "path": "variants/LGPL-2.1-or-later.no-claude.txt",
+    "sha256": "3ed907c3d3d956e54b48303431934f5564cbf906e80daa2d1cafe45ed987a906"
+  },
+  {
+    "base": "LGPL-3.0-only",
+    "path": "variants/LGPL-3.0-only.no-claude.txt",
+    "sha256": "7ce1230cc3ea0b94da0e7d9e412824f7325dc958e56b3365679c0ad7b4b4d975"
+  },
+  {
+    "base": "LGPL-3.0-or-later",
+    "path": "variants/LGPL-3.0-or-later.no-claude.txt",
+    "sha256": "f9ac18c4ca83d1a60b5b3369a30d779da412b0f4662024e2cf31bb65d4eb2c56"
+  },
+  {
+    "base": "LiLiQ-P-1.1",
+    "path": "variants/LiLiQ-P-1.1.no-claude.txt",
+    "sha256": "3ba0900c65f78d37e7c457f1deed266901cfe46ad133ce817d81d6829d3696c8"
+  },
+  {
+    "base": "LiLiQ-R-1.1",
+    "path": "variants/LiLiQ-R-1.1.no-claude.txt",
+    "sha256": "d7e2fd72e02d9681f128cc358b5e4773fb113a4e4e4091e3a25934e29399047e"
+  },
+  {
+    "base": "LiLiQ-Rplus-1.1",
+    "path": "variants/LiLiQ-Rplus-1.1.no-claude.txt",
+    "sha256": "be524148281fffd747d9089ba21c8c50a5dfe16d4361e06d41de13f1f1abb006"
+  },
+  {
+    "base": "LPL-1.0",
+    "path": "variants/LPL-1.0.no-claude.txt",
+    "sha256": "b53d7ad064507c324096826a6257a5ee326f9f060e57bdf6b416c5778ec7bfa7"
+  },
+  {
+    "base": "LPL-1.02",
+    "path": "variants/LPL-1.02.no-claude.txt",
+    "sha256": "49178ac6ac1e2b9de2e23580f338418aa66d9a5c5d5fe608b3201c5e54fada6a"
+  },
+  {
+    "base": "LPPL-1.3c",
+    "path": "variants/LPPL-1.3c.no-claude.txt",
+    "sha256": "7d1d5f3940a8b58032e22c66a843f3b97ddeb63fb5f53b05c24932975aa99c46"
+  },
+  {
+    "base": "MirOS",
+    "path": "variants/MirOS.no-claude.txt",
+    "sha256": "0ddd20806dab669ad6399b1ea1a75ba3c78105b9c92daca5ad91a0a40a3bce88"
+  },
+  {
+    "base": "MIT",
+    "path": "variants/MIT.no-claude.txt",
+    "sha256": "f53d48b1f4098b1d68c3dd86b306e85098fca4ffc8df3685efeab828df4d4f9f"
+  },
+  {
+    "base": "MIT-0",
+    "path": "variants/MIT-0.no-claude.txt",
+    "sha256": "5d58306bffc91526954e9233975fee618eabd77ea89db0c75bb9e1f9b69d9f4f"
+  },
+  {
+    "base": "MIT-Modern-Variant",
+    "path": "variants/MIT-Modern-Variant.no-claude.txt",
+    "sha256": "99ded09fb51db220941cd5402d80ef5853b89d4d9974b74d4c4c40186e0194ec"
+  },
+  {
+    "base": "Motosoto",
+    "path": "variants/Motosoto.no-claude.txt",
+    "sha256": "bb141e82819862771ed28ca10b2ccbde0b2758a925b0318ec8dc6425eab7ecd0"
+  },
+  {
+    "base": "MPL-1.0",
+    "path": "variants/MPL-1.0.no-claude.txt",
+    "sha256": "77bb51d75b0212e585af5b61b342fda341b00d9a00b201a530649ec50e289771"
+  },
+  {
+    "base": "MPL-1.1",
+    "path": "variants/MPL-1.1.no-claude.txt",
+    "sha256": "5211f6239998bbaea90c1951cd8e577c1ede3f3ef5305f216a78e44adfd42626"
+  },
+  {
+    "base": "MPL-2.0",
+    "path": "variants/MPL-2.0.no-claude.txt",
+    "sha256": "570415dba9ad38989f56c0f72c07a92827e51e192cebeb80d73b93f097e3e139"
+  },
+  {
+    "base": "MPL-2.0-no-copyleft-exception",
+    "path": "variants/MPL-2.0-no-copyleft-exception.no-claude.txt",
+    "sha256": "287ad4bbdac5e38277aa010513f3d1830be422a6198ad062a574f5feb1bb0845"
+  },
+  {
+    "base": "MS-PL",
+    "path": "variants/MS-PL.no-claude.txt",
+    "sha256": "5670d5cd1a96a4035fa2d5f81fc5aeed0a50cead813a80dc22dabefbdb654940"
+  },
+  {
+    "base": "MS-RL",
+    "path": "variants/MS-RL.no-claude.txt",
+    "sha256": "816be353f941032bf078b55e88a7fbc4431a4565b43c94a37764d60c533b2cfb"
+  },
+  {
+    "base": "MulanPSL-2.0",
+    "path": "variants/MulanPSL-2.0.no-claude.txt",
+    "sha256": "657e634e115d0df5456381695f01df4ffce8fd7e11980a54217ad9a5a2b57739"
+  },
+  {
+    "base": "Multics",
+    "path": "variants/Multics.no-claude.txt",
+    "sha256": "00b0de059de707cfc17251fb22b3759ff70864c5d9d84cbbbabfec55da13a75c"
+  },
+  {
+    "base": "NASA-1.3",
+    "path": "variants/NASA-1.3.no-claude.txt",
+    "sha256": "06eaf92c85ce620c118f5f7aac11f0b47941f608bbd300403c6c54176bb4c8a9"
+  },
+  {
+    "base": "Naumen",
+    "path": "variants/Naumen.no-claude.txt",
+    "sha256": "fcdb3fb8744ff1f0c3dca21d4873b9eb88689a76980c88c3046ec262bc06bf23"
+  },
+  {
+    "base": "NCSA",
+    "path": "variants/NCSA.no-claude.txt",
+    "sha256": "86455940fee7bc627b18218341d55164c3bf1e2628d9294d82c8371577fc399c"
+  },
+  {
+    "base": "NGPL",
+    "path": "variants/NGPL.no-claude.txt",
+    "sha256": "cc8d014be6fc458802706a3ddba305096ae5d37265ca3f3ab5c398722506ee02"
+  },
+  {
+    "base": "Nokia",
+    "path": "variants/Nokia.no-claude.txt",
+    "sha256": "5cc328c08c39eafb6df0f098c1273ae08b223ce5cfbad78604807204469f81ad"
+  },
+  {
+    "base": "NPOSL-3.0",
+    "path": "variants/NPOSL-3.0.no-claude.txt",
+    "sha256": "2e7c1a31e520237e577fc07fe25e7f5395bd58f8bf4eee72799214334cf73205"
+  },
+  {
+    "base": "NTP",
+    "path": "variants/NTP.no-claude.txt",
+    "sha256": "fd1fb8974c0a15a57f6eb5697f706a6487be39e28ec023f758a75380a7e299a5"
+  },
+  {
+    "base": "OCLC-2.0",
+    "path": "variants/OCLC-2.0.no-claude.txt",
+    "sha256": "45fc3d6b56dc50ae855e018f3f4076ab3327259bf537c3b521323c32f9c8943c"
+  },
+  {
+    "base": "OFL-1.1",
+    "path": "variants/OFL-1.1.no-claude.txt",
+    "sha256": "2892e9916f52917ad423d0436560bf8ef26f02d3c0f57bbc1507eff5ae404ddd"
+  },
+  {
+    "base": "OFL-1.1-no-RFN",
+    "path": "variants/OFL-1.1-no-RFN.no-claude.txt",
+    "sha256": "3d26442f5b9341c6aab3aa94b3a70cec93f29dd9a8023f506b4793c9ee9f0169"
+  },
+  {
+    "base": "OFL-1.1-RFN",
+    "path": "variants/OFL-1.1-RFN.no-claude.txt",
+    "sha256": "73854b16fb29d118fd7eaa74f3982381c82e382a52fbf396d743a05543a1886c"
+  },
+  {
+    "base": "OGTSL",
+    "path": "variants/OGTSL.no-claude.txt",
+    "sha256": "e2a1b7c6be8d759a3b0a216cb13eacf9548a006cb7b53566bcd523cecbab397a"
+  },
+  {
+    "base": "OLDAP-2.8",
+    "path": "variants/OLDAP-2.8.no-claude.txt",
+    "sha256": "608e8a3b868dc8d48f6cd0301c83b545e1888b612593f656d87702276a29b92b"
+  },
+  {
+    "base": "OLFL-1.3",
+    "path": "variants/OLFL-1.3.no-claude.txt",
+    "sha256": "e5e0d605b323522b5a71f261ffcf3c5aae8dfeffcf12becd7a4f0f5b23796afa"
+  },
+  {
+    "base": "OSC-1.0",
+    "path": "variants/OSC-1.0.no-claude.txt",
+    "sha256": "8c4723cf9d41e2d31d93a8054966fc5c1aba13ddd243c6bb3e3ad4a93cf2d947"
+  },
+  {
+    "base": "OSET-PL-2.1",
+    "path": "variants/OSET-PL-2.1.no-claude.txt",
+    "sha256": "4b115bdfc73f4759b169017436ab55c42bdfc65713ffc7e9d3fb20f7379d3ac8"
+  },
+  {
+    "base": "OSL-1.0",
+    "path": "variants/OSL-1.0.no-claude.txt",
+    "sha256": "26f59aa67bc02b36607ca6b80066d6738b75783953a88fbd52b8094079f41d00"
+  },
+  {
+    "base": "OSL-2.0",
+    "path": "variants/OSL-2.0.no-claude.txt",
+    "sha256": "eb14621d071b206e64a0936fffbbfb37db7dfebedbfe18212665baf3c78d1f5c"
+  },
+  {
+    "base": "OSL-2.1",
+    "path": "variants/OSL-2.1.no-claude.txt",
+    "sha256": "a8a510aa4bebf41160c5a158282c06e0d397dea0fad90c09a9c963f3626683cd"
+  },
+  {
+    "base": "OSL-3.0",
+    "path": "variants/OSL-3.0.no-claude.txt",
+    "sha256": "489b5852ae18673a2d468ab1febfae628853dd73742e0664efc9ed30f92cfef9"
+  },
+  {
+    "base": "PHP-3.0",
+    "path": "variants/PHP-3.0.no-claude.txt",
+    "sha256": "9c2be79ebb814681591b5de5d4b36714b10869e273cb56ed74b9770a3e3419a4"
+  },
+  {
+    "base": "PHP-3.01",
+    "path": "variants/PHP-3.01.no-claude.txt",
+    "sha256": "f2a8f389db3ec4c2d01895389bda5cfe97ef85453e0c76ca6942a939c1923e8f"
+  },
+  {
+    "base": "PostgreSQL",
+    "path": "variants/PostgreSQL.no-claude.txt",
+    "sha256": "53befb2be7ea60ebc1e1d4c907dc4291c52918165ad9ad4381157e7f6e487adb"
+  },
+  {
+    "base": "Python-2.0",
+    "path": "variants/Python-2.0.no-claude.txt",
+    "sha256": "77da99b83991356c352993043516b122593775635afd758e458ee063d854f65c"
+  },
+  {
+    "base": "Python-2.0.1",
+    "path": "variants/Python-2.0.1.no-claude.txt",
+    "sha256": "70fe037b4de5eb50f9613fc00c6a1fc4d9ff1fd3872f076e83030f9590657dbe"
+  },
+  {
+    "base": "QPL-1.0",
+    "path": "variants/QPL-1.0.no-claude.txt",
+    "sha256": "c7886565ec4325e026168c83c7bb18c26ed135ee4491919f2333796160ac99a8"
+  },
+  {
+    "base": "RPL-1.1",
+    "path": "variants/RPL-1.1.no-claude.txt",
+    "sha256": "b8e718088c20a434568fab7c1689161ef7c51b9df4a54d34044b4d60472ebe95"
+  },
+  {
+    "base": "RPL-1.5",
+    "path": "variants/RPL-1.5.no-claude.txt",
+    "sha256": "135ce008476162e4b07065f40c38e7f4d2f5b357ba2ae701c73606a9a11a9798"
+  },
+  {
+    "base": "RPSL-1.0",
+    "path": "variants/RPSL-1.0.no-claude.txt",
+    "sha256": "fa23d87ee737bb0be025d47daec70a5d0aacfb25f259bc8741003b8eff867d88"
+  },
+  {
+    "base": "RSCPL",
+    "path": "variants/RSCPL.no-claude.txt",
+    "sha256": "c54cf81d24abecea7d07251c4602dd57cfcfb94bd7ebed32f3b0435f95d9e002"
+  },
+  {
+    "base": "SimPL-2.0",
+    "path": "variants/SimPL-2.0.no-claude.txt",
+    "sha256": "bbecc78c3c80fd442e9ca157159a838f859798b3cae2bf69385c8cb062beebae"
+  },
+  {
+    "base": "SISSL",
+    "path": "variants/SISSL.no-claude.txt",
+    "sha256": "95775e7c4f269e8583800e5ce1cd2391161a76f1aeb60e3c600fb9cdca16c79d"
+  },
+  {
+    "base": "Sleepycat",
+    "path": "variants/Sleepycat.no-claude.txt",
+    "sha256": "eec97a1cb7ecc796ec831bf34c5f7bd539d605f196d2671368493729fcf33174"
+  },
+  {
+    "base": "SPL-1.0",
+    "path": "variants/SPL-1.0.no-claude.txt",
+    "sha256": "f73262656cae829d5ecb022800197053f540bd22d15e730b1b317339e0c21222"
+  },
+  {
+    "base": "UCL-1.0",
+    "path": "variants/UCL-1.0.no-claude.txt",
+    "sha256": "ab20bb076e1b79ccd0c0291d97a774cd4bcac3fbbc70fba7b3846d706eb6e642"
+  },
+  {
+    "base": "Unicode-3.0",
+    "path": "variants/Unicode-3.0.no-claude.txt",
+    "sha256": "0fe7bbc00648dcdb7558f014cdd31618a20e94bcc3fe641a14602655a28a93ec"
+  },
+  {
+    "base": "Unicode-DFS-2016",
+    "path": "variants/Unicode-DFS-2016.no-claude.txt",
+    "sha256": "bfb42f46d730966b23befd5e89eb5a36ac9946d8c2f3bf3fd973f670887f25a0"
+  },
+  {
+    "base": "Unlicense",
+    "path": "variants/Unlicense.no-claude.txt",
+    "sha256": "a2c82deb2912a1eaf7ecf2787d1d2627f925a59a57e5a1eb17a0abd6b9abf607"
+  },
+  {
+    "base": "UPL-1.0",
+    "path": "variants/UPL-1.0.no-claude.txt",
+    "sha256": "bc7de63a3595aec82b36ecfa258c8d37bd62139ab80dfb0202da99ea4fa26691"
+  },
+  {
+    "base": "VSL-1.0",
+    "path": "variants/VSL-1.0.no-claude.txt",
+    "sha256": "660899f355c76a08fb121e2db1059db59dd60cfe7a01d135897560079ac684aa"
+  },
+  {
+    "base": "W3C",
+    "path": "variants/W3C.no-claude.txt",
+    "sha256": "e4c03f786ddee67577e3d952fb363e8fd5110f7cd02cafca28eeed628c8f7e53"
+  },
+  {
+    "base": "W3C-20150513",
+    "path": "variants/W3C-20150513.no-claude.txt",
+    "sha256": "cd90d64428d16ec3492c31c4d99b31defa11b56ba8d87b96959deca7e1de5646"
+  },
+  {
+    "base": "Watcom-1.0",
+    "path": "variants/Watcom-1.0.no-claude.txt",
+    "sha256": "7fa9d5328a5c313be2a3aeed823281b824dd82601a080ad585214c23764ff78d"
+  },
+  {
+    "base": "WordNet",
+    "path": "variants/WordNet.no-claude.txt",
+    "sha256": "298b99d106def5d593ab5b15e71d55c305112dc626ced06fd33021c1b442c91f"
+  },
+  {
+    "base": "Xnet",
+    "path": "variants/Xnet.no-claude.txt",
+    "sha256": "5ae4b30e453146bcd8714a5f1308876cb06429addfd9a7179abf521f78d145c8"
+  },
+  {
+    "base": "Zlib",
+    "path": "variants/Zlib.no-claude.txt",
+    "sha256": "00f9c18810b19bfe8a6124c14112fdf0d56839b8b6879ff9a8d229df88f6dce3"
+  },
+  {
+    "base": "ZPL-2.0",
+    "path": "variants/ZPL-2.0.no-claude.txt",
+    "sha256": "a43a03e7cea23604628da5659321415fd78d21018ba109155844caa5d8a89e23"
+  },
+  {
+    "base": "ZPL-2.1",
+    "path": "variants/ZPL-2.1.no-claude.txt",
+    "sha256": "a2bad6116078d211fce3b449715e45218f7449956636acac2c335a845a3939f9"
+  }
+]

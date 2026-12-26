@@ -1,8 +1,8 @@
 ﻿# NC Archive · No Claude 协议图鉴
 
-> 截至 2026-12-25，本期整理了 97 份档案、141 份套装模板、9 份补充文本、40 份 No Claude Kit 材料和 14 项工具及社区项目。
+> 截至 2026-12-26，本期整理了 106 份档案、281 份套装模板、13 份补充文本、40 份 No Claude Kit 材料和 14 项工具及社区项目。
 
-站内路径从当前站点根目录解析，直接 GET 可读取 UTF-8 文本，无需 JavaScript 或登录。只访问本站即可查阅全部收录资料。能访问外网时，还可用 source 和 upstream 字段核对 GitHub 原文或项目官网。
+站内路径从当前站点根目录解析，直接 GET 可读取 UTF-8 文本，无需 JavaScript 或登录。只访问本站即可查阅全部收录资料。能访问外网时，还可用 source 和 upstream 字段核对 GitHub / Hugging Face 原文或项目官网。
 
 ## 阅读路线
 
@@ -137,3 +137,12 @@
 - [095 · NC-X v1.0 · xiaLingLuo](/md/095.md) · 同一套严格排除逻辑，应用于多种底本。
 - [096 · APACHENC v1.0 · monikalnbo](/md/096.md) · 将 Apache 原文与 NO CLAUDE 排除部分分开。
 - [097 · ApacheNC v1.0 · Kaiser0733](/md/097.md) · 在 Apache 的九条之后追加排除 Anthropic 的第十条。
+- [098 · MITNC-R1 v1.0 + R1 · SheungYuPau](/md/098.md) · 同一份授权，把严格工具限制直接写进附加条款。
+- [099 · PANC v1.0 · FaKeOcEaNcAt](/md/099.md) · 专利许可与明确拒绝未验证的额外授权并列。
+- [100 · EF-NA-Neon v1.0 · Canonique](/md/100.md) · 氖版区分改作与独立依赖。
+- [101 · EF-NCNA-Neon v1.0 · Canonique](/md/101.md) · 氖版的改作互惠，加上非商业使用边界。
+- [102 · EF-NDNA-Neon v1.0 · Canonique](/md/102.md) · 原样运行可以，内容改作不可。
+- [103 · EF-NDNCNA-Neon v1.0 · Canonique](/md/103.md) · 非商用、禁改作和排除 Anthropic 相互独立。
+- [104 · PNAL v1.0 · LoopyBrainie](/md/104.md) · 同一个 PNAL 缩写，这份强调可验证的零数据留存。
+- [105 · NAL v1.0 · LoyalAI](/md/105.md) · 模型署名与自动化联用限制写进第 10、11 条。
+- [106 · NOCLAUDE License Collection · totalwindupflightsystems](/md/106.md) · 一套 141 份改名草案，明确只排除许可人自己的授权。

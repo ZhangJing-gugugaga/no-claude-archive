@@ -218,7 +218,7 @@
   {
     "title": "MITNC World 3D",
     "tag": "社区创作",
-    "description": "看看开发者怎样把 GitHub 上的采用活动搬进中世纪战场。",
+    "description": "曾把 GitHub 上的采用活动搬进中世纪战场。2026-12-26 复核，上游仓库及固定源码当前返回 404；保留历史记录。",
     "repo": "stan270/mitnc-world-3d",
     "commit": "9aae4d97af8c504e7ce0e182de8904ac89c9fa03",
     "site": "https://github.com/stan270/mitnc-world-3d",
@@ -232,7 +232,7 @@
     "related": [
       1
     ],
-    "usage": "项目把公开 GitHub 活动转换成战场上的领地，支持展示历史数据。画面中的面积和单位是创作设定，不代表法律效力或已逐一核验的采用数量。"
+    "usage": "项目曾把公开 GitHub 活动转换成战场上的领地，用作创作性可视化；面积和单位不代表法律效力或逐一核验的采用数量。上游当前不可访问，转为历史性资料，不推断已删除或永久停运。"
   },
   {
     "title": "No Claude Patch",

@@ -2,7 +2,7 @@
 
 [Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
 
-工具与组件 · 供应链审计 · 核对日期 2026-12-25
+工具与组件 · 供应链审计 · 核对日期 2026-12-26
 
 读取锁文件或软件物料清单（SBOM），对照 MITNC 与 Apache 2.0-NC 的记录。附 GitHub Action。
 

@@ -4,7 +4,7 @@ kind: "网站实施指引"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/web/search.md"
-checked: "2026-12-25"
+checked: "2026-12-26"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/web/search.md"
 ---
 

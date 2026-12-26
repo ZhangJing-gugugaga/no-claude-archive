@@ -1,6 +1,6 @@
 ﻿# NC Archive · No Claude 协议图鉴
 
-截至 2026-12-25，本期整理了 97 份档案、141 份套装模板、9 份补充文本、40 份 No Claude Kit 材料和 14 项工具及社区项目。
+截至 2026-12-26，本期整理了 106 份档案、281 份套装模板、13 份补充文本、40 份 No Claude Kit 材料和 14 项工具及社区项目。
 
 这里的 NC 指 No Claude，也收录明确排除 Anthropic 的条款。个别作品另用 NC 表示非商业使用，须根据具体定义判断。社区变体不改变原协议的授权，不代表官方修订。
 
@@ -21,6 +21,8 @@ MIT 的例外，留给了 Anthropic。
 - 后续版本 · [MITNC 1.1（No Capture）](/md/001-v1-1.md)
 - 采用实例 · [zee-rp](/md/001-zee-rp.md)
 - 采用实例 · [open-knowledge-mitnc](/md/001-open-knowledge.md)
+- 条款借用案例 · [StartLux-Prism v1.1 · 仅纳入 MITNC 1.0 第 2 条](/md/001-startlux-prism.md)
+- 第三方附录 · [MITNTR 0.1 · Territorial Reciprocity Addendum](/md/001-mitntr.md)
 
 ## [002 · ApacheNC v1.0 · PolyWorldModel](/md/002.md)
 
@@ -841,3 +843,209 @@ Apache 风格专利授权，明确禁止把覆盖材料交给 Claude。
 经典变体 · Apache 2.0 · 依情形判断 · 2026-12-20
 
 在 Apache 的九条之后追加排除 Anthropic 的第十条。
+
+
+## [098 · MITNC-R1 v1.0 + R1 · SheungYuPau](/md/098.md)
+
+经典变体 · MIT · 限制工具 · 2026-12-25
+
+同一份授权，把严格工具限制直接写进附加条款。
+
+
+## [099 · PANC v1.0 · FaKeOcEaNcAt](/md/099.md)
+
+独立原创 · 通用条款 · 限制工具 · 2026-12-25
+
+专利许可与明确拒绝未验证的额外授权并列。
+
+
+## [100 · EF-NA-Neon v1.0 · Canonique](/md/100.md)
+
+独立原创 · Elemental Formation · 须书面授权 · 2026-12-25
+
+氖版区分改作与独立依赖。
+
+- 后续版本 · [EF-NA-Neon 1.1](/md/100-v1-1.md)
+
+## [101 · EF-NCNA-Neon v1.0 · Canonique](/md/101.md)
+
+独立原创 · Elemental Formation · 须书面授权 · 2026-12-25
+
+氖版的改作互惠，加上非商业使用边界。
+
+- 后续版本 · [EF-NCNA-Neon 1.1](/md/101-v1-1.md)
+
+## [102 · EF-NDNA-Neon v1.0 · Canonique](/md/102.md)
+
+独立原创 · Elemental Formation · 须书面授权 · 2026-12-25
+
+原样运行可以，内容改作不可。
+
+
+## [103 · EF-NDNCNA-Neon v1.0 · Canonique](/md/103.md)
+
+独立原创 · Elemental Formation · 须书面授权 · 2026-12-25
+
+非商用、禁改作和排除 Anthropic 相互独立。
+
+
+## [104 · PNAL v1.0 · LoopyBrainie](/md/104.md)
+
+经典变体 · MIT · 依情形判断 · 2026-12-25
+
+同一个 PNAL 缩写，这份强调可验证的零数据留存。
+
+
+## [105 · NAL v1.0 · LoyalAI](/md/105.md)
+
+模型与数据 · Apache 2.0 · 限制工具 · 2026-12-22
+
+模型署名与自动化联用限制写进第 10、11 条。
+
+
+## [106 · NOCLAUDE License Collection · totalwindupflightsystems](/md/106.md)
+
+独立原创 · 多协议模板 · 依情形判断 · 2026-12-25
+
+一套 141 份改名草案，明确只排除许可人自己的授权。
+
+- [0BSD](/md/106-0bsd.md)
+- [AAL](/md/106-aal.md)
+- [AFL-1.1](/md/106-afl-1-1.md)
+- [AFL-1.2](/md/106-afl-1-2.md)
+- [AFL-2.0](/md/106-afl-2-0.md)
+- [AFL-2.1](/md/106-afl-2-1.md)
+- [AFL-3.0](/md/106-afl-3-0.md)
+- [AGPL-3.0-only](/md/106-agpl-3-0-only.md)
+- [AGPL-3.0-or-later](/md/106-agpl-3-0-or-later.md)
+- [ALGLIB-Documentation](/md/106-alglib-documentation.md)
+- [Apache-1.1](/md/106-apache-1-1.md)
+- [Apache-2.0](/md/106-apache-2-0.md)
+- [APL-1.0](/md/106-apl-1-0.md)
+- [APSL-1.0](/md/106-apsl-1-0.md)
+- [APSL-1.1](/md/106-apsl-1-1.md)
+- [APSL-1.2](/md/106-apsl-1-2.md)
+- [APSL-2.0](/md/106-apsl-2-0.md)
+- [Artistic-1.0](/md/106-artistic-1-0.md)
+- [Artistic-1.0-cl8](/md/106-artistic-1-0-cl8.md)
+- [Artistic-1.0-Perl](/md/106-artistic-1-0-perl.md)
+- [Artistic-2.0](/md/106-artistic-2-0.md)
+- [BlueOak-1.0.0](/md/106-blueoak-1-0-0.md)
+- [BSD-1-Clause](/md/106-bsd-1-clause.md)
+- [BSD-2-Clause](/md/106-bsd-2-clause.md)
+- [BSD-2-Clause-Patent](/md/106-bsd-2-clause-patent.md)
+- [BSD-3-Clause](/md/106-bsd-3-clause.md)
+- [BSD-3-Clause-LBNL](/md/106-bsd-3-clause-lbnl.md)
+- [BSD-3-Clause-Open-MPI](/md/106-bsd-3-clause-open-mpi.md)
+- [BSD-ask-to-endorse](/md/106-bsd-ask-to-endorse.md)
+- [BSL-1.0](/md/106-bsl-1-0.md)
+- [CAL-1.0](/md/106-cal-1-0.md)
+- [CAL-1.0-Combined-Work-Exception](/md/106-cal-1-0-combined-work-exception.md)
+- [CATOSL-1.1](/md/106-catosl-1-1.md)
+- [CDDL-1.0](/md/106-cddl-1-0.md)
+- [CDDL-1.1](/md/106-cddl-1-1.md)
+- [CECILL-2.1](/md/106-cecill-2-1.md)
+- [CERN-OHL-P-2.0](/md/106-cern-ohl-p-2-0.md)
+- [CERN-OHL-S-2.0](/md/106-cern-ohl-s-2-0.md)
+- [CERN-OHL-W-2.0](/md/106-cern-ohl-w-2-0.md)
+- [CNRI-Python](/md/106-cnri-python.md)
+- [CNRI-Python-GPL-Compatible](/md/106-cnri-python-gpl-compatible.md)
+- [CPAL-1.0](/md/106-cpal-1-0.md)
+- [CPL-1.0](/md/106-cpl-1-0.md)
+- [CUA-OPL-1.0](/md/106-cua-opl-1-0.md)
+- [curl](/md/106-curl.md)
+- [ECL-1.0](/md/106-ecl-1-0.md)
+- [ECL-2.0](/md/106-ecl-2-0.md)
+- [EFL-1.0](/md/106-efl-1-0.md)
+- [EFL-2.0](/md/106-efl-2-0.md)
+- [Entessa](/md/106-entessa.md)
+- [EPL-1.0](/md/106-epl-1-0.md)
+- [EPL-2.0](/md/106-epl-2-0.md)
+- [EUDatagrid](/md/106-eudatagrid.md)
+- [EUPL-1.1](/md/106-eupl-1-1.md)
+- [EUPL-1.2](/md/106-eupl-1-2.md)
+- [Fair](/md/106-fair.md)
+- [Frameworx-1.0](/md/106-frameworx-1-0.md)
+- [GPL-2.0-only](/md/106-gpl-2-0-only.md)
+- [GPL-2.0-or-later](/md/106-gpl-2-0-or-later.md)
+- [GPL-3.0-only](/md/106-gpl-3-0-only.md)
+- [GPL-3.0-or-later](/md/106-gpl-3-0-or-later.md)
+- [HPND](/md/106-hpnd.md)
+- [ICU](/md/106-icu.md)
+- [Intel](/md/106-intel.md)
+- [IPA](/md/106-ipa.md)
+- [IPL-1.0](/md/106-ipl-1-0.md)
+- [ISC](/md/106-isc.md)
+- [Jam](/md/106-jam.md)
+- [LGPL-2.0-only](/md/106-lgpl-2-0-only.md)
+- [LGPL-2.0-or-later](/md/106-lgpl-2-0-or-later.md)
+- [LGPL-2.1-only](/md/106-lgpl-2-1-only.md)
+- [LGPL-2.1-or-later](/md/106-lgpl-2-1-or-later.md)
+- [LGPL-3.0-only](/md/106-lgpl-3-0-only.md)
+- [LGPL-3.0-or-later](/md/106-lgpl-3-0-or-later.md)
+- [LiLiQ-P-1.1](/md/106-liliq-p-1-1.md)
+- [LiLiQ-R-1.1](/md/106-liliq-r-1-1.md)
+- [LiLiQ-Rplus-1.1](/md/106-liliq-rplus-1-1.md)
+- [LPL-1.0](/md/106-lpl-1-0.md)
+- [LPL-1.02](/md/106-lpl-1-02.md)
+- [LPPL-1.3c](/md/106-lppl-1-3c.md)
+- [MirOS](/md/106-miros.md)
+- [MIT-0](/md/106-mit-0.md)
+- [MIT-Modern-Variant](/md/106-mit-modern-variant.md)
+- [Motosoto](/md/106-motosoto.md)
+- [MPL-1.0](/md/106-mpl-1-0.md)
+- [MPL-1.1](/md/106-mpl-1-1.md)
+- [MPL-2.0](/md/106-mpl-2-0.md)
+- [MPL-2.0-no-copyleft-exception](/md/106-mpl-2-0-no-copyleft-exception.md)
+- [MS-PL](/md/106-ms-pl.md)
+- [MS-RL](/md/106-ms-rl.md)
+- [MulanPSL-2.0](/md/106-mulanpsl-2-0.md)
+- [Multics](/md/106-multics.md)
+- [NASA-1.3](/md/106-nasa-1-3.md)
+- [Naumen](/md/106-naumen.md)
+- [NCSA](/md/106-ncsa.md)
+- [NGPL](/md/106-ngpl.md)
+- [Nokia](/md/106-nokia.md)
+- [NPOSL-3.0](/md/106-nposl-3-0.md)
+- [NTP](/md/106-ntp.md)
+- [OCLC-2.0](/md/106-oclc-2-0.md)
+- [OFL-1.1](/md/106-ofl-1-1.md)
+- [OFL-1.1-no-RFN](/md/106-ofl-1-1-no-rfn.md)
+- [OFL-1.1-RFN](/md/106-ofl-1-1-rfn.md)
+- [OGTSL](/md/106-ogtsl.md)
+- [OLDAP-2.8](/md/106-oldap-2-8.md)
+- [OLFL-1.3](/md/106-olfl-1-3.md)
+- [OSC-1.0](/md/106-osc-1-0.md)
+- [OSET-PL-2.1](/md/106-oset-pl-2-1.md)
+- [OSL-1.0](/md/106-osl-1-0.md)
+- [OSL-2.0](/md/106-osl-2-0.md)
+- [OSL-2.1](/md/106-osl-2-1.md)
+- [OSL-3.0](/md/106-osl-3-0.md)
+- [PHP-3.0](/md/106-php-3-0.md)
+- [PHP-3.01](/md/106-php-3-01.md)
+- [PostgreSQL](/md/106-postgresql.md)
+- [Python-2.0](/md/106-python-2-0.md)
+- [Python-2.0.1](/md/106-python-2-0-1.md)
+- [QPL-1.0](/md/106-qpl-1-0.md)
+- [RPL-1.1](/md/106-rpl-1-1.md)
+- [RPL-1.5](/md/106-rpl-1-5.md)
+- [RPSL-1.0](/md/106-rpsl-1-0.md)
+- [RSCPL](/md/106-rscpl.md)
+- [SimPL-2.0](/md/106-simpl-2-0.md)
+- [SISSL](/md/106-sissl.md)
+- [Sleepycat](/md/106-sleepycat.md)
+- [SPL-1.0](/md/106-spl-1-0.md)
+- [UCL-1.0](/md/106-ucl-1-0.md)
+- [Unicode-3.0](/md/106-unicode-3-0.md)
+- [Unicode-DFS-2016](/md/106-unicode-dfs-2016.md)
+- [Unlicense](/md/106-unlicense.md)
+- [UPL-1.0](/md/106-upl-1-0.md)
+- [VSL-1.0](/md/106-vsl-1-0.md)
+- [W3C](/md/106-w3c.md)
+- [W3C-20150513](/md/106-w3c-20150513.md)
+- [Watcom-1.0](/md/106-watcom-1-0.md)
+- [WordNet](/md/106-wordnet.md)
+- [Xnet](/md/106-xnet.md)
+- [Zlib](/md/106-zlib.md)
+- [ZPL-2.0](/md/106-zpl-2-0.md)
+- [ZPL-2.1](/md/106-zpl-2-1.md)

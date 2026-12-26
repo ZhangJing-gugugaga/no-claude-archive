@@ -4,7 +4,7 @@ kind: "采用实例"
 repo: "LilZeeCN/zee-rp"
 commit: "9e6d236bb96d819060c54ac9ffebe4cee841566f"
 path: "LICENSE"
-checked: "2026-12-25"
+checked: "2026-12-26"
 source: "https://github.com/LilZeeCN/zee-rp/blob/9e6d236bb96d819060c54ac9ffebe4cee841566f/LICENSE"
 ---
 

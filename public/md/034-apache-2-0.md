@@ -11,7 +11,7 @@ repo: "nentor/noco-licenses"
 commit: "15b61652c6da39bf5c7363b45211b3353bcad0f1"
 path: "licenses/Apache-2.0-Based/NoClaude/LICENSE"
 created: "2026-12-19"
-checked: "2026-12-25"
+checked: "2026-12-26"
 source: "https://github.com/nentor/noco-licenses/blob/15b61652c6da39bf5c7363b45211b3353bcad0f1/licenses/Apache-2.0-Based/NoClaude/LICENSE"
 ---
 

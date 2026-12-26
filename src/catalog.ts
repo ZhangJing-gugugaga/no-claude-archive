@@ -1,10 +1,12 @@
 import records from './archive.json' with { type: 'json' }
+import collection from './collection-manifest.json' with { type: 'json' }
+import { repositoryUrl, sourceLink, sourceHost } from './sources.ts'
 
 export type Entry = (typeof records)[number]
 export const archive = records
 export const categories = ['全部', '经典变体', '独立原创', '模型与数据', '内容创作', '联合抵制', '趣味整活']
-export const creators = new Set(archive.map((entry) => owner(entry))).size
-export const checked = '2026.12.25'
+export const creators = new Set(archive.map((entry) => sourceHost(entry) + ':' + owner(entry))).size
+export const checked = '2026.12.26'
 export const groups: Record<string, Entry[]> = Object.create(null)
 for (const entry of archive) (groups[entry.base] ??= []).push(entry)
 export const groupNames = Object.keys(groups)
@@ -83,6 +85,7 @@ export function editions(entry: Entry) {
 }
 
 export function templatePaths(entry: Entry, both = false): [string, string][] {
+  if (entry.name === 'NOCLAUDE License Collection') return collection.filter(e => e.path !== entry.path).map(e => [e.base, e.path])
   if (entry.name === 'NOCO')
     return templates.map((base) => [
       base.replace('-Based', ''),
@@ -110,10 +113,10 @@ export function number(entry: Entry) {
   return String(entry.id).padStart(3, '0')
 }
 export function repoUrl(entry: Entry) {
-  return 'https://github.com/' + entry.repo
+  return repositoryUrl(entry)
 }
 export function sourceUrl(entry: Entry, file?: string) {
-  return repoUrl(entry) + '/blob/' + entry.commit + '/' + (file || entry.path + '#L' + entry.line)
+  return sourceLink(entry, file)
 }
 const mdSlug = (s: string) =>
   s

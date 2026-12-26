@@ -24,6 +24,7 @@ import { Adopters } from './Adoption'
 import { Elements } from './Elements'
 import { pages, parseRoute, type Page } from './routes'
 import { Forbidden } from './Forbidden'
+import { sourceHistoryUrl } from './sources'
 import {
   archive,
   categories,
@@ -409,7 +410,7 @@ function Details({
         <a
           className="history-link"
           aria-label="原文版本记录"
-          href={repoUrl(entry) + '/commits/' + entry.commit + '/' + entry.path}
+          href={sourceHistoryUrl(entry)}
           target="_blank"
           rel="noreferrer"
         >

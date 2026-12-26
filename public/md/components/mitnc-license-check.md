@@ -2,7 +2,7 @@
 
 [Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
 
-工具与组件 · 文本比对 · 核对日期 2026-12-25
+工具与组件 · 文本比对 · 核对日期 2026-12-26
 
 用 Python 对照 MITNC 1.0 模板。比对时忽略第一行匹配的版权声明，并统一空白字符。
 

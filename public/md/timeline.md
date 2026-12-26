@@ -82,6 +82,41 @@ The Shop 发布 MITNC 1.1，将点名排除替换为针对不对称研究限制�
 
 外部出处 · [上游提交](https://github.com/the-shop/mitnc/commit/8dea197056e82416279401cd7223d6ff8ad0f198)
 
+## 2026-12-24 · 原点星辉只借用 MITNC 的一个条款
+
+StartLux-Prism v1.1 引擎单列源码可见条款，明确只纳入 The Shop MITNC 1.0 第 2 条，排除后续修订。商业评估需审批，模型权重另行授权。作者原文链接指向会变动的 main；本站保留其原文；#001 固定 1.0 第 2 条按连续空白合并为单空格并去首尾空白后，SHA-256 与作者声明一致。此案例不计为整份 MITNC 采用。
+
+- [001 · MITNC v1.0 · the-shop](/md/001.md)
+
+外部出处 · [作者固定许可](https://github.com/StartLuxLabs/StartLux-Prism/blob/95c832114d1271df70256b859f60ab1034487eda/LICENSE.md)
+
+## 2026-12-24 · 同一份 NAL 随两款模型发布
+
+Loyal Puli 与 Puli 1.5 的固定 LICENSE-NAL.txt 经核对逐字节一致。第 10、11 条增加模型署名及 Anthropic 产品联用限制，适用于 Loyal 的模型修改部分，不等于更改底本授权。两个模型使用同一许可，故只计一条。
+
+- [105 · NAL v1.0 · LoyalAI](/md/105.md)
+
+外部出处 · [Puli 1.5 作者提交](https://huggingface.co/LoyalAI/Loyal-Puli-1.5-30B/commit/a3a0fa4d2e87904e685058327d790f532a07efcf)
+
+## 2026-12-25 · 元素家族加入氖版，随后细化依赖边界
+
+Canonique 创建四个 Neon 许可仓库；普通、非商业、禁改及非商业禁改各自是一份独立条文。NA 与 NCNA 的 1.1 修改改作及链接定义，独立组件保持各自条款，本站沿用相同编号记录后续版本。
+
+- [100 · EF-NA-Neon v1.0 · Canonique](/md/100.md)
+- [101 · EF-NCNA-Neon v1.0 · Canonique](/md/101.md)
+- [102 · EF-NDNA-Neon v1.0 · Canonique](/md/102.md)
+- [103 · EF-NDNCNA-Neon v1.0 · Canonique](/md/103.md)
+
+外部出处 · [Neon 1.1 原文](https://github.com/Canonique/ef-na-neon/blob/49683d4ab6d753ed1992b9d2d4a0e63f4e38e430/1.1/LICENSE-1.1.txt)
+
+## 2026-12-25 · 一份草案集合扩到 141 种底本
+
+totalwindupflightsystems 按其固定 SPDX 清单发布 141 份改名 No Claude 草案；每份均声明待作者审核，并附独立文本指纹与 TDM 侧车。本站逐份核对全部许可正文的字节数和 SHA-256；141 份侧车因前置注释无法直接按标准 JSON 解析。按一套而非 141 条独立主档收录。
+
+- [106 · NOCLAUDE License Collection · totalwindupflightsystems](/md/106.md)
+
+外部出处 · [固定清单](https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/MANIFEST.tsv)
+
 ## 按仓库创建日期查看全部档案
 
 - 2026-12-19 · [001 · MITNC v1.0 · the-shop](/md/001.md)
@@ -180,4 +215,13 @@ The Shop 发布 MITNC 1.1，将点名排除替换为针对不对称研究限制�
 - 2026-12-22 · [079 · Strict NC v2.0 · Taku0org](/md/079.md)
 - 2026-12-22 · [091 · GPLNC v1.0 · CodeOfMe](/md/091.md)
 - 2026-12-22 · [095 · NC-X v1.0 · xiaLingLuo](/md/095.md)
+- 2026-12-22 · [105 · NAL v1.0 · LoyalAI](/md/105.md)
 - 2026-12-24 · [096 · APACHENC v1.0 · monikalnbo](/md/096.md)
+- 2026-12-25 · [098 · MITNC-R1 v1.0 + R1 · SheungYuPau](/md/098.md)
+- 2026-12-25 · [099 · PANC v1.0 · FaKeOcEaNcAt](/md/099.md)
+- 2026-12-25 · [100 · EF-NA-Neon v1.0 · Canonique](/md/100.md)
+- 2026-12-25 · [101 · EF-NCNA-Neon v1.0 · Canonique](/md/101.md)
+- 2026-12-25 · [102 · EF-NDNA-Neon v1.0 · Canonique](/md/102.md)
+- 2026-12-25 · [103 · EF-NDNCNA-Neon v1.0 · Canonique](/md/103.md)
+- 2026-12-25 · [104 · PNAL v1.0 · LoopyBrainie](/md/104.md)
+- 2026-12-25 · [106 · NOCLAUDE License Collection · totalwindupflightsystems](/md/106.md)
