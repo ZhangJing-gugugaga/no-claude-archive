@@ -1,5 +1,14 @@
 export const supplements = [
   {
+    id: 21,
+    title: 'MulanPubL-NC 署名更新（2026-12-27 核对）',
+    kind: '署名更新',
+    url: '/md/021-attribution.md',
+    repo: 'CherryTeams/MulanPubL-2.0-NC',
+    commit: '0dde1bb2dfaff3e36264e34745e1a8316ec5beea',
+    path: 'MulanPubL-2.0-NC.txt',
+  },
+  {
     id: 1,
     title: 'MITNC 1.1（No Capture）',
     kind: '后续版本',

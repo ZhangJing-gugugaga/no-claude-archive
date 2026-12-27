@@ -1,12 +1,13 @@
 import records from './archive.json' with { type: 'json' }
 import collection from './collection-manifest.json' with { type: 'json' }
+import nca from './nca-manifest.json' with { type: 'json' }
 import { repositoryUrl, sourceLink, sourceHost } from './sources.ts'
 
 export type Entry = (typeof records)[number]
 export const archive = records
 export const categories = ['全部', '经典变体', '独立原创', '模型与数据', '内容创作', '联合抵制', '趣味整活']
 export const creators = new Set(archive.map((entry) => sourceHost(entry) + ':' + owner(entry))).size
-export const checked = '2026.12.26'
+export const checked = '2026.12.27'
 export const groups: Record<string, Entry[]> = Object.create(null)
 for (const entry of archive) (groups[entry.base] ??= []).push(entry)
 export const groupNames = Object.keys(groups)
@@ -85,6 +86,7 @@ export function editions(entry: Entry) {
 }
 
 export function templatePaths(entry: Entry, both = false): [string, string][] {
+  if (entry.id === 73) return nca.map(e => [e.base, e.path])
   if (entry.name === 'NOCLAUDE License Collection') return collection.filter(e => e.path !== entry.path).map(e => [e.base, e.path])
   if (entry.name === 'NOCO')
     return templates.map((base) => [
@@ -115,8 +117,11 @@ export function number(entry: Entry) {
 export function repoUrl(entry: Entry) {
   return repositoryUrl(entry)
 }
+export function templateCommit(entry: Entry, file: string) {
+  return file !== entry.path && entry.template_commit ? entry.template_commit : entry.commit
+}
 export function sourceUrl(entry: Entry, file?: string) {
-  return sourceLink(entry, file)
+  return sourceLink(file ? { ...entry, commit: templateCommit(entry, file) } : entry, file)
 }
 const mdSlug = (s: string) =>
   s

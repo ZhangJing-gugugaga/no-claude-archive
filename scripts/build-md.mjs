@@ -5,9 +5,10 @@ import { execFile } from 'node:child_process'
 import { createHash } from 'node:crypto'
 import { rawSourceUrl, sourceLink, sourceHistoryUrl, sourceHostLabel } from '../src/sources.ts'
 import collectionManifest from '../src/collection-manifest.json' with { type: 'json' }
+import ncaManifest from '../src/nca-manifest.json' with { type: 'json' }
 import { readArchivedSource } from './archive-snapshot.mjs'
 import { promisify } from 'node:util'
-import { archive, sourceUrl, checked as checkedDate, editions, mdUrl, templatePaths } from '../src/catalog.ts'
+import { archive, sourceUrl, checked as checkedDate, editions, mdUrl, templatePaths, templateCommit } from '../src/catalog.ts'
 import { mkdirSync, writeFileSync } from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -45,6 +46,7 @@ const archived = new Map()
 const sourceKey = (repo, commit, file, host = 'github') => host + ':' + repo + '@' + commit + ':' + file
 const archivedInfo = (repo, commit, file, host) => archived.get(sourceKey(repo, commit, file, host))
 const collectionHashes = new Map(collectionManifest.map(e => [e.path, e.sha256]))
+const ncaHashes = new Map(ncaManifest.map(e => [e.path, e.sha256]))
 const sourceNotice = (info) => info ? [
   '> 来源状态：上游固定提交当前返回 HTTP ' + info.http + '；以下原文为 ' + info.verified + ' 核验的站内历史快照，未完成此次在线原文复核。',
   '',
@@ -52,7 +54,7 @@ const sourceNotice = (info) => info ? [
 
 async function fetchText(repo, commit, file, host = 'github', expectedSha256) {
   const key = sourceKey(repo, commit, file, host)
-  expectedSha256 ??= repo === 'totalwindupflightsystems/license-collection' ? collectionHashes.get(file) : undefined
+  expectedSha256 ??= repo === 'totalwindupflightsystems/license-collection' ? collectionHashes.get(file) : repo === 'idkwhodatis/NCA-Licenses' ? ncaHashes.get(file) : undefined
   if (cache.has(key)) return cache.get(key)
   const identity = { repo, commit, path: file, source_host: host, source_sha256: expectedSha256 }
   const url = rawSourceUrl(identity)
@@ -100,8 +102,9 @@ function doc({ entry, base, edition, file, text, links = [] }) {
     (base ? ' · ' + base : '') +
     (edition ? ' · ' + edition : '')
   const evidence = !base
-  const sha256 = entry.name === 'NOCLAUDE License Collection' ? collectionHashes.get(file) : (file === entry.path ? entry.source_sha256 : undefined)
-  const snapshot = archivedInfo(entry.repo, entry.commit, file, entry.source_host)
+  const sha256 = entry.name === 'NOCLAUDE License Collection' ? collectionHashes.get(file) : entry.id === 73 && file !== entry.path ? ncaHashes.get(file) : (file === entry.path ? entry.source_sha256 : undefined)
+  const commit = templateCommit(entry, file)
+  const snapshot = archivedInfo(entry.repo, commit, file, entry.source_host)
   const source = sourceUrl(entry, evidence ? undefined : file)
   const fence = codeFence(text)
   const front = [
@@ -117,7 +120,7 @@ function doc({ entry, base, edition, file, text, links = [] }) {
     'repo: ' + JSON.stringify(entry.repo),
     ...(entry.source_host ? ['source_host: ' + JSON.stringify(entry.source_host)] : []),
     ...(sha256 ? ['source_sha256: ' + JSON.stringify(sha256)] : []),
-    'commit: ' + JSON.stringify(entry.commit),
+    'commit: ' + JSON.stringify(commit),
     'path: ' + JSON.stringify(file),
     ...(evidence ? ['evidence_line: ' + entry.line] : []),
     'created: ' + JSON.stringify(entry.created),
@@ -146,7 +149,7 @@ function doc({ entry, base, edition, file, text, links = [] }) {
     '',
     link('上游原文 · ' + sourceHostLabel(entry), source) +
       ' · ' +
-      link('版本记录', sourceHistoryUrl({ ...entry, path: file })) +
+      link('版本记录', sourceHistoryUrl({ ...entry, commit, path: file })) +
       ' · ' +
       link('图鉴详情', '/#archive/' + pad(entry.id)),
     '',
@@ -202,7 +205,7 @@ const entries = archive.map((entry) => {
 
 // Resolve every pinned source before replacing any published documents.
 const pending = entries.flatMap(({ entry, options }) =>
-  [entry.path, ...options.map((item) => item.file)].map((file) => [entry.repo, entry.commit, file, entry.source_host, file === entry.path ? entry.source_sha256 : undefined]),
+  [entry.path, ...options.map((item) => item.file)].map((file) => [entry.repo, templateCommit(entry, file), file, entry.source_host, file === entry.path ? entry.source_sha256 : undefined]),
 )
 pending.push(...extra.map((s) => [s.repo, s.commit, s.path]))
 await Promise.all(
@@ -218,10 +221,10 @@ for (const { entry, options } of entries) {
   if (!primary.split('\n')[entry.line - 1]?.trim()) throw new Error('Missing evidence for ' + id)
   documents.push({ ...entry, kind: '档案', url: mdUrl(entry) })
   for (const { base, edition, file, url } of options) {
-    const text = await fetchText(repo, commit, file, entry.source_host)
+    const text = await fetchText(repo, templateCommit(entry, file), file, entry.source_host)
     const title = base + (edition ? ' · ' + edition : '')
     save(url, doc({ entry, base, edition, file, text }))
-    documents.push({ id, kind: '模板', title, base, edition, url, repo, commit, path: file, ...(entry.source_host ? { source_host: entry.source_host } : {}), ...(entry.name === 'NOCLAUDE License Collection' ? { source_sha256: collectionHashes.get(file) } : {}) })
+    documents.push({ id, kind: '模板', title, base, edition, url, repo, commit: templateCommit(entry, file), path: file, ...(entry.source_host ? { source_host: entry.source_host } : {}), ...(entry.name === 'NOCLAUDE License Collection' ? { source_sha256: collectionHashes.get(file) } : entry.id === 73 ? { source_sha256: ncaHashes.get(file) } : {}) })
     lines.push('- ' + link(title, url))
   }
   save(mdUrl(entry), doc({ entry, file: entry.path, text: primary, links: lines }))

@@ -117,6 +117,14 @@ totalwindupflightsystems 按其固定 SPDX 清单发布 141 份改名 No Claude 
 
 外部出处 · [固定清单](https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/MANIFEST.tsv)
 
+## 2026-12-27 · NCA 系列将授权配置分为三层
+
+原 AGPLNC 仓库更名为 NCA-Licenses，仓库身份未变。本站核对 Loose、Standard 和 Strict 各七份独立许可：不同配置对用户指示的处理、No Capture 条件以及无关项目使用和持续付费有不同规则。旧主档保持原编号，新文本按 21 份模板归档。
+
+- [073 · AGPLNC v1.0 · idkwhodatis](/md/073.md)
+
+外部出处 · [作者固定模板树](https://github.com/idkwhodatis/NCA-Licenses/tree/a6eba921c0484ffff4b32771e3854272e91d63e1)
+
 ## 按仓库创建日期查看全部档案
 
 - 2026-12-19 · [001 · MITNC v1.0 · the-shop](/md/001.md)
@@ -216,7 +224,10 @@ totalwindupflightsystems 按其固定 SPDX 清单发布 141 份改名 No Claude 
 - 2026-12-22 · [091 · GPLNC v1.0 · CodeOfMe](/md/091.md)
 - 2026-12-22 · [095 · NC-X v1.0 · xiaLingLuo](/md/095.md)
 - 2026-12-22 · [105 · NAL v1.0 · LoyalAI](/md/105.md)
+- 2026-12-22 · [107 · MIT NO Claude v1.0 · lov-team](/md/107.md)
+- 2026-12-22 · [109 · license-demo v1.5 · agraves](/md/109.md)
 - 2026-12-24 · [096 · APACHENC v1.0 · monikalnbo](/md/096.md)
+- 2026-12-24 · [108 · SNC v1.0 · BeiMaoKeJi](/md/108.md)
 - 2026-12-25 · [098 · MITNC-R1 v1.0 + R1 · SheungYuPau](/md/098.md)
 - 2026-12-25 · [099 · PANC v1.0 · FaKeOcEaNcAt](/md/099.md)
 - 2026-12-25 · [100 · EF-NA-Neon v1.0 · Canonique](/md/100.md)
@@ -225,3 +236,7 @@ totalwindupflightsystems 按其固定 SPDX 清单发布 141 份改名 No Claude 
 - 2026-12-25 · [103 · EF-NDNCNA-Neon v1.0 · Canonique](/md/103.md)
 - 2026-12-25 · [104 · PNAL v1.0 · LoopyBrainie](/md/104.md)
 - 2026-12-25 · [106 · NOCLAUDE License Collection · totalwindupflightsystems](/md/106.md)
+- 2026-12-26 · [110 · ENA-PL v1.0 · Canonique](/md/110.md)
+- 2026-12-27 · [111 · MITNC-NF v1.0 · ZhengWill](/md/111.md)
+- 2026-12-27 · [112 · MCXNA v1.1 · mcxgjkh](/md/112.md)
+- 2026-12-27 · [113 · Apache-2.0-NC v1.0 · bingyechiang](/md/113.md)

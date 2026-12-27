@@ -96,4 +96,12 @@ export const events = [
     url: 'https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/MANIFEST.tsv',
     link: '固定清单',
   },
+  {
+    date: '12.27',
+    title: 'NCA 系列将授权配置分为三层',
+    body: '原 AGPLNC 仓库更名为 NCA-Licenses，仓库身份未变。本站核对 Loose、Standard 和 Strict 各七份独立许可：不同配置对用户指示的处理、No Capture 条件以及无关项目使用和持续付费有不同规则。旧主档保持原编号，新文本按 21 份模板归档。',
+    ids: [73],
+    url: 'https://github.com/idkwhodatis/NCA-Licenses/tree/a6eba921c0484ffff4b32771e3854272e91d63e1',
+    link: '作者固定模板树',
+  },
 ]

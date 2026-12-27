@@ -140,7 +140,7 @@ test('模板按上游目录去重，检索可找到只存在于套装中的底�
       [...templatePaths(e), ...templatePaths(e, true)].map(([, path]) => sourceUrl(e, path)),
     ),
   )
-  assert.equal(urls.size, 281)
+  assert.equal(urls.size, 302)
   for (const [name, count] of [
     ['NOCO', 22],
     ['No-Anthropic Viral', 22],
@@ -154,6 +154,11 @@ test('模板按上游目录去重，检索可找到只存在于套装中的底�
     const paths = [false, true].flatMap((alt) => templatePaths(entry, alt).map(([, path]) => path))
     assert.equal(new Set(paths).size, count)
   }
+  const nca = archive.find(e => e.id === 73)
+  assert.equal(templatePaths(nca).length, 21)
+  assert.equal(new Set(templatePaths(nca).map(([, path]) => sourceUrl(nca, path))).size, 21)
+  assert.ok(sourceUrl(nca).includes(nca.commit))
+  assert.ok(templatePaths(nca).every(([, path]) => sourceUrl(nca, path).includes(nca.template_commit)))
   assert.ok([...urls].every((url) => !url.includes('/NoOpenAI/')))
   for (const term of ['CC0', 'Unlicense', 'EPL-2.0', 'BSL-1.0', 'Zlib'])
     assert.ok(search(archive, '全部', term).some((e) => e.name === 'No-Anthropic Viral'))
@@ -186,14 +191,14 @@ test('各版本模板与独立档案的 MD 路径唯一，内容对应指定提�
       for (const [base, file] of templatePaths(entry, alt)) verify(entry, mdUrl(entry, base, alt), file)
     }
   }
-  assert.equal(documents.size, archive.length + 281)
+  assert.equal(documents.size, archive.length + 302)
 })
 
 test('Agent 从 llms.txt 仅沿站内路径能到达全部文档和组件', () => {
   const read = (url) => new TextDecoder('utf-8', { fatal: true }).decode(readFileSync('public' + url))
   const catalog = JSON.parse(read('/md/catalog.json'))
   const { documents, components, guides } = catalog
-  assert.equal(documents.length, 440)
+  assert.equal(documents.length, 469)
   assert.equal(components.length, 14)
   const paths = [...guides, ...documents.map((d) => d.url), ...components.map((r) => r.url)]
   assert.equal(new Set(paths).size, paths.length)
@@ -305,4 +310,23 @@ test('跨来源模型许可保持固定链接、校验指纹与主机隔离；�
     const raw = parseArchivedSource(readFileSync('public' + doc.url, 'utf8'), doc)
     assert.equal(createHash('sha256').update(raw?.text || '', 'utf8').digest('hex'), item.sha256)
   }
+})
+
+test('NCA 更名后旧主档和21份不同配置模板保留各自固定提交及原文指纹', async () => {
+  const { parseArchivedSource } = await import('../scripts/archive-snapshot.mjs')
+  const entry = archive.find(e => e.id === 73)
+  assert.equal(entry.repo_id, 1506168698)
+  assert.notEqual(entry.commit, entry.template_commit)
+  const docs = JSON.parse(readFileSync('public/md/catalog.json', 'utf8')).documents
+  const manifest = JSON.parse(readFileSync('src/nca-manifest.json', 'utf8'))
+  assert.equal(manifest.length, 21)
+  assert.equal(new Set(manifest.map(e => e.sha256)).size, 21)
+  for (const item of manifest) {
+    const doc = docs.find(d => d.id === 73 && d.path === item.path)
+    assert.equal(doc?.commit, entry.template_commit)
+    assert.equal(doc?.source_sha256, item.sha256)
+    const raw = parseArchivedSource(readFileSync('public' + doc.url, 'utf8'), doc)
+    assert.equal(createHash('sha256').update(raw?.text || '', 'utf8').digest('hex'), item.sha256)
+  }
+  assert.equal(docs.find(d => d.id === 73 && d.kind === '档案').commit, entry.commit)
 })

@@ -1,0 +1,107 @@
+[
+  {
+    "base": "Loose · AGPLNCA",
+    "path": "Loose/AGPLNCA",
+    "sha256": "b434ef641f94ef8c2ee2769df2cc4ad47a83563c3256bf38bae6352501018f7b"
+  },
+  {
+    "base": "Loose · APCNCA",
+    "path": "Loose/APCNCA",
+    "sha256": "de5b56b9668cc63e2af9c57b7ff4f9318b58a6172d5e7d2ef2c30f601481b25f"
+  },
+  {
+    "base": "Loose · BSDNCA",
+    "path": "Loose/BSDNCA",
+    "sha256": "05372aa19354967d6658b8e41c013218c4816c1c8e6fbf620cbb97750ea8ca9a"
+  },
+  {
+    "base": "Loose · GPLNCA",
+    "path": "Loose/GPLNCA",
+    "sha256": "61a5c4b4c3f31a0fe92eb0acb4987deefd34b2f467691ba3cfa8746ad9f4fcec"
+  },
+  {
+    "base": "Loose · LGPLNCA",
+    "path": "Loose/LGPLNCA",
+    "sha256": "db60b75d8c3bfdb1ae7ed48e46e5531c417df22729112a41cb720a9d7f4f4463"
+  },
+  {
+    "base": "Loose · MITNCA",
+    "path": "Loose/MITNCA",
+    "sha256": "0d28d4f398091088d7573c21a4a73dca59551e91f086df0bf20d791c890eb77c"
+  },
+  {
+    "base": "Loose · MPLNCA",
+    "path": "Loose/MPLNCA",
+    "sha256": "c9d12ac8d828dc77989f4279502bb9a84899e26d6cb754eee874747edde6b159"
+  },
+  {
+    "base": "Standard · AGPLNCA",
+    "path": "Standard/AGPLNCA",
+    "sha256": "afc4f61551318da9cac76843c5586b2b6befabea1a7024c09caee891e21793c8"
+  },
+  {
+    "base": "Standard · APCNCA",
+    "path": "Standard/APCNCA",
+    "sha256": "610126fd25d935a7dfe9df13dd201159bbc68e39cdaa4352b8d538d6d5f72518"
+  },
+  {
+    "base": "Standard · BSDNCA",
+    "path": "Standard/BSDNCA",
+    "sha256": "00ccb3b8e9e6780d9b2aa39a5840f0830ab040e2f32ea37805812232de7eca7d"
+  },
+  {
+    "base": "Standard · GPLNCA",
+    "path": "Standard/GPLNCA",
+    "sha256": "6e841458d5137b90b8b4f5eb3a8f4395881cc198a2c14b3797ea4e7accdb9424"
+  },
+  {
+    "base": "Standard · LGPLNCA",
+    "path": "Standard/LGPLNCA",
+    "sha256": "82254b7d779646d603b4addf864057f46280fa2e48866201332e1872fb569bda"
+  },
+  {
+    "base": "Standard · MITNCA",
+    "path": "Standard/MITNCA",
+    "sha256": "423b9a61c9037a1db6efdbbadf65e65555b8009c2a3014a73de42e3d3ef8168e"
+  },
+  {
+    "base": "Standard · MPLNCA",
+    "path": "Standard/MPLNCA",
+    "sha256": "fd1147779b028c83ed3afba7c0994da00cedc6d3ebc8964ccbb67d147529f646"
+  },
+  {
+    "base": "Strict · AGPLNCA",
+    "path": "Strict/AGPLNCA",
+    "sha256": "f7f351ddc5078837021129e6240cb53009a183d993c5ec6951f4068484abf512"
+  },
+  {
+    "base": "Strict · APCNCA",
+    "path": "Strict/APCNCA",
+    "sha256": "dbc94e17eba1bb8971f7e3c9e68be74a55e2af97e3cc8d3b3353604ea2ac6cd0"
+  },
+  {
+    "base": "Strict · BSDNCA",
+    "path": "Strict/BSDNCA",
+    "sha256": "10415c29f24c0695982455aecec524bc7c256a1997988c60ec926c6b5047c494"
+  },
+  {
+    "base": "Strict · GPLNCA",
+    "path": "Strict/GPLNCA",
+    "sha256": "4e4013ba901eee9feb3b685de5841b9b541f5691c327287c2bc7365a26033997"
+  },
+  {
+    "base": "Strict · LGPLNCA",
+    "path": "Strict/LGPLNCA",
+    "sha256": "7c923111f84fe6b7a3b404b9c1d18dffddb455452b90d17553831dfcd830315a"
+  },
+  {
+    "base": "Strict · MITNCA",
+    "path": "Strict/MITNCA",
+    "sha256": "936d73410e02d5f0c0615203436ffa4b46fde544e058150e0ad871e85a6371bb"
+  },
+  {
+    "base": "Strict · MPLNCA",
+    "path": "Strict/MPLNCA",
+    "sha256": "eb544ff0967db9e3b2be2659a282a5d6a58a56213804e75046efadbc6d3335df"
+  }
+]

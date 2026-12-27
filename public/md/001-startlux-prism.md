@@ -4,7 +4,7 @@ kind: "条款借用案例"
 repo: "StartLuxLabs/StartLux-Prism"
 commit: "95c832114d1271df70256b859f60ab1034487eda"
 path: "LICENSE.md"
-checked: "2026-12-26"
+checked: "2026-12-27"
 source: "https://github.com/StartLuxLabs/StartLux-Prism/blob/95c832114d1271df70256b859f60ab1034487eda/LICENSE.md"
 ---
 

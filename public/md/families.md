@@ -4,7 +4,7 @@
 
 按底本或起草思路归类。归入同一组不代表互相授权、继承或兼容。多协议模板的各个底本见套装目录。
 
-## MIT · 21
+## MIT · 23
 
 - [001 · MITNC v1.0 · the-shop](/md/001.md) · 自主选用 · MIT 的例外，留给了 Anthropic。
 - [016 · MITNCOAI v1.0 · awdemos](/md/016.md) · 自主选用 · 名单里又多了一家公司。
@@ -27,8 +27,10 @@
 - [069 · MIT No Anthropic · Haohao-end](/md/069.md) · 限制工具 · 产品里附带的副本也要保留许可。
 - [098 · MITNC-R1 v1.0 + R1 · SheungYuPau](/md/098.md) · 限制工具 · 同一份授权，把严格工具限制直接写进附加条款。
 - [104 · PNAL v1.0 · LoopyBrainie](/md/104.md) · 依情形判断 · 同一个 PNAL 缩写，这份强调可验证的零数据留存。
+- [107 · MIT NO Claude v1.0 · lov-team](/md/107.md) · 限制工具 · 不仅禁止训练，也不允许把作品交给 Claude 处理。
+- [111 · MITNC-NF v1.0 · ZhengWill](/md/111.md) · 自主选用 · 在 No Claude 之外，再加一条不收费规则。
 
-## Apache 2.0 · 15
+## Apache 2.0 · 16
 
 - [002 · ApacheNC v1.0 · PolyWorldModel](/md/002.md) · 自主选用 · 名叫 Apache，读起来却像 MIT。
 - [022 · APACHE2.0NC v1.0 · tacticodotai](/md/022.md) · 依情形判断 · 无意违规，还有三十天的补救期。
@@ -45,6 +47,7 @@
 - [096 · APACHENC v1.0 · monikalnbo](/md/096.md) · 自主选用 · 将 Apache 原文与 NO CLAUDE 排除部分分开。
 - [097 · ApacheNC v1.0 · Kaiser0733](/md/097.md) · 依情形判断 · 在 Apache 的九条之后追加排除 Anthropic 的第十条。
 - [105 · NAL v1.0 · LoyalAI](/md/105.md) · 限制工具 · 模型署名与自动化联用限制写进第 10、11 条。
+- [113 · Apache-2.0-NC v1.0 · bingyechiang](/md/113.md) · 自主选用 · 保留 Apache 授权结构，再附 No-Claude 条件。
 
 ## GPL 3.0 · 5
 
@@ -170,7 +173,7 @@
 
 - [064 · BSD No Anthropic · Haohao-end](/md/064.md) · 限制工具 · 二进制包要带声明，背书还得另获许可。
 
-## Elemental Formation · 15
+## Elemental Formation · 16
 
 - [080 · EF-NA-Carbon v1.0 · Canonique](/md/080.md) · 须书面授权 · 碳版把专利条款一起装进发行包。
 - [081 · EF-NA-Helium v1.0 · Canonique](/md/081.md) · 须书面授权 · 氦版很轻，连署名要求都省了。
@@ -187,3 +190,16 @@
 - [101 · EF-NCNA-Neon v1.0 · Canonique](/md/101.md) · 须书面授权 · 氖版的改作互惠，加上非商业使用边界。
 - [102 · EF-NDNA-Neon v1.0 · Canonique](/md/102.md) · 须书面授权 · 原样运行可以，内容改作不可。
 - [103 · EF-NDNCNA-Neon v1.0 · Canonique](/md/103.md) · 须书面授权 · 非商用、禁改作和排除 Anthropic 相互独立。
+- [110 · ENA-PL v1.0 · Canonique](/md/110.md) · 依情形判断 · 不同主体采用不同授权路径。
+
+## 独立文本 · 1
+
+- [108 · SNC v1.0 · BeiMaoKeJi](/md/108.md) · 依情形判断 · 双语条文详细界定排除对象与用途。
+
+## MIT 式 · 1
+
+- [109 · license-demo v1.5 · agraves](/md/109.md) · 限制工具 · 不只限制读代码，还限制 Claude 指挥执行。
+
+## 网络 Copyleft · 1
+
+- [112 · MCXNA v1.1 · mcxgjkh](/md/112.md) · 依情形判断 · 将主体排除、许可链与网络源码义务写在一起。

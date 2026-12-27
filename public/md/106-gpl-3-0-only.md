@@ -11,7 +11,7 @@ source_sha256: "2f440f7c08073d36fcd46b15a76682e0389cb8cc0f5ab088cb2d6ff0b503ea94
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/GPL-3.0-only.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-26"
+checked: "2026-12-27"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/GPL-3.0-only.no-claude.txt"
 ---
 

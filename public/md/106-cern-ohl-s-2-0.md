@@ -11,7 +11,7 @@ source_sha256: "fb7bec9cdb71333062442ca841213d4251a80ecd6d90b880b8967fa2fd2f34b1
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/CERN-OHL-S-2.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-26"
+checked: "2026-12-27"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/CERN-OHL-S-2.0.no-claude.txt"
 ---
 

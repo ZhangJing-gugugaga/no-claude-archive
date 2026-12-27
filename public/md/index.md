@@ -1,6 +1,6 @@
 ﻿# NC Archive · No Claude 协议图鉴
 
-截至 2026-12-26，本期整理了 106 份档案、281 份套装模板、13 份补充文本、40 份 No Claude Kit 材料和 14 项工具及社区项目。
+截至 2026-12-27，本期整理了 113 份档案、302 份套装模板、14 份补充文本、40 份 No Claude Kit 材料和 14 项工具及社区项目。
 
 这里的 NC 指 No Claude，也收录明确排除 Anthropic 的条款。个别作品另用 NC 表示非商业使用，须根据具体定义判断。社区变体不改变原协议的授权，不代表官方修订。
 
@@ -167,6 +167,7 @@ MIT 的例外，留给了 Anthropic。
 
 木兰公共许可证也有了中英双语改写。
 
+- 署名更新 · [MulanPubL-NC 署名更新（2026-12-27 核对）](/md/021-attribution.md)
 
 ## [022 · APACHE2.0NC v1.0 · tacticodotai](/md/022.md)
 
@@ -577,6 +578,27 @@ Claude 用了多少？它画了条 50% 的线。
 
 自选工具与上传作品，分成两件事。
 
+- [Loose · AGPLNCA](/md/073-loose-agplnca.md)
+- [Loose · APCNCA](/md/073-loose-apcnca.md)
+- [Loose · BSDNCA](/md/073-loose-bsdnca.md)
+- [Loose · GPLNCA](/md/073-loose-gplnca.md)
+- [Loose · LGPLNCA](/md/073-loose-lgplnca.md)
+- [Loose · MITNCA](/md/073-loose-mitnca.md)
+- [Loose · MPLNCA](/md/073-loose-mplnca.md)
+- [Standard · AGPLNCA](/md/073-standard-agplnca.md)
+- [Standard · APCNCA](/md/073-standard-apcnca.md)
+- [Standard · BSDNCA](/md/073-standard-bsdnca.md)
+- [Standard · GPLNCA](/md/073-standard-gplnca.md)
+- [Standard · LGPLNCA](/md/073-standard-lgplnca.md)
+- [Standard · MITNCA](/md/073-standard-mitnca.md)
+- [Standard · MPLNCA](/md/073-standard-mplnca.md)
+- [Strict · AGPLNCA](/md/073-strict-agplnca.md)
+- [Strict · APCNCA](/md/073-strict-apcnca.md)
+- [Strict · BSDNCA](/md/073-strict-bsdnca.md)
+- [Strict · GPLNCA](/md/073-strict-gplnca.md)
+- [Strict · LGPLNCA](/md/073-strict-lgplnca.md)
+- [Strict · MITNCA](/md/073-strict-mitnca.md)
+- [Strict · MPLNCA](/md/073-strict-mplnca.md)
 
 ## [074 · AGPLNC Strict v3.0 · suqi8](/md/074.md)
 
@@ -1049,3 +1071,51 @@ Apache 风格专利授权，明确禁止把覆盖材料交给 Claude。
 - [Zlib](/md/106-zlib.md)
 - [ZPL-2.0](/md/106-zpl-2-0.md)
 - [ZPL-2.1](/md/106-zpl-2-1.md)
+
+## [107 · MIT NO Claude v1.0 · lov-team](/md/107.md)
+
+经典变体 · MIT · 限制工具 · 2026-12-22
+
+不仅禁止训练，也不允许把作品交给 Claude 处理。
+
+
+## [108 · SNC v1.0 · BeiMaoKeJi](/md/108.md)
+
+独立原创 · 独立文本 · 依情形判断 · 2026-12-24
+
+双语条文详细界定排除对象与用途。
+
+
+## [109 · license-demo v1.5 · agraves](/md/109.md)
+
+独立原创 · MIT 式 · 限制工具 · 2026-12-22
+
+不只限制读代码，还限制 Claude 指挥执行。
+
+
+## [110 · ENA-PL v1.0 · Canonique](/md/110.md)
+
+独立原创 · Elemental Formation · 依情形判断 · 2026-12-26
+
+不同主体采用不同授权路径。
+
+
+## [111 · MITNC-NF v1.0 · ZhengWill](/md/111.md)
+
+经典变体 · MIT · 自主选用 · 2026-12-27
+
+在 No Claude 之外，再加一条不收费规则。
+
+
+## [112 · MCXNA v1.1 · mcxgjkh](/md/112.md)
+
+独立原创 · 网络 Copyleft · 依情形判断 · 2026-12-27
+
+将主体排除、许可链与网络源码义务写在一起。
+
+
+## [113 · Apache-2.0-NC v1.0 · bingyechiang](/md/113.md)
+
+经典变体 · Apache 2.0 · 自主选用 · 2026-12-27
+
+保留 Apache 授权结构，再附 No-Claude 条件。

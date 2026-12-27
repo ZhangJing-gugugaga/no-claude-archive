@@ -11,7 +11,7 @@ source_sha256: "cc8d014be6fc458802706a3ddba305096ae5d37265ca3f3ab5c398722506ee02
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/NGPL.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-26"
+checked: "2026-12-27"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/NGPL.no-claude.txt"
 ---
 
