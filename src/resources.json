@@ -272,5 +272,22 @@
       1
     ],
     "usage": "按项目查找采用线索，再核对许可文件。维护者将索引记录与正文确认分开统计，结果会随收录范围和更新时间变化。"
+  },
+  {
+    "title": "NCRL 1.0",
+    "tag": "相关 No Capture",
+    "description": "No Capture Reciprocal Library License 作者参考 MITNC-1.1 与 Open Claude，将模型互惠义务与主体、用途条件结合；正文不点名公司，不计入直接 No Claude 协议或采用。",
+    "repo": "ZTJun/NCRL",
+    "commit": "b770ddd3dc4454b93098121056be012bef679690",
+    "slug": "ncrl",
+    "kind": "社区项目与创作",
+    "locations": [
+      "LICENSE",
+      "README.md"
+    ],
+    "related": [
+      1
+    ],
+    "usage": "第 3 条要求使用公开作品训练通用模型且存在不对称研究限制或选择性开放，第 4、5 条进一步规定受影响版本的互惠披露条件；须核对完整原文。"
   }
 ]

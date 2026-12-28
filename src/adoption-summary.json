@@ -1,59 +1,63 @@
 {
-  "updated": "2026-12-27T11:21:35Z",
-  "total": 17086,
-  "owners": 4123,
-  "migrated": 9002,
-  "stale": 325,
+  "updated": "2026-12-28T11:16:35Z",
+  "total": 17479,
+  "owners": 4289,
+  "migrated": 9164,
+  "stale": 397,
   "discoveries": [
     {
       "day": "2026-12-20",
-      "count": 5207
+      "count": 5182
     },
     {
       "day": "2026-12-21",
-      "count": 5362
+      "count": 5340
     },
     {
       "day": "2026-12-22",
-      "count": 2615
+      "count": 2609
     },
     {
       "day": "2026-12-23",
-      "count": 1628
+      "count": 1626
     },
     {
       "day": "2026-12-24",
-      "count": 1064
+      "count": 1063
     },
     {
       "day": "2026-12-25",
-      "count": 496
+      "count": 495
     },
     {
       "day": "2026-12-26",
-      "count": 451
+      "count": 437
     },
     {
       "day": "2026-12-27",
-      "count": 263
+      "count": 385
+    },
+    {
+      "day": "2026-12-28",
+      "count": 342
     }
   ],
   "licenses": [
     {
       "name": "MIT",
-      "count": 7551
+      "count": 7685
     },
     {
       "name": "Apache-2.0",
-      "count": 736
+      "count": 754
     },
     {
       "name": "GPL-3.0",
-      "count": 382
+      "count": 385
     },
     {
       "name": "AGPL-3.0",
-      "count": 88
+      "count": 90
     },
     {
       "name": "BSD family",
@@ -69,7 +73,7 @@
     },
     {
       "name": "CC0-1.0",
-      "count": 25
+      "count": 26
     },
     {
       "name": "GPL-2.0",
@@ -85,7 +89,7 @@
     },
     {
       "name": "WTFPL",
-      "count": 8
+      "count": 9
     },
     {
       "name": "CC-BY-SA-4.0",
@@ -96,16 +100,16 @@
       "count": 6
     },
     {
+      "name": "CC-BY-NC-SA-4.0",
+      "count": 5
+    },
+    {
       "name": "0BSD",
       "count": 5
     },
     {
-      "name": "CC-BY-NC-SA-4.0",
-      "count": 3
-    },
-    {
       "name": "LGPL-3.0",
-      "count": 3
+      "count": 4
     },
     {
       "name": "ISC",
@@ -122,12 +126,12 @@
       "name": "MLEveryday/100-Days-Of-ML-Code",
       "owner": 42115061,
       "language": "Python",
-      "stars": 22250,
+      "stars": 22251,
       "type": "Migrated",
       "previous": "MIT",
       "adopted": "2026-12-22T07:59:38Z",
       "seen": "2026-12-22T08:11:34Z",
-      "checked": "2026-12-27T00:16:08Z",
+      "checked": "2026-12-27T22:31:19Z",
       "stale": false,
       "head": "7a617e41fc0cf0c4282ceb21d5660b1a41d6b5f1",
       "path": "LICENSE",
@@ -138,12 +142,12 @@
       "name": "byJoey/cfnew",
       "owner": 36790372,
       "language": "Python",
-      "stars": 16991,
+      "stars": 16992,
       "type": "Added",
       "previous": "None",
       "adopted": "2026-12-20T09:45:44Z",
       "seen": "2026-12-20T09:51:07Z",
-      "checked": "2026-12-26T21:41:16Z",
+      "checked": "2026-12-27T19:56:23Z",
       "stale": false,
       "head": "17229b54d6682adf2d4e1473d801dd545fd08452",
       "path": "LICENSE",
@@ -154,12 +158,12 @@
       "name": "Agents365-ai/drawio-skill",
       "owner": 221161299,
       "language": "Python",
-      "stars": 11509,
+      "stars": 11518,
       "type": "Migrated",
       "previous": "MIT",
       "adopted": "2026-12-22T12:51:35Z",
       "seen": "2026-12-22T12:56:25Z",
-      "checked": "2026-12-27T06:41:12Z",
+      "checked": "2026-12-28T05:16:23Z",
       "stale": false,
       "head": "64032d259abf538cd31233abb202ee51c4b0519f",
       "path": "LICENSE",
@@ -170,14 +174,14 @@
       "name": "mdiri-ai/SoduWork",
       "owner": 342439292,
       "language": "JavaScript",
-      "stars": 10359,
+      "stars": 10362,
       "type": "Migrated",
       "previous": "MIT",
       "adopted": "2026-12-21T05:41:55Z",
       "seen": "2026-12-21T06:26:33Z",
-      "checked": "2026-12-26T20:01:11Z",
+      "checked": "2026-12-27T18:11:18Z",
       "stale": false,
-      "head": "1da801801c9c8f34536d56027ae87e96b24ecedf",
+      "head": "eaa02e448630e54acb6e89536e1cf489ffdce435",
       "path": "LICENSE",
       "sha": "79c70556cb259533dc5264a6c0f60516ea85e8fe"
     },
@@ -186,14 +190,14 @@
       "name": "alesha-pro/llm.asm",
       "owner": 68546545,
       "language": "Assembly",
-      "stars": 9691,
+      "stars": 9773,
       "type": "Migrated",
       "previous": "MIT",
       "adopted": "2026-12-19T19:35:54Z",
       "seen": "2026-12-20T07:51:36Z",
-      "checked": "2026-12-26T19:01:26Z",
+      "checked": "2026-12-27T17:16:05Z",
       "stale": false,
-      "head": "1313f42c46f1d0a7242eca694bdd542f2fe74730",
+      "head": "6e0e457073a4b9e03d5f7efa1ed3083c553c8f18",
       "path": "LICENSE",
       "sha": "6b0e278048a533e5d140116f80664a0762758928"
     },
@@ -202,12 +206,12 @@
       "name": "Moriafly/SaltPlayerSource",
       "owner": 62319450,
       "language": "Other",
-      "stars": 7933,
+      "stars": 7938,
       "type": "Migrated",
       "previous": "MIT",
       "adopted": "2026-12-22T12:30:03Z",
       "seen": "2026-12-22T12:36:27Z",
-      "checked": "2026-12-27T06:26:08Z",
+      "checked": "2026-12-28T05:01:37Z",
       "stale": false,
       "head": "7125f63279c4dd604535c964eaa537b2bba5ef2f",
       "path": "LICENSE",
@@ -218,12 +222,12 @@
       "name": "ldqk/Masuit.Tools",
       "owner": 20254980,
       "language": "C#",
-      "stars": 6200,
+      "stars": 6201,
       "type": "Migrated",
       "previous": "MIT",
       "adopted": "2026-12-21T03:09:12Z",
       "seen": "2026-12-21T03:31:28Z",
-      "checked": "2026-12-26T16:01:22Z",
+      "checked": "2026-12-27T14:11:06Z",
       "stale": false,
       "head": "4831a0e789638d06f90b1a9eaf99f5b730e49575",
       "path": "LICENSE",
@@ -234,12 +238,12 @@
       "name": "fastapi-admin/fastapi-admin",
       "owner": 83151292,
       "language": "Python",
-      "stars": 3828,
+      "stars": 3827,
       "type": "Migrated",
       "previous": "Apache-2.0",
       "adopted": "2026-12-20T06:06:10Z",
       "seen": "2026-12-20T06:11:14Z",
-      "checked": "2026-12-26T16:41:25Z",
+      "checked": "2026-12-27T14:46:03Z",
       "stale": false,
       "head": "d89f3f2b9d0315789118eafad20e733371c5cb17",
       "path": "LICENSE",
@@ -250,12 +254,12 @@
       "name": "NanmiCoder/dsh-agent-teams",
       "owner": 47178017,
       "language": "JavaScript",
-      "stars": 3486,
+      "stars": 3498,
       "type": "Migrated",
       "previous": "MIT",
       "adopted": "2026-12-22T14:21:56Z",
       "seen": "2026-12-22T14:26:11Z",
-      "checked": "2026-12-27T07:51:23Z",
+      "checked": "2026-12-28T06:41:12Z",
       "stale": false,
       "head": "770f87b6063efdc03b418e78a296046fbc6eaa63",
       "path": "LICENSE",
@@ -266,7 +270,7 @@
       "name": "poco-ai/Agentero",
       "owner": 255312149,
       "language": "TypeScript",
-      "stars": 3435,
+      "stars": 3466,
       "type": "Migrated",
       "previous": "MIT",
       "adopted": "2026-12-24T15:49:39Z",
@@ -278,36 +282,36 @@
       "sha": "6bd933444f06e0cc733f5dcd27bf2ca16b033eff"
     },
     {
-      "id": 562389618,
-      "name": "power721/alist-tvbox",
-      "owner": 2384040,
-      "language": "Java",
-      "stars": 3209,
-      "type": "Added",
-      "previous": "None",
-      "adopted": "2026-12-23T00:00:53Z",
-      "seen": "2026-12-24T01:21:35Z",
-      "checked": "2026-12-26T19:51:17Z",
-      "stale": false,
-      "head": "5649ae6cfda00df99a6236df265dd677d5889f08",
-      "path": "LICENSE",
-      "sha": "b7a04c83fff31cbc3efa4cf0c97c2836190353f0"
-    },
-    {
       "id": 1439885901,
       "name": "N1nEmAn/sapper-v2",
       "owner": 118088443,
       "language": "Python",
-      "stars": 3181,
+      "stars": 3237,
       "type": "Migrated",
       "previous": "MIT",
       "adopted": "2026-12-21T16:15:07Z",
       "seen": "2026-12-21T16:21:09Z",
-      "checked": "2026-12-27T07:46:28Z",
+      "checked": "2026-12-28T06:36:31Z",
       "stale": false,
       "head": "6dba614d6e671f1a5f519e8cdb1ccc40fd72a583",
       "path": "LICENSE",
       "sha": "3678081f7f1f2db9b8ab0e185614c3e91c364334"
+    },
+    {
+      "id": 562389618,
+      "name": "power721/alist-tvbox",
+      "owner": 2384040,
+      "language": "Java",
+      "stars": 3210,
+      "type": "Added",
+      "previous": "None",
+      "adopted": "2026-12-23T00:00:53Z",
+      "seen": "2026-12-24T01:21:35Z",
+      "checked": "2026-12-27T18:01:16Z",
+      "stale": false,
+      "head": "af6d671abe462a0ffd250f3d34a87fa76759eb06",
+      "path": "LICENSE",
+      "sha": "b7a04c83fff31cbc3efa4cf0c97c2836190353f0"
     }
   ]
 }

@@ -23,3 +23,4 @@
 - [MITNC World 3D](/md/components/mitnc-world-3d.md) · 社区创作 · 曾把 GitHub 上的采用活动搬进中世纪战场。2026-12-26 复核，上游仓库及固定源码当前返回 404；保留历史记录。
 - [No Claude Patch](/md/components/no-claude-patch.md) · 配套工具 · 了解仓库提示、工具权限和许可证各自能起什么作用。
 - [Awesome MITNC](/md/components/awesome-mitnc.md) · 项目名单 · 按项目浏览 MITNC 的采用实例和维护者整理的资料。
+- [NCRL 1.0](/md/components/ncrl.md) · 相关 No Capture · No Capture Reciprocal Library License 作者参考 MITNC-1.1 与 Open Claude，将模型互惠义务与主体、用途条件结合；正文不点名公司，不计入直接 No Claude 协议或采用。

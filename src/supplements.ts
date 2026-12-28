@@ -1,5 +1,23 @@
 export const supplements = [
   {
+    id: 112,
+    title: 'MCXNA 1.2（后续版本）',
+    kind: '后续版本',
+    url: '/md/112-v1-2.md',
+    repo: 'mcxgjkh/MCXNA',
+    commit: 'b5becca5c566aaae74bfc512a447a786c47fad98',
+    path: 'LICENSE',
+  },
+  {
+    id: 113,
+    title: 'Apache-2.0-deClauded 1.0（更名版）',
+    kind: '更名更新',
+    url: '/md/113-declauded.md',
+    repo: 'bingyechiang/apache-2.0-declauded',
+    commit: 'f1a30abaa95308c4b00a0dde3b7469a5967b0755',
+    path: 'LICENSE',
+  },
+  {
     id: 21,
     title: 'MulanPubL-NC 署名更新（2026-12-27 核对）',
     kind: '署名更新',

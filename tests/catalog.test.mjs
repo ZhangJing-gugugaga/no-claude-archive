@@ -198,8 +198,8 @@ test('Agent 从 llms.txt 仅沿站内路径能到达全部文档和组件', () =
   const read = (url) => new TextDecoder('utf-8', { fatal: true }).decode(readFileSync('public' + url))
   const catalog = JSON.parse(read('/md/catalog.json'))
   const { documents, components, guides } = catalog
-  assert.equal(documents.length, 469)
-  assert.equal(components.length, 14)
+  assert.equal(documents.length, 477)
+  assert.equal(components.length, 15)
   const paths = [...guides, ...documents.map((d) => d.url), ...components.map((r) => r.url)]
   assert.equal(new Set(paths).size, paths.length)
   const seen = new Set(['/llms.txt'])
@@ -329,4 +329,17 @@ test('NCA 更名后旧主档和21份不同配置模板保留各自固定提交�
     assert.equal(createHash('sha256').update(raw?.text || '', 'utf8').digest('hex'), item.sha256)
   }
   assert.equal(docs.find(d => d.id === 73 && d.kind === '档案').commit, entry.commit)
+})
+
+test('同名更新沿用原编号，相关 No Capture 资源不计为独立主档', async () => {
+  const { supplements } = await import('../src/supplements.ts')
+  const resources = JSON.parse(readFileSync('src/resources.json', 'utf8'))
+  assert.equal(archive.find(e => e.id === 114).path, 'LICENSE-OMNAL-1.0')
+  assert.equal(archive.find(e => e.id === 115).repo, '45gfg9/mitnch')
+  assert.equal(archive.find(e => e.id === 117).repo, 'hugging/agplnc')
+  assert.ok(!archive.some(e => e.repo === 'ZTJun/NCRL'))
+  assert.equal(resources.find(r => r.slug === 'ncrl').tag, '相关 No Capture')
+  assert.equal(archive.find(e => e.id === 113).repo_id, 1513625578)
+  assert.equal(supplements.find(s => s.url === '/md/113-declauded.md').id, 113)
+  assert.equal(supplements.find(s => s.url === '/md/112-v1-2.md').id, 112)
 })

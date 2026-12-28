@@ -11,7 +11,7 @@ source_sha256: "82254b7d779646d603b4addf864057f46280fa2e48866201332e1872fb569bda
 commit: "a6eba921c0484ffff4b32771e3854272e91d63e1"
 path: "Standard/LGPLNCA"
 created: "2026-12-21"
-checked: "2026-12-27"
+checked: "2026-12-28"
 source: "https://github.com/idkwhodatis/NCA-Licenses/blob/a6eba921c0484ffff4b32771e3854272e91d63e1/Standard/LGPLNCA"
 ---
 

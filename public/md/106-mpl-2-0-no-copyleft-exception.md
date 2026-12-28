@@ -11,7 +11,7 @@ source_sha256: "287ad4bbdac5e38277aa010513f3d1830be422a6198ad062a574f5feb1bb0845
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/MPL-2.0-no-copyleft-exception.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-27"
+checked: "2026-12-28"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/MPL-2.0-no-copyleft-exception.no-claude.txt"
 ---
 

@@ -125,6 +125,17 @@ totalwindupflightsystems 按其固定 SPDX 清单发布 141 份改名 No Claude 
 
 外部出处 · [作者固定模板树](https://github.com/idkwhodatis/NCA-Licenses/tree/a6eba921c0484ffff4b32771e3854272e91d63e1)
 
+## 2026-12-28 · 模型互惠、工具采用与不同主体的许可边界
+
+OMNAL 按符合资格的产品版本设置对外后的公开期限；NCAA 2.11 规定项目工具限制的起算点及不同恢复程序；MITNCH 和 MITPA 则分别划分排除主体和许可类别。本站按独立条文及实际版本收录，不将相关 No Capture 文本视为直接采用。
+
+- [114 · OMNAL v1.0 · MarchSnow-1](/md/114.md)
+- [115 · MITNCH v1.0 · 45gfg9](/md/115.md)
+- [116 · NCAA v2.11 · TsumugiWenders](/md/116.md)
+- [119 · MITPA v1.3 · kostyk348](/md/119.md)
+
+外部出处 · [OMNAL 固定原文](https://github.com/MarchSnow-1/OMNAL/blob/5c4d3501cf73befb12649e2d8d29afc3a8b0b319/LICENSE-OMNAL-1.0)
+
 ## 按仓库创建日期查看全部档案
 
 - 2026-12-19 · [001 · MITNC v1.0 · the-shop](/md/001.md)
@@ -228,6 +239,7 @@ totalwindupflightsystems 按其固定 SPDX 清单发布 141 份改名 No Claude 
 - 2026-12-22 · [109 · license-demo v1.5 · agraves](/md/109.md)
 - 2026-12-24 · [096 · APACHENC v1.0 · monikalnbo](/md/096.md)
 - 2026-12-24 · [108 · SNC v1.0 · BeiMaoKeJi](/md/108.md)
+- 2026-12-24 · [119 · MITPA v1.3 · kostyk348](/md/119.md)
 - 2026-12-25 · [098 · MITNC-R1 v1.0 + R1 · SheungYuPau](/md/098.md)
 - 2026-12-25 · [099 · PANC v1.0 · FaKeOcEaNcAt](/md/099.md)
 - 2026-12-25 · [100 · EF-NA-Neon v1.0 · Canonique](/md/100.md)
@@ -240,3 +252,8 @@ totalwindupflightsystems 按其固定 SPDX 清单发布 141 份改名 No Claude 
 - 2026-12-27 · [111 · MITNC-NF v1.0 · ZhengWill](/md/111.md)
 - 2026-12-27 · [112 · MCXNA v1.1 · mcxgjkh](/md/112.md)
 - 2026-12-27 · [113 · Apache-2.0-NC v1.0 · bingyechiang](/md/113.md)
+- 2026-12-27 · [118 · MITNC-DeClaude v1.0 · MrMarshalRF](/md/118.md)
+- 2026-12-28 · [114 · OMNAL v1.0 · MarchSnow-1](/md/114.md)
+- 2026-12-28 · [115 · MITNCH v1.0 · 45gfg9](/md/115.md)
+- 2026-12-28 · [116 · NCAA v2.11 · TsumugiWenders](/md/116.md)
+- 2026-12-28 · [117 · AGPLNC v1.0 · hugging](/md/117.md)

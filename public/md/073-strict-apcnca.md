@@ -11,7 +11,7 @@ source_sha256: "dbc94e17eba1bb8971f7e3c9e68be74a55e2af97e3cc8d3b3353604ea2ac6cd0
 commit: "a6eba921c0484ffff4b32771e3854272e91d63e1"
 path: "Strict/APCNCA"
 created: "2026-12-21"
-checked: "2026-12-27"
+checked: "2026-12-28"
 source: "https://github.com/idkwhodatis/NCA-Licenses/blob/a6eba921c0484ffff4b32771e3854272e91d63e1/Strict/APCNCA"
 ---
 

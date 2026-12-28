@@ -4,7 +4,7 @@
 
 按底本或起草思路归类。归入同一组不代表互相授权、继承或兼容。多协议模板的各个底本见套装目录。
 
-## MIT · 23
+## MIT · 26
 
 - [001 · MITNC v1.0 · the-shop](/md/001.md) · 自主选用 · MIT 的例外，留给了 Anthropic。
 - [016 · MITNCOAI v1.0 · awdemos](/md/016.md) · 自主选用 · 名单里又多了一家公司。
@@ -29,6 +29,9 @@
 - [104 · PNAL v1.0 · LoopyBrainie](/md/104.md) · 依情形判断 · 同一个 PNAL 缩写，这份强调可验证的零数据留存。
 - [107 · MIT NO Claude v1.0 · lov-team](/md/107.md) · 限制工具 · 不仅禁止训练，也不允许把作品交给 Claude 处理。
 - [111 · MITNC-NF v1.0 · ZhengWill](/md/111.md) · 自主选用 · 在 No Claude 之外，再加一条不收费规则。
+- [115 · MITNCH v1.0 · 45gfg9](/md/115.md) · 自主选用 · 同时排除 Anthropic 和 Huawei，保留独立用户的选择。
+- [118 · MITNC-DeClaude v1.0 · MrMarshalRF](/md/118.md) · 限制工具 · 将人工中转也纳入 Claude 使用限制。
+- [119 · MITPA v1.3 · kostyk348](/md/119.md) · 依情形判断 · 按自然人、学术机构及 AI 服务提供者分别授权。
 
 ## Apache 2.0 · 16
 
@@ -61,7 +64,7 @@
 
 - [004 · WTFPLNC v1.0 · Ctrl-Creeper](/md/004.md) · 自主选用 · 想干什么都行？有一个例外。
 
-## AGPL 3.0 · 8
+## AGPL 3.0 · 9
 
 - [005 · AGPLNC v1.0 · l1n80x](/md/005.md) · 自主选用 · 改完放在服务器上，源码也要让用户看。
 - [017 · AGPLv3.0NC v1.0 · pandakingpunc](/md/017.md) · 讽刺作品 · 作者把「请别用」写在了最前面。
@@ -71,6 +74,7 @@
 - [074 · AGPLNC Strict v3.0 · suqi8](/md/074.md) · 限制工具 · 自动路由和备用模型也在检查范围。
 - [075 · AGPL-NC v1.0 · Celeritas2026](/md/075.md) · 限制工具 · 没有发出副本，也要给网络用户源码。
 - [092 · AGPLNA v3.1 · StarsailsClover](/md/092.md) · 依情形判断 · 将许可成立与实际访问事件绑定。
+- [117 · AGPLNC v1.0 · hugging](/md/117.md) · 限制工具 · 网络 Copyleft 与所有用户的 Claude 处理禁令并列。
 
 ## MPL 2.0 · 3
 
@@ -192,9 +196,10 @@
 - [103 · EF-NDNCNA-Neon v1.0 · Canonique](/md/103.md) · 须书面授权 · 非商用、禁改作和排除 Anthropic 相互独立。
 - [110 · ENA-PL v1.0 · Canonique](/md/110.md) · 依情形判断 · 不同主体采用不同授权路径。
 
-## 独立文本 · 1
+## 独立文本 · 2
 
 - [108 · SNC v1.0 · BeiMaoKeJi](/md/108.md) · 依情形判断 · 双语条文详细界定排除对象与用途。
+- [116 · NCAA v2.11 · TsumugiWenders](/md/116.md) · 限制工具 · 从首次采用协议开始，项目持续承担工具限制。
 
 ## MIT 式 · 1
 
@@ -203,3 +208,7 @@
 ## 网络 Copyleft · 1
 
 - [112 · MCXNA v1.1 · mcxgjkh](/md/112.md) · 依情形判断 · 将主体排除、许可链与网络源码义务写在一起。
+
+## 模型互惠 · 1
+
+- [114 · OMNAL v1.0 · MarchSnow-1](/md/114.md) · 依情形判断 · 模型版本首次对外后，许可设置 168 小时公开期限。

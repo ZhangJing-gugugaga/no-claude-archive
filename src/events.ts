@@ -104,4 +104,12 @@ export const events = [
     url: 'https://github.com/idkwhodatis/NCA-Licenses/tree/a6eba921c0484ffff4b32771e3854272e91d63e1',
     link: '作者固定模板树',
   },
+  {
+    date: '12.28',
+    title: '模型互惠、工具采用与不同主体的许可边界',
+    body: 'OMNAL 按符合资格的产品版本设置对外后的公开期限；NCAA 2.11 规定项目工具限制的起算点及不同恢复程序；MITNCH 和 MITPA 则分别划分排除主体和许可类别。本站按独立条文及实际版本收录，不将相关 No Capture 文本视为直接采用。',
+    ids: [114, 115, 116, 119],
+    url: 'https://github.com/MarchSnow-1/OMNAL/blob/5c4d3501cf73befb12649e2d8d29afc3a8b0b319/LICENSE-OMNAL-1.0',
+    link: 'OMNAL 固定原文',
+  },
 ]

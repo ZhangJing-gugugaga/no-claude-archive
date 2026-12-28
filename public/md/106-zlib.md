@@ -11,7 +11,7 @@ source_sha256: "00f9c18810b19bfe8a6124c14112fdf0d56839b8b6879ff9a8d229df88f6dce3
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Zlib.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-27"
+checked: "2026-12-28"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Zlib.no-claude.txt"
 ---
 
