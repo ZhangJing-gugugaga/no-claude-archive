@@ -198,8 +198,8 @@ test('Agent 从 llms.txt 仅沿站内路径能到达全部文档和组件', () =
   const read = (url) => new TextDecoder('utf-8', { fatal: true }).decode(readFileSync('public' + url))
   const catalog = JSON.parse(read('/md/catalog.json'))
   const { documents, components, guides } = catalog
-  assert.equal(documents.length, 477)
-  assert.equal(components.length, 15)
+  assert.equal(documents.length, 480)
+  assert.equal(components.length, 17)
   const paths = [...guides, ...documents.map((d) => d.url), ...components.map((r) => r.url)]
   assert.equal(new Set(paths).size, paths.length)
   const seen = new Set(['/llms.txt'])
@@ -342,4 +342,15 @@ test('同名更新沿用原编号，相关 No Capture 资源不计为独立主�
   assert.equal(archive.find(e => e.id === 113).repo_id, 1513625578)
   assert.equal(supplements.find(s => s.url === '/md/113-declauded.md').id, 113)
   assert.equal(supplements.find(s => s.url === '/md/112-v1-2.md').id, 112)
+})
+
+test('JMHenri 两版本为一个主档，实验只关联 1.0；MCXNA 保留历史版本', async () => {
+  const { supplements } = await import('../src/supplements.ts')
+  const resources = JSON.parse(readFileSync('src/resources.json', 'utf8'))
+  assert.equal(archive.filter(e => e.repo === 'JMHenri/no-anthropic-license').length, 1)
+  assert.equal(archive.find(e => e.id === 120).version, '1.0')
+  assert.equal(supplements.find(s => s.url === '/md/120-v1-1.md').id, 120)
+  assert.equal(supplements.find(s => s.url === '/md/112-v1-3.md').id, 112)
+  assert.equal(resources.find(r => r.slug === 'no-anthropic-license-bench').related[0], 120)
+  assert.ok(!archive.some(e => e.repo === 'PerryLink/nc-licenses'))
 })

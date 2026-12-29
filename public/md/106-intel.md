@@ -11,7 +11,7 @@ source_sha256: "5c943e25e9c753b1a69f5ebc666fb0bd638600ed0ba8fe929f7a80fb584a5c8f
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Intel.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-28"
+checked: "2026-12-29"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Intel.no-claude.txt"
 ---
 

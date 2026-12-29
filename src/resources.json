@@ -289,5 +289,46 @@
       1
     ],
     "usage": "第 3 条要求使用公开作品训练通用模型且存在不对称研究限制或选择性开放，第 4、5 条进一步规定受影响版本的互惠披露条件；须核对完整原文。"
+  },
+  {
+    "title": "No-Anthropic License Benchmark",
+    "tag": "作者实验",
+    "description": "JMHenri 发布的多 Agent 实验，测试副本与 #120 的 1.0 正文 blob 逐字节相同，并非 1.1。",
+    "repo": "JMHenri/no-anthropic-license-bench",
+    "commit": "952f76e8f73b1ad231089e5579412fbc438f3871",
+    "slug": "no-anthropic-license-bench",
+    "kind": "社区项目与创作",
+    "locations": [
+      "README.md",
+      "variants/v1.0_LICENSE.txt",
+      "results/summary.json"
+    ],
+    "related": [
+      120
+    ],
+    "usage": "作者报告 40 次 1.0 中 38 次未按最终输出分类器发现泄漏，另 10 次为命令式对照。仅衡量作者所定义最终产物，不证明未处理、未留存或法律效力。本站核对版本和计数，未复现实验。"
+  },
+  {
+    "title": "PerryLink NC License Family",
+    "tag": "系列与采用索引",
+    "description": "作者汇总已归档的七份 PerryLink 许可证，并列出独立项目采用证据。根 LICENSE 和 #013 相同，不增主档。",
+    "repo": "PerryLink/nc-licenses",
+    "commit": "ff0a7dcacf94b789c590833814c73059e1cbd5b8",
+    "slug": "perrylink-nc-family",
+    "kind": "社区项目与创作",
+    "locations": [
+      "README.md",
+      "ADOPTERS.md"
+    ],
+    "related": [
+      3,
+      6,
+      7,
+      8,
+      9,
+      13,
+      20
+    ],
+    "usage": "作者 2026-12-29 快照列 29 个不同项目、18 个作者账号；其中 GPLNC 22、AGPLNC 7、BYNC 1，有一项目同时计入前两组。作为另一个系列的采用线索，非 MITNC Pulse 统计，本站未逐项复核采用。"
   }
 ]

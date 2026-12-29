@@ -11,7 +11,7 @@ source_sha256: "7fa9d5328a5c313be2a3aeed823281b824dd82601a080ad585214c23764ff78d
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Watcom-1.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-28"
+checked: "2026-12-29"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Watcom-1.0.no-claude.txt"
 ---
 

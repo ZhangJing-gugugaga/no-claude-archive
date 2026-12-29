@@ -11,7 +11,7 @@ source_sha256: "657e634e115d0df5456381695f01df4ffce8fd7e11980a54217ad9a5a2b57739
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/MulanPSL-2.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-28"
+checked: "2026-12-29"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/MulanPSL-2.0.no-claude.txt"
 ---
 

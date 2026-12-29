@@ -136,6 +136,15 @@ OMNAL 按符合资格的产品版本设置对外后的公开期限；NCAA 2.11 �
 
 外部出处 · [OMNAL 固定原文](https://github.com/MarchSnow-1/OMNAL/blob/5c4d3501cf73befb12649e2d8d29afc3a8b0b319/LICENSE-OMNAL-1.0)
 
+## 2026-12-29 · 区分许可检查、作品处理和模型实验
+
+JMHenri 先后发布两版 No Anthropic / No Claude，1.1 加入 MIT 式授权；作者实验使用 1.0 而非 1.1，本站仅按原文、版本与作者报告归档。同时 MCXNA 1.3 进一步区分同一作品模型的改版、其他模型训练和网络源码义务，保留此前版本。
+
+- [120 · No Anthropic / No Claude v1.0 · JMHenri](/md/120.md)
+- [112 · MCXNA v1.1 · mcxgjkh](/md/112.md)
+
+外部出处 · [1.1 固定原文](https://github.com/JMHenri/no-anthropic-license/blob/f69323fa4ece5ca0241220f5726a9a512b6b5806/LICENSE)
+
 ## 按仓库创建日期查看全部档案
 
 - 2026-12-19 · [001 · MITNC v1.0 · the-shop](/md/001.md)
@@ -257,3 +266,4 @@ OMNAL 按符合资格的产品版本设置对外后的公开期限；NCAA 2.11 �
 - 2026-12-28 · [115 · MITNCH v1.0 · 45gfg9](/md/115.md)
 - 2026-12-28 · [116 · NCAA v2.11 · TsumugiWenders](/md/116.md)
 - 2026-12-28 · [117 · AGPLNC v1.0 · hugging](/md/117.md)
+- 2026-12-28 · [120 · No Anthropic / No Claude v1.0 · JMHenri](/md/120.md)

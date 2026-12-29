@@ -11,7 +11,7 @@ source_sha256: "816be353f941032bf078b55e88a7fbc4431a4565b43c94a37764d60c533b2cfb
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/MS-RL.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-28"
+checked: "2026-12-29"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/MS-RL.no-claude.txt"
 ---
 

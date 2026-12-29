@@ -196,10 +196,11 @@
 - [103 · EF-NDNCNA-Neon v1.0 · Canonique](/md/103.md) · 须书面授权 · 非商用、禁改作和排除 Anthropic 相互独立。
 - [110 · ENA-PL v1.0 · Canonique](/md/110.md) · 依情形判断 · 不同主体采用不同授权路径。
 
-## 独立文本 · 2
+## 独立文本 · 3
 
 - [108 · SNC v1.0 · BeiMaoKeJi](/md/108.md) · 依情形判断 · 双语条文详细界定排除对象与用途。
 - [116 · NCAA v2.11 · TsumugiWenders](/md/116.md) · 限制工具 · 从首次采用协议开始，项目持续承担工具限制。
+- [120 · No Anthropic / No Claude v1.0 · JMHenri](/md/120.md) · 限制工具 · 许可检查与作品处理分开；触及作品可触发整次运行停止。
 
 ## MIT 式 · 1
 

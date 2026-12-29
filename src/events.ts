@@ -112,4 +112,12 @@ export const events = [
     url: 'https://github.com/MarchSnow-1/OMNAL/blob/5c4d3501cf73befb12649e2d8d29afc3a8b0b319/LICENSE-OMNAL-1.0',
     link: 'OMNAL 固定原文',
   },
+  {
+    date: '12.29',
+    title: '区分许可检查、作品处理和模型实验',
+    body: 'JMHenri 先后发布两版 No Anthropic / No Claude，1.1 加入 MIT 式授权；作者实验使用 1.0 而非 1.1，本站仅按原文、版本与作者报告归档。同时 MCXNA 1.3 进一步区分同一作品模型的改版、其他模型训练和网络源码义务，保留此前版本。',
+    ids: [120, 112],
+    url: 'https://github.com/JMHenri/no-anthropic-license/blob/f69323fa4ece5ca0241220f5726a9a512b6b5806/LICENSE',
+    link: '1.1 固定原文',
+  },
 ]

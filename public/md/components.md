@@ -24,3 +24,5 @@
 - [No Claude Patch](/md/components/no-claude-patch.md) · 配套工具 · 了解仓库提示、工具权限和许可证各自能起什么作用。
 - [Awesome MITNC](/md/components/awesome-mitnc.md) · 项目名单 · 按项目浏览 MITNC 的采用实例和维护者整理的资料。
 - [NCRL 1.0](/md/components/ncrl.md) · 相关 No Capture · No Capture Reciprocal Library License 作者参考 MITNC-1.1 与 Open Claude，将模型互惠义务与主体、用途条件结合；正文不点名公司，不计入直接 No Claude 协议或采用。
+- [No-Anthropic License Benchmark](/md/components/no-anthropic-license-bench.md) · 作者实验 · JMHenri 发布的多 Agent 实验，测试副本与 #120 的 1.0 正文 blob 逐字节相同，并非 1.1。
+- [PerryLink NC License Family](/md/components/perrylink-nc-family.md) · 系列与采用索引 · 作者汇总已归档的七份 PerryLink 许可证，并列出独立项目采用证据。根 LICENSE 和 #013 相同，不增主档。

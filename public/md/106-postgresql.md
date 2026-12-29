@@ -11,7 +11,7 @@ source_sha256: "53befb2be7ea60ebc1e1d4c907dc4291c52918165ad9ad4381157e7f6e487adb
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/PostgreSQL.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-28"
+checked: "2026-12-29"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/PostgreSQL.no-claude.txt"
 ---
 

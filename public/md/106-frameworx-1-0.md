@@ -11,7 +11,7 @@ source_sha256: "d399675257b2c551bb720aa89386f7f0d8688e7b777bfc4580eab6e16bf1999b
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Frameworx-1.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-28"
+checked: "2026-12-29"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Frameworx-1.0.no-claude.txt"
 ---
 

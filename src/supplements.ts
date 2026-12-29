@@ -1,6 +1,24 @@
 export const supplements = [
   {
     id: 112,
+    title: 'MCXNA 1.3（后续版本）',
+    kind: '后续版本',
+    url: '/md/112-v1-3.md',
+    repo: 'mcxgjkh/MCXNA',
+    commit: '06d127183b67d9508d34cb2581521449ff5ed37e',
+    path: 'LICENSE',
+  },
+  {
+    id: 120,
+    title: 'MIT + No Anthropic / No Claude 1.1',
+    kind: '后续版本',
+    url: '/md/120-v1-1.md',
+    repo: 'JMHenri/no-anthropic-license',
+    commit: 'f69323fa4ece5ca0241220f5726a9a512b6b5806',
+    path: 'LICENSE',
+  },
+  {
+    id: 112,
     title: 'MCXNA 1.2（后续版本）',
     kind: '后续版本',
     url: '/md/112-v1-2.md',

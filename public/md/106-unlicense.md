@@ -11,7 +11,7 @@ source_sha256: "a2c82deb2912a1eaf7ecf2787d1d2627f925a59a57e5a1eb17a0abd6b9abf607
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Unlicense.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-28"
+checked: "2026-12-29"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Unlicense.no-claude.txt"
 ---
 
