@@ -1,6 +1,6 @@
 ﻿# NC Archive · No Claude 协议图鉴
 
-> 截至 2026-12-29，本期整理了 120 份档案、302 份套装模板、18 份补充文本、40 份 No Claude Kit 材料和 17 项工具及社区项目。
+> 截至 2026-12-30，本期整理了 126 份档案、302 份套装模板、19 份补充文本、40 份 No Claude Kit 材料和 17 项工具及社区项目。
 
 站内路径从当前站点根目录解析，直接 GET 可读取 UTF-8 文本，无需 JavaScript 或登录。只访问本站即可查阅全部收录资料。能访问外网时，还可用 source 和 upstream 字段核对 GitHub / Hugging Face 原文或项目官网。
 
@@ -163,3 +163,9 @@
 - [118 · MITNC-DeClaude v1.0 · MrMarshalRF](/md/118.md) · 将人工中转也纳入 Claude 使用限制。
 - [119 · MITPA v1.3 · kostyk348](/md/119.md) · 按自然人、学术机构及 AI 服务提供者分别授权。
 - [120 · No Anthropic / No Claude v1.0 · JMHenri](/md/120.md) · 许可检查与作品处理分开；触及作品可触发整次运行停止。
+- [121 · EF-NA-Magnesium v1.0 · Canonique](/md/121.md) · 镁版将整体源码义务系于向组织外分发。
+- [122 · EF-NCNA-Magnesium v1.0 · Canonique](/md/122.md) · 非商业镁版：无网络源码触发不等于允许商用。
+- [123 · EF-NDNA-Magnesium v1.0 · Canonique](/md/123.md) · 允许原样使用和分发，不允许改动内容。
+- [124 · EF-NDNCNA-Magnesium v1.0 · Canonique](/md/124.md) · 镁版叠加禁改与非商业条件。
+- [125 · Anti-Thropic MITNC v1.0 · GuthrieHaute](/md/125.md) · 同名 MITNC，却仅限制列明的 AI 用途。
+- [126 · MIT-ZNC v1.0 · weiyangzen](/md/126.md) · 条件性授权、主体资格与滚动排除。

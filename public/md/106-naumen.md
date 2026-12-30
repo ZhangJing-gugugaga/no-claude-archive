@@ -11,7 +11,7 @@ source_sha256: "fcdb3fb8744ff1f0c3dca21d4873b9eb88689a76980c88c3046ec262bc06bf23
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Naumen.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-29"
+checked: "2026-12-30"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Naumen.no-claude.txt"
 ---
 

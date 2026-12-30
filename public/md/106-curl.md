@@ -11,7 +11,7 @@ source_sha256: "2a26982c994dfc34ee54a10532a16db1255b1a5c929a7f091a1e86b2a87962b2
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/curl.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-29"
+checked: "2026-12-30"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/curl.no-claude.txt"
 ---
 

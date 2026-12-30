@@ -11,7 +11,7 @@ source_sha256: "86455940fee7bc627b18218341d55164c3bf1e2628d9294d82c8371577fc399c
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/NCSA.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-29"
+checked: "2026-12-30"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/NCSA.no-claude.txt"
 ---
 

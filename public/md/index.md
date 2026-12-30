@@ -1,6 +1,6 @@
 ﻿# NC Archive · No Claude 协议图鉴
 
-截至 2026-12-29，本期整理了 120 份档案、302 份套装模板、18 份补充文本、40 份 No Claude Kit 材料和 17 项工具及社区项目。
+截至 2026-12-30，本期整理了 126 份档案、302 份套装模板、19 份补充文本、40 份 No Claude Kit 材料和 17 项工具及社区项目。
 
 这里的 NC 指 No Claude，也收录明确排除 Anthropic 的条款。个别作品另用 NC 表示非商业使用，须根据具体定义判断。社区变体不改变原协议的授权，不代表官方修订。
 
@@ -1175,3 +1175,46 @@ Apache 风格专利授权，明确禁止把覆盖材料交给 Claude。
 许可检查与作品处理分开；触及作品可触发整次运行停止。
 
 - 后续版本 · [MIT + No Anthropic / No Claude 1.1](/md/120-v1-1.md)
+
+## [121 · EF-NA-Magnesium v1.0 · Canonique](/md/121.md)
+
+独立原创 · Elemental Formation · 须书面授权 · 2026-12-29
+
+镁版将整体源码义务系于向组织外分发。
+
+
+## [122 · EF-NCNA-Magnesium v1.0 · Canonique](/md/122.md)
+
+独立原创 · Elemental Formation · 须书面授权 · 2026-12-29
+
+非商业镁版：无网络源码触发不等于允许商用。
+
+
+## [123 · EF-NDNA-Magnesium v1.0 · Canonique](/md/123.md)
+
+独立原创 · Elemental Formation · 须书面授权 · 2026-12-29
+
+允许原样使用和分发，不允许改动内容。
+
+
+## [124 · EF-NDNCNA-Magnesium v1.0 · Canonique](/md/124.md)
+
+独立原创 · Elemental Formation · 须书面授权 · 2026-12-29
+
+镁版叠加禁改与非商业条件。
+
+
+## [125 · Anti-Thropic MITNC v1.0 · GuthrieHaute](/md/125.md)
+
+经典变体 · MIT · 自主选用 · 2026-12-29
+
+同名 MITNC，却仅限制列明的 AI 用途。
+
+
+## [126 · MIT-ZNC v1.0 · weiyangzen](/md/126.md)
+
+独立原创 · MIT · 限制工具 · 2026-12-29
+
+条件性授权、主体资格与滚动排除。
+
+- 单独附录 · [Proprietary Zen No Claude Addendum 1.0（私有项目附录模板）](/md/126-proprietary-addendum.md)

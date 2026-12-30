@@ -2,7 +2,7 @@
 
 [Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
 
-社区项目与创作 · 相关 No Capture · 核对日期 2026-12-29
+社区项目与创作 · 相关 No Capture · 核对日期 2026-12-30
 
 No Capture Reciprocal Library License 作者参考 MITNC-1.1 与 Open Claude，将模型互惠义务与主体、用途条件结合；正文不点名公司，不计入直接 No Claude 协议或采用。
 

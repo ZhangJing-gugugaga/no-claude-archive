@@ -11,7 +11,7 @@ source_sha256: "00b0de059de707cfc17251fb22b3759ff70864c5d9d84cbbbabfec55da13a75c
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Multics.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-29"
+checked: "2026-12-30"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Multics.no-claude.txt"
 ---
 

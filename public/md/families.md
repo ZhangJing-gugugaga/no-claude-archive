@@ -4,7 +4,7 @@
 
 按底本或起草思路归类。归入同一组不代表互相授权、继承或兼容。多协议模板的各个底本见套装目录。
 
-## MIT · 26
+## MIT · 28
 
 - [001 · MITNC v1.0 · the-shop](/md/001.md) · 自主选用 · MIT 的例外，留给了 Anthropic。
 - [016 · MITNCOAI v1.0 · awdemos](/md/016.md) · 自主选用 · 名单里又多了一家公司。
@@ -32,6 +32,8 @@
 - [115 · MITNCH v1.0 · 45gfg9](/md/115.md) · 自主选用 · 同时排除 Anthropic 和 Huawei，保留独立用户的选择。
 - [118 · MITNC-DeClaude v1.0 · MrMarshalRF](/md/118.md) · 限制工具 · 将人工中转也纳入 Claude 使用限制。
 - [119 · MITPA v1.3 · kostyk348](/md/119.md) · 依情形判断 · 按自然人、学术机构及 AI 服务提供者分别授权。
+- [125 · Anti-Thropic MITNC v1.0 · GuthrieHaute](/md/125.md) · 自主选用 · 同名 MITNC，却仅限制列明的 AI 用途。
+- [126 · MIT-ZNC v1.0 · weiyangzen](/md/126.md) · 限制工具 · 条件性授权、主体资格与滚动排除。
 
 ## Apache 2.0 · 16
 
@@ -177,7 +179,7 @@
 
 - [064 · BSD No Anthropic · Haohao-end](/md/064.md) · 限制工具 · 二进制包要带声明，背书还得另获许可。
 
-## Elemental Formation · 16
+## Elemental Formation · 20
 
 - [080 · EF-NA-Carbon v1.0 · Canonique](/md/080.md) · 须书面授权 · 碳版把专利条款一起装进发行包。
 - [081 · EF-NA-Helium v1.0 · Canonique](/md/081.md) · 须书面授权 · 氦版很轻，连署名要求都省了。
@@ -195,6 +197,10 @@
 - [102 · EF-NDNA-Neon v1.0 · Canonique](/md/102.md) · 须书面授权 · 原样运行可以，内容改作不可。
 - [103 · EF-NDNCNA-Neon v1.0 · Canonique](/md/103.md) · 须书面授权 · 非商用、禁改作和排除 Anthropic 相互独立。
 - [110 · ENA-PL v1.0 · Canonique](/md/110.md) · 依情形判断 · 不同主体采用不同授权路径。
+- [121 · EF-NA-Magnesium v1.0 · Canonique](/md/121.md) · 须书面授权 · 镁版将整体源码义务系于向组织外分发。
+- [122 · EF-NCNA-Magnesium v1.0 · Canonique](/md/122.md) · 须书面授权 · 非商业镁版：无网络源码触发不等于允许商用。
+- [123 · EF-NDNA-Magnesium v1.0 · Canonique](/md/123.md) · 须书面授权 · 允许原样使用和分发，不允许改动内容。
+- [124 · EF-NDNCNA-Magnesium v1.0 · Canonique](/md/124.md) · 须书面授权 · 镁版叠加禁改与非商业条件。
 
 ## 独立文本 · 3
 

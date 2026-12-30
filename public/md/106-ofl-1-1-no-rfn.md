@@ -11,7 +11,7 @@ source_sha256: "3d26442f5b9341c6aab3aa94b3a70cec93f29dd9a8023f506b4793c9ee9f0169
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/OFL-1.1-no-RFN.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-29"
+checked: "2026-12-30"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/OFL-1.1-no-RFN.no-claude.txt"
 ---
 

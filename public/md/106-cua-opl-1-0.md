@@ -11,7 +11,7 @@ source_sha256: "1478b53c989c91523ac2943f36493548f42f831f5733dfa765bf16f520dc5438
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/CUA-OPL-1.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-29"
+checked: "2026-12-30"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/CUA-OPL-1.0.no-claude.txt"
 ---
 

@@ -198,7 +198,7 @@ test('Agent 从 llms.txt 仅沿站内路径能到达全部文档和组件', () =
   const read = (url) => new TextDecoder('utf-8', { fatal: true }).decode(readFileSync('public' + url))
   const catalog = JSON.parse(read('/md/catalog.json'))
   const { documents, components, guides } = catalog
-  assert.equal(documents.length, 480)
+  assert.equal(documents.length, 487)
   assert.equal(components.length, 17)
   const paths = [...guides, ...documents.map((d) => d.url), ...components.map((r) => r.url)]
   assert.equal(new Set(paths).size, paths.length)
@@ -353,4 +353,17 @@ test('JMHenri 两版本为一个主档，实验只关联 1.0；MCXNA 保留历�
   assert.equal(supplements.find(s => s.url === '/md/112-v1-3.md').id, 112)
   assert.equal(resources.find(r => r.slug === 'no-anthropic-license-bench').related[0], 120)
   assert.ok(!archive.some(e => e.repo === 'PerryLink/nc-licenses'))
+})
+
+test('Magnesium 四配置保留固定英文正文，MITNC 同名变体与专有附录不计普通采用', async () => {
+  const { supplements } = await import('../src/supplements.ts')
+  const variants = archive.filter(e => e.id >= 121 && e.id <= 124)
+  assert.equal(variants.length, 4)
+  assert.equal(new Set(variants.map(e => e.repo_id)).size, 4)
+  assert.equal(new Set(variants.map(e => e.source_sha256)).size, 4)
+  assert.ok(variants.every(e => e.path === '1.0/LICENSE-1.0.txt'))
+  assert.equal(archive.find(e => e.id === 125).repo, 'GuthrieHaute/anti-thropic-system')
+  assert.equal(archive.find(e => e.id === 126).repo, 'weiyangzen/mit-zen-no-claude')
+  assert.equal(supplements.find(s => s.url === '/md/126-proprietary-addendum.md').id, 126)
+  assert.equal(archive.filter(e => e.repo === 'weiyangzen/mit-zen-no-claude').length, 1)
 })

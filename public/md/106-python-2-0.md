@@ -11,7 +11,7 @@ source_sha256: "77da99b83991356c352993043516b122593775635afd758e458ee063d854f65c
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Python-2.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-29"
+checked: "2026-12-30"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Python-2.0.no-claude.txt"
 ---
 

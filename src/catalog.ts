@@ -7,7 +7,7 @@ export type Entry = (typeof records)[number]
 export const archive = records
 export const categories = ['全部', '经典变体', '独立原创', '模型与数据', '内容创作', '联合抵制', '趣味整活']
 export const creators = new Set(archive.map((entry) => sourceHost(entry) + ':' + owner(entry))).size
-export const checked = '2026.12.29'
+export const checked = '2026.12.30'
 export const groups: Record<string, Entry[]> = Object.create(null)
 for (const entry of archive) (groups[entry.base] ??= []).push(entry)
 export const groupNames = Object.keys(groups)

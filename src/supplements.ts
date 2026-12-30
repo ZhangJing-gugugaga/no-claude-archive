@@ -1,5 +1,14 @@
 export const supplements = [
   {
+    id: 126,
+    title: 'Proprietary Zen No Claude Addendum 1.0（私有项目附录模板）',
+    kind: '单独附录',
+    url: '/md/126-proprietary-addendum.md',
+    repo: 'weiyangzen/mit-zen-no-claude',
+    commit: '3f1aaad99fa47b026263a70e6af1d8dd2ca25da5',
+    path: 'PROPRIETARY-ZEN-NO-CLAUDE-ADDENDUM.md',
+  },
+  {
     id: 112,
     title: 'MCXNA 1.3（后续版本）',
     kind: '后续版本',

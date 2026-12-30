@@ -4,7 +4,7 @@ kind: "第三方附录"
 repo: "axmmisaka/mitn-tr"
 commit: "bef45412cacda6e9d96eda1ae9a7e5016b21bf0b"
 path: "LICENSE.addendum"
-checked: "2026-12-29"
+checked: "2026-12-30"
 source: "https://github.com/axmmisaka/mitn-tr/blob/bef45412cacda6e9d96eda1ae9a7e5016b21bf0b/LICENSE.addendum"
 ---
 

@@ -11,7 +11,7 @@ source_sha256: "1c81207e6d8cce61c583e556a64e9172eda7cd43e7ad91d38c892a7ad8c53e5a
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/BSD-ask-to-endorse.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-29"
+checked: "2026-12-30"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/BSD-ask-to-endorse.no-claude.txt"
 ---
 

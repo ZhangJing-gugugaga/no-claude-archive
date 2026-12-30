@@ -145,6 +145,26 @@ JMHenri 先后发布两版 No Anthropic / No Claude，1.1 加入 MIT 式授权�
 
 外部出处 · [1.1 固定原文](https://github.com/JMHenri/no-anthropic-license/blob/f69323fa4ece5ca0241220f5726a9a512b6b5806/LICENSE)
 
+## 2026-12-29 · 镁版与氖版的分发边界不同
+
+Canonique 发布四种 Magnesium 1.0 配置。允许改作的 NA、NCNA 将整体许可与对应源码义务系于分发；不允许改作的两种配置要求原版二进制分发提供对应源码。四种均另列 P2P 方式，单纯网络互动不触发分发义务。站内以固定英文正文及作者校验清单核对，不把根 LICENSE 或翻译格式另计。
+
+- [121 · EF-NA-Magnesium v1.0 · Canonique](/md/121.md)
+- [122 · EF-NCNA-Magnesium v1.0 · Canonique](/md/122.md)
+- [123 · EF-NDNA-Magnesium v1.0 · Canonique](/md/123.md)
+- [124 · EF-NDNCNA-Magnesium v1.0 · Canonique](/md/124.md)
+
+外部出处 · [Magnesium 1.0 固定原文](https://github.com/Canonique/ef-na-magnesium/blob/f459bf66b6964652841f4eaf33539defca85b00d/1.0/LICENSE-1.0.txt)
+
+## 2026-12-29 · 同名授权与条件性滚动许可
+
+Anti-Thropic 项目自行采用 MITNC 名称，但只限制列明的 AI 用途；MIT-ZNC 则提出主体资格、条件性授权及排除名单更新机制，并另列私有项目附录。本站按两份不同正文归档，不把它们混入官方 MITNC 采用统计，也不对作者风险指控或法律效力作认定。
+
+- [125 · Anti-Thropic MITNC v1.0 · GuthrieHaute](/md/125.md)
+- [126 · MIT-ZNC v1.0 · weiyangzen](/md/126.md)
+
+外部出处 · [MIT-ZNC 固定原文](https://github.com/weiyangzen/mit-zen-no-claude/blob/3f1aaad99fa47b026263a70e6af1d8dd2ca25da5/LICENSE)
+
 ## 按仓库创建日期查看全部档案
 
 - 2026-12-19 · [001 · MITNC v1.0 · the-shop](/md/001.md)
@@ -267,3 +287,9 @@ JMHenri 先后发布两版 No Anthropic / No Claude，1.1 加入 MIT 式授权�
 - 2026-12-28 · [116 · NCAA v2.11 · TsumugiWenders](/md/116.md)
 - 2026-12-28 · [117 · AGPLNC v1.0 · hugging](/md/117.md)
 - 2026-12-28 · [120 · No Anthropic / No Claude v1.0 · JMHenri](/md/120.md)
+- 2026-12-29 · [121 · EF-NA-Magnesium v1.0 · Canonique](/md/121.md)
+- 2026-12-29 · [122 · EF-NCNA-Magnesium v1.0 · Canonique](/md/122.md)
+- 2026-12-29 · [123 · EF-NDNA-Magnesium v1.0 · Canonique](/md/123.md)
+- 2026-12-29 · [124 · EF-NDNCNA-Magnesium v1.0 · Canonique](/md/124.md)
+- 2026-12-29 · [125 · Anti-Thropic MITNC v1.0 · GuthrieHaute](/md/125.md)
+- 2026-12-29 · [126 · MIT-ZNC v1.0 · weiyangzen](/md/126.md)
