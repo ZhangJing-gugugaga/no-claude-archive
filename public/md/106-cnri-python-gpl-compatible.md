@@ -11,7 +11,7 @@ source_sha256: "3425b551e1a9a17fc40c97d3ac32b7ae93bfcf1adfca7289a1ead0208bda9cdd
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/CNRI-Python-GPL-Compatible.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/CNRI-Python-GPL-Compatible.no-claude.txt"
 ---
 

@@ -11,7 +11,7 @@ source_sha256: "8398ab27c689e96a65e9f070169ea7e17fd79ba4acada246001977b87a30189b
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/CAL-1.0-Combined-Work-Exception.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/CAL-1.0-Combined-Work-Exception.no-claude.txt"
 ---
 

@@ -11,7 +11,7 @@ source_sha256: "e2a1b7c6be8d759a3b0a216cb13eacf9548a006cb7b53566bcd523cecbab397a
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/OGTSL.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/OGTSL.no-claude.txt"
 ---
 

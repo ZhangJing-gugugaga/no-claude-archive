@@ -11,7 +11,7 @@ source_sha256: "1481696f867f7ee4e464dbd65c1fc37751999d791ca39ab36854de8724cc8c60
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/BSD-3-Clause-Open-MPI.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/BSD-3-Clause-Open-MPI.no-claude.txt"
 ---
 

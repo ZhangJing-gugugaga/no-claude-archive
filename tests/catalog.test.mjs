@@ -199,7 +199,7 @@ test('Agent 从 llms.txt 仅沿站内路径能到达全部文档和组件', () =
   const catalog = JSON.parse(read('/md/catalog.json'))
   const { documents, components, guides } = catalog
   assert.equal(documents.length, 487)
-  assert.equal(components.length, 17)
+  assert.equal(components.length, 19)
   const paths = [...guides, ...documents.map((d) => d.url), ...components.map((r) => r.url)]
   assert.equal(new Set(paths).size, paths.length)
   const seen = new Set(['/llms.txt'])
@@ -366,4 +366,18 @@ test('Magnesium 四配置保留固定英文正文，MITNC 同名变体与专有�
   assert.equal(archive.find(e => e.id === 126).repo, 'weiyangzen/mit-zen-no-claude')
   assert.equal(supplements.find(s => s.url === '/md/126-proprietary-addendum.md').id, 126)
   assert.equal(archive.filter(e => e.repo === 'weiyangzen/mit-zen-no-claude').length, 1)
+})
+
+test('待核验分卷不计主档，PerryLink 采用快照和 PR 复核工具只作资源', () => {
+  const resources = JSON.parse(readFileSync('src/resources.json', 'utf8'))
+  const perry = resources.find(r => r.slug === 'perrylink-nc-family')
+  const detector = resources.find(r => r.slug === 'claude-pr-detector')
+  const candidate = resources.find(r => r.slug === 'mncl-pending')
+  assert.equal(perry.commit, 'f48e1e46f119f1e88fe3a2a65b5a397f75537fc0')
+  assert.ok(perry.usage.includes('38 个不同项目'))
+  assert.ok(perry.usage.includes('39 个固定许可路径'))
+  assert.equal(detector.related[0], 1)
+  assert.deepEqual(candidate.related, [])
+  assert.ok(candidate.description.includes('非已核验全本'))
+  assert.ok(!archive.some(e => [candidate.repo, detector.repo].includes(e.repo)))
 })

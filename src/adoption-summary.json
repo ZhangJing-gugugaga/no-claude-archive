@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-30T11:51:45Z",
-  "total": 18305,
-  "owners": 4519,
-  "migrated": 9655,
-  "stale": 437,
+  "updated": "2026-12-30T13:21:25Z",
+  "total": 18321,
+  "owners": 4527,
+  "migrated": 9662,
+  "stale": 438,
   "discoveries": [
     {
       "day": "2026-12-20",
@@ -15,7 +15,7 @@
     },
     {
       "day": "2026-12-22",
-      "count": 2588
+      "count": 2587
     },
     {
       "day": "2026-12-23",
@@ -43,21 +43,21 @@
     },
     {
       "day": "2026-12-29",
-      "count": 323
+      "count": 321
     },
     {
       "day": "2026-12-30",
-      "count": 520
+      "count": 539
     }
   ],
   "licenses": [
     {
       "name": "MIT",
-      "count": 7822
+      "count": 7828
     },
     {
       "name": "Apache-2.0",
-      "count": 1103
+      "count": 1104
     },
     {
       "name": "GPL-3.0",
@@ -150,7 +150,7 @@
       "name": "byJoey/cfnew",
       "owner": 36790372,
       "language": "Python",
-      "stars": 17006,
+      "stars": 17008,
       "type": "Added",
       "previous": "None",
       "adopted": "2026-12-20T09:45:44Z",
@@ -182,7 +182,7 @@
       "name": "mdiri-ai/SoduWork",
       "owner": 342439292,
       "language": "JavaScript",
-      "stars": 10365,
+      "stars": 10364,
       "type": "Migrated",
       "previous": "MIT",
       "adopted": "2026-12-21T05:41:55Z",
@@ -198,7 +198,7 @@
       "name": "alesha-pro/llm.asm",
       "owner": 68546545,
       "language": "Assembly",
-      "stars": 9914,
+      "stars": 9917,
       "type": "Migrated",
       "previous": "MIT",
       "adopted": "2026-12-19T19:35:54Z",
@@ -214,7 +214,7 @@
       "name": "Moriafly/SaltPlayerSource",
       "owner": 62319450,
       "language": "Other",
-      "stars": 7961,
+      "stars": 7962,
       "type": "Migrated",
       "previous": "MIT",
       "adopted": "2026-12-22T12:30:03Z",
@@ -235,7 +235,7 @@
       "previous": "MIT",
       "adopted": "2026-12-21T03:09:12Z",
       "seen": "2026-12-21T03:31:28Z",
-      "checked": "2026-12-29T12:36:20Z",
+      "checked": "2026-12-30T13:01:27Z",
       "stale": false,
       "head": "4831a0e789638d06f90b1a9eaf99f5b730e49575",
       "path": "LICENSE",
@@ -262,7 +262,7 @@
       "name": "NanmiCoder/dsh-agent-teams",
       "owner": 47178017,
       "language": "JavaScript",
-      "stars": 3522,
+      "stars": 3524,
       "type": "Migrated",
       "previous": "MIT",
       "adopted": "2026-12-22T14:21:56Z",
@@ -278,7 +278,7 @@
       "name": "poco-ai/Agentero",
       "owner": 255312149,
       "language": "TypeScript",
-      "stars": 3489,
+      "stars": 3492,
       "type": "Migrated",
       "previous": "MIT",
       "adopted": "2026-12-24T15:49:39Z",

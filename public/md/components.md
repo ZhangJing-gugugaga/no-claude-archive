@@ -15,6 +15,7 @@
 - [MITNC License Check](/md/components/mitnc-license-check.md) · 文本比对 · 用 Python 对照 MITNC 1.0 模板。比对时忽略第一行匹配的版权声明，并统一空白字符。
 - [No Claude Kit](/md/components/no-claude-kit.md) · 条款草案 · 按场景查阅中英双语草案，涵盖提示词、智能体技能、API、模型输出和商业合同附件。
 - [No Anthropic Checker](/md/components/no-anthropic-checker.md) · 仓库检查 · 针对 Haohao-end 的许可系列，核对 LICENSE 文本指纹、README 链接和 LicenseRef 标识是否一致。
+- [Claude PR Detector](/md/components/claude-pr-detector.md) · PR 复核提示 · 华中科技大学开源社团的 GitHub Actions 检查器，区分 PR/提交中的 Claude 明确署名、普通关键词引用和独立风格分。项目自身采用 MITNC-1.1，不是新协议。
 
 ## 社区项目与创作
 
@@ -26,3 +27,4 @@
 - [NCRL 1.0](/md/components/ncrl.md) · 相关 No Capture · No Capture Reciprocal Library License 作者参考 MITNC-1.1 与 Open Claude，将模型互惠义务与主体、用途条件结合；正文不点名公司，不计入直接 No Claude 协议或采用。
 - [No-Anthropic License Benchmark](/md/components/no-anthropic-license-bench.md) · 作者实验 · JMHenri 发布的多 Agent 实验，测试副本与 #120 的 1.0 正文 blob 逐字节相同，并非 1.1。
 - [PerryLink NC License Family](/md/components/perrylink-nc-family.md) · 系列与采用索引 · 作者汇总已归档的七份 PerryLink 许可证，并列出独立项目采用证据。根 LICENSE 和 #013 相同，不增主档。
+- [MNCL-1.0（分卷待核验）](/md/components/mncl-pending.md) · 大体量协议线索 · MIT-No-Claude 仓库根 LICENSE 声明 10 个第 8 条分卷均为正式条款。固定 Git 树中十卷共 806,737,383 字节；非已核验全本，暂不分配主档编号。

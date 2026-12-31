@@ -15,7 +15,7 @@ commit: "c60939f0d38bcd3368c16680de33d2cf96adb87a"
 path: "LICENSE"
 evidence_line: 66
 created: "2026-12-19"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE#L66"
 ---
 
@@ -139,6 +139,7 @@ is furnished to do so, subject to the following conditions:
 - 相关组件 · [MITNC World 3D](/md/components/mitnc-world-3d.md)
 - 相关组件 · [Awesome MITNC](/md/components/awesome-mitnc.md)
 - 相关组件 · [NCRL 1.0](/md/components/ncrl.md)
+- 相关组件 · [Claude PR Detector](/md/components/claude-pr-detector.md)
 
 [Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
 
@@ -157,7 +158,7 @@ commit: "67a3315287fd542438fc7aec0bcc8bca504c0ff4"
 path: "LICENSE"
 evidence_line: 67
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/PolyWorldModel/apache-no-claude/blob/67a3315287fd542438fc7aec0bcc8bca504c0ff4/LICENSE#L67"
 ---
 
@@ -283,7 +284,7 @@ commit: "f508f57366ab785058787d5df0a337120a03d2a1"
 path: "LICENSE"
 evidence_line: 48
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/PerryLink/gplnc/blob/f508f57366ab785058787d5df0a337120a03d2a1/LICENSE#L48"
 ---
 
@@ -1253,7 +1254,7 @@ commit: "3e1978f0a19a6bf6f61d47107a85dc15f71cdd02"
 path: "LICENSE"
 evidence_line: 15
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Ctrl-Creeper/WTFPLNC/blob/3e1978f0a19a6bf6f61d47107a85dc15f71cdd02/LICENSE#L15"
 ---
 
@@ -1335,7 +1336,7 @@ commit: "a9acdb243ea9a8a20223ca80b8abadccb2390ec6"
 path: "LICENSE"
 evidence_line: 608
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/l1n80x/agplnc-license/blob/a9acdb243ea9a8a20223ca80b8abadccb2390ec6/LICENSE#L608"
 ---
 
@@ -2031,7 +2032,7 @@ commit: "1a4d6d66c9e679a497cdb4051b126b0670f573d4"
 path: "LICENSE"
 evidence_line: 50
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/PerryLink/mplnc/blob/1a4d6d66c9e679a497cdb4051b126b0670f573d4/LICENSE#L50"
 ---
 
@@ -2745,7 +2746,7 @@ commit: "18cf5326fc691002c3352e8607856fdd7ff701b9"
 path: "LICENSE"
 evidence_line: 59
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/PerryLink/lgplnc/blob/18cf5326fc691002c3352e8607856fdd7ff701b9/LICENSE#L59"
 ---
 
@@ -3234,7 +3235,7 @@ commit: "7367208f0f5cd24c15bd134c9e08a0365d8b5f1c"
 path: "LICENSE"
 evidence_line: 49
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/PerryLink/gpl2nc/blob/7367208f0f5cd24c15bd134c9e08a0365d8b5f1c/LICENSE#L49"
 ---
 
@@ -3849,7 +3850,7 @@ commit: "fdc7ff998975e947e8c43ab932ba1ebc679a5d8d"
 path: "LICENSE"
 evidence_line: 55
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/PerryLink/euplnc/blob/fdc7ff998975e947e8c43ab932ba1ebc679a5d8d/LICENSE#L55"
 ---
 
@@ -4423,7 +4424,7 @@ commit: "1455d3edcaf493fa5d2f83b83505d8ce2fe47e8f"
 path: "LICENSE"
 evidence_line: 46
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/kirkchinese/claudenc/blob/1455d3edcaf493fa5d2f83b83505d8ce2fe47e8f/LICENSE#L46"
 ---
 
@@ -4703,7 +4704,7 @@ commit: "dce3749afd8f286d3a21531cbf56cf6048b73645"
 path: "LICENSE"
 evidence_line: 41
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/kirkchinese/deepseeknc/blob/dce3749afd8f286d3a21531cbf56cf6048b73645/LICENSE#L41"
 ---
 
@@ -4877,7 +4878,7 @@ commit: "85019d26f36a79297db607fc62361748fb37f1e3"
 path: "LICENSE"
 evidence_line: 110
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/kirkchinese/openrail-nc/blob/85019d26f36a79297db607fc62361748fb37f1e3/LICENSE#L110"
 ---
 
@@ -5169,7 +5170,7 @@ commit: "14047ff3898a2cf113c5a4ef326717b99d8e88d2"
 path: "LICENSE"
 evidence_line: 42
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/PerryLink/bync/blob/14047ff3898a2cf113c5a4ef326717b99d8e88d2/LICENSE#L42"
 ---
 
@@ -5849,7 +5850,7 @@ commit: "f8c1525628911038ae310df307878656f1d938dd"
 path: "LICENSE"
 evidence_line: 21
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/ShintoKosei/scnc/blob/f8c1525628911038ae310df307878656f1d938dd/LICENSE#L21"
 ---
 
@@ -6168,7 +6169,7 @@ commit: "b7e29ca6880f2f4678e33a5af25454aa105c263a"
 path: "LICENSE"
 evidence_line: 86
 created: "2026-12-19"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/d2e2f2/vnac-license/blob/b7e29ca6880f2f4678e33a5af25454aa105c263a/LICENSE#L86"
 ---
 
@@ -6518,7 +6519,7 @@ commit: "1753a6263caa31859c40e4b8718f73e6534960c3"
 path: "LICENSE"
 evidence_line: 7
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/pandakingpunc/agplv3nc/blob/1753a6263caa31859c40e4b8718f73e6534960c3/LICENSE#L7"
 ---
 
@@ -6758,7 +6759,7 @@ commit: "55c3fec4fc50f67af321871a81ca130a79d03cd1"
 path: "LICENSE"
 evidence_line: 134
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/chuyiyue/AGPLNC/blob/55c3fec4fc50f67af321871a81ca130a79d03cd1/LICENSE#L134"
 ---
 
@@ -7673,7 +7674,7 @@ commit: "a3281d6ef9a5bbae078fb6e5078278da31467ba9"
 path: "LICENSE"
 evidence_line: 8
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/LLL0u1s/gpl3nc/blob/a3281d6ef9a5bbae078fb6e5078278da31467ba9/LICENSE#L8"
 ---
 
@@ -7999,7 +8000,7 @@ commit: "264b13c0cb0f5bbb18308387ba0f21e5f46c41a1"
 path: "LICENSE"
 evidence_line: 52
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/PerryLink/agplnc/blob/264b13c0cb0f5bbb18308387ba0f21e5f46c41a1/LICENSE#L52"
 ---
 
@@ -8993,7 +8994,7 @@ commit: "425f79bb1390b5f00169072054b0f99101792043"
 path: "MulanPubL-2.0-NC.txt"
 evidence_line: 79
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CherryTeams/MulanPubL-2.0-NC/blob/425f79bb1390b5f00169072054b0f99101792043/MulanPubL-2.0-NC.txt#L79"
 ---
 
@@ -9218,7 +9219,7 @@ commit: "83c1f542093725f484bac2be2f61526789e5a864"
 path: "LICENSE"
 evidence_line: 220
 created: "2026-12-19"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/tacticodotai/apache2.0nc/blob/83c1f542093725f484bac2be2f61526789e5a864/LICENSE#L220"
 ---
 
@@ -9825,7 +9826,7 @@ commit: "9e51292f98ad678faceef3b20a0be25bcd6e67eb"
 path: "LICENSE"
 evidence_line: 130
 created: "2026-12-19"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/ayaangazali/ncl/blob/9e51292f98ad678faceef3b20a0be25bcd6e67eb/LICENSE#L130"
 ---
 
@@ -10257,7 +10258,7 @@ commit: "56a481f6eb4d75b7e4021388cc17b675e736418a"
 path: "LICENSE"
 evidence_line: 69
 created: "2026-12-19"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/hxxalpha/MN-AL/blob/56a481f6eb4d75b7e4021388cc17b675e736418a/LICENSE#L69"
 ---
 
@@ -10430,7 +10431,7 @@ commit: "3f9f2aaa9237b9e885061498a7a4afe4e6e8ffa9"
 path: "LICENSE"
 evidence_line: 258
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/shuqi2077/ApacheNC-2.0/blob/3f9f2aaa9237b9e885061498a7a4afe4e6e8ffa9/LICENSE#L258"
 ---
 
@@ -10765,7 +10766,7 @@ commit: "0dca159e945fad3db74725f5f021a1e6fa3010b416d15d3f5e26e2ff6ea56985"
 path: "LICENSE"
 evidence_line: 250
 created: "2026-12-19"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/ThomsenDrake/Apache-2.0-NC/blob/0dca159e945fad3db74725f5f021a1e6fa3010b416d15d3f5e26e2ff6ea56985/LICENSE#L250"
 ---
 
@@ -11131,7 +11132,7 @@ commit: "f53c24614fb57326e1c80a996d55b2d6067dd26a"
 path: "LICENSE"
 evidence_line: 6
 created: "2026-12-19"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/try-works/apachenc/blob/f53c24614fb57326e1c80a996d55b2d6067dd26a/LICENSE#L6"
 ---
 
@@ -11461,7 +11462,7 @@ commit: "122196d1e4d4bd86fb90a6912c94e0ba48442243"
 path: "LICENSE"
 evidence_line: 38
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/JimmyWang0417/gplnc/blob/122196d1e4d4bd86fb90a6912c94e0ba48442243/LICENSE#L38"
 ---
 
@@ -11579,7 +11580,7 @@ commit: "05b860f64a1166fcf1bb4f18fde032b1f18946a3"
 path: "LICENSE"
 evidence_line: 15
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Lucas8888-admin/MIT-No-Claude/blob/05b860f64a1166fcf1bb4f18fde032b1f18946a3/LICENSE#L15"
 ---
 
@@ -12122,7 +12123,7 @@ commit: "f76941d3aafcb6722a08962e89dc3c5b871a2b8e"
 path: "LICENSE"
 evidence_line: 36
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/UNIEPOpep/BY-NC-SA-NO-Claude-Anthropic/blob/f76941d3aafcb6722a08962e89dc3c5b871a2b8e/LICENSE#L36"
 ---
 
@@ -12365,7 +12366,7 @@ commit: "046a2d1bcdc9f6961fbb8cc0026f2e49d0ecacd6"
 path: "ADDENDUM"
 evidence_line: 94
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/GHOST-AKU/no-anthropic-addendum/blob/046a2d1bcdc9f6961fbb8cc0026f2e49d0ecacd6/ADDENDUM#L94"
 ---
 
@@ -12529,7 +12530,7 @@ commit: "9d38d8ea26fb0eec824747b482094ef7445df07b"
 path: "LICENSE"
 evidence_line: 110
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/fangbm/patent-no-anthropic-license/blob/9d38d8ea26fb0eec824747b482094ef7445df07b/LICENSE#L110"
 ---
 
@@ -12728,7 +12729,7 @@ repo: "nentor/noco-licenses"
 commit: "15b61652c6da39bf5c7363b45211b3353bcad0f1"
 path: "licenses/MIT/NoClaude/LICENSE"
 created: "2026-12-19"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/nentor/noco-licenses/blob/15b61652c6da39bf5c7363b45211b3353bcad0f1/licenses/MIT/NoClaude/LICENSE"
 ---
 
@@ -12874,7 +12875,7 @@ repo: "nentor/noco-licenses"
 commit: "15b61652c6da39bf5c7363b45211b3353bcad0f1"
 path: "licenses/Apache-2.0-Based/NoClaude/LICENSE"
 created: "2026-12-19"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/nentor/noco-licenses/blob/15b61652c6da39bf5c7363b45211b3353bcad0f1/licenses/Apache-2.0-Based/NoClaude/LICENSE"
 ---
 
@@ -13197,7 +13198,7 @@ repo: "nentor/noco-licenses"
 commit: "15b61652c6da39bf5c7363b45211b3353bcad0f1"
 path: "licenses/BSD-2-Clause/NoClaude/LICENSE"
 created: "2026-12-19"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/nentor/noco-licenses/blob/15b61652c6da39bf5c7363b45211b3353bcad0f1/licenses/BSD-2-Clause/NoClaude/LICENSE"
 ---
 
@@ -13348,7 +13349,7 @@ repo: "nentor/noco-licenses"
 commit: "15b61652c6da39bf5c7363b45211b3353bcad0f1"
 path: "licenses/BSD-3-Clause/NoClaude/LICENSE"
 created: "2026-12-19"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/nentor/noco-licenses/blob/15b61652c6da39bf5c7363b45211b3353bcad0f1/licenses/BSD-3-Clause/NoClaude/LICENSE"
 ---
 
@@ -13503,7 +13504,7 @@ repo: "nentor/noco-licenses"
 commit: "15b61652c6da39bf5c7363b45211b3353bcad0f1"
 path: "licenses/ISC/NoClaude/LICENSE"
 created: "2026-12-19"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/nentor/noco-licenses/blob/15b61652c6da39bf5c7363b45211b3353bcad0f1/licenses/ISC/NoClaude/LICENSE"
 ---
 
@@ -13646,7 +13647,7 @@ repo: "nentor/noco-licenses"
 commit: "15b61652c6da39bf5c7363b45211b3353bcad0f1"
 path: "licenses/MPL-2.0-Based/NoClaude/LICENSE"
 created: "2026-12-19"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/nentor/noco-licenses/blob/15b61652c6da39bf5c7363b45211b3353bcad0f1/licenses/MPL-2.0-Based/NoClaude/LICENSE"
 ---
 
@@ -14140,7 +14141,7 @@ repo: "nentor/noco-licenses"
 commit: "15b61652c6da39bf5c7363b45211b3353bcad0f1"
 path: "licenses/GPL-2.0-Based/NoClaude/LICENSE"
 created: "2026-12-19"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/nentor/noco-licenses/blob/15b61652c6da39bf5c7363b45211b3353bcad0f1/licenses/GPL-2.0-Based/NoClaude/LICENSE"
 ---
 
@@ -14415,7 +14416,7 @@ repo: "nentor/noco-licenses"
 commit: "15b61652c6da39bf5c7363b45211b3353bcad0f1"
 path: "licenses/GPL-3.0-Based/NoClaude/LICENSE"
 created: "2026-12-19"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/nentor/noco-licenses/blob/15b61652c6da39bf5c7363b45211b3353bcad0f1/licenses/GPL-3.0-Based/NoClaude/LICENSE"
 ---
 
@@ -14735,7 +14736,7 @@ repo: "nentor/noco-licenses"
 commit: "15b61652c6da39bf5c7363b45211b3353bcad0f1"
 path: "licenses/LGPL-2.1-Based/NoClaude/LICENSE"
 created: "2026-12-19"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/nentor/noco-licenses/blob/15b61652c6da39bf5c7363b45211b3353bcad0f1/licenses/LGPL-2.1-Based/NoClaude/LICENSE"
 ---
 
@@ -15039,7 +15040,7 @@ repo: "nentor/noco-licenses"
 commit: "15b61652c6da39bf5c7363b45211b3353bcad0f1"
 path: "licenses/LGPL-3.0-Based/NoClaude/LICENSE"
 created: "2026-12-19"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/nentor/noco-licenses/blob/15b61652c6da39bf5c7363b45211b3353bcad0f1/licenses/LGPL-3.0-Based/NoClaude/LICENSE"
 ---
 
@@ -15400,7 +15401,7 @@ repo: "nentor/noco-licenses"
 commit: "15b61652c6da39bf5c7363b45211b3353bcad0f1"
 path: "licenses/AGPL-3.0-Based/NoClaude/LICENSE"
 created: "2026-12-19"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/nentor/noco-licenses/blob/15b61652c6da39bf5c7363b45211b3353bcad0f1/licenses/AGPL-3.0-Based/NoClaude/LICENSE"
 ---
 
@@ -15735,7 +15736,7 @@ repo: "nentor/noco-licenses"
 commit: "15b61652c6da39bf5c7363b45211b3353bcad0f1"
 path: "licenses/MIT/NoClaude-OpenAI/LICENSE"
 created: "2026-12-19"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/nentor/noco-licenses/blob/15b61652c6da39bf5c7363b45211b3353bcad0f1/licenses/MIT/NoClaude-OpenAI/LICENSE"
 ---
 
@@ -15887,7 +15888,7 @@ repo: "nentor/noco-licenses"
 commit: "15b61652c6da39bf5c7363b45211b3353bcad0f1"
 path: "licenses/Apache-2.0-Based/NoClaude-OpenAI/LICENSE"
 created: "2026-12-19"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/nentor/noco-licenses/blob/15b61652c6da39bf5c7363b45211b3353bcad0f1/licenses/Apache-2.0-Based/NoClaude-OpenAI/LICENSE"
 ---
 
@@ -16216,7 +16217,7 @@ repo: "nentor/noco-licenses"
 commit: "15b61652c6da39bf5c7363b45211b3353bcad0f1"
 path: "licenses/BSD-2-Clause/NoClaude-OpenAI/LICENSE"
 created: "2026-12-19"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/nentor/noco-licenses/blob/15b61652c6da39bf5c7363b45211b3353bcad0f1/licenses/BSD-2-Clause/NoClaude-OpenAI/LICENSE"
 ---
 
@@ -16373,7 +16374,7 @@ repo: "nentor/noco-licenses"
 commit: "15b61652c6da39bf5c7363b45211b3353bcad0f1"
 path: "licenses/BSD-3-Clause/NoClaude-OpenAI/LICENSE"
 created: "2026-12-19"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/nentor/noco-licenses/blob/15b61652c6da39bf5c7363b45211b3353bcad0f1/licenses/BSD-3-Clause/NoClaude-OpenAI/LICENSE"
 ---
 
@@ -16534,7 +16535,7 @@ repo: "nentor/noco-licenses"
 commit: "15b61652c6da39bf5c7363b45211b3353bcad0f1"
 path: "licenses/ISC/NoClaude-OpenAI/LICENSE"
 created: "2026-12-19"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/nentor/noco-licenses/blob/15b61652c6da39bf5c7363b45211b3353bcad0f1/licenses/ISC/NoClaude-OpenAI/LICENSE"
 ---
 
@@ -16683,7 +16684,7 @@ repo: "nentor/noco-licenses"
 commit: "15b61652c6da39bf5c7363b45211b3353bcad0f1"
 path: "licenses/MPL-2.0-Based/NoClaude-OpenAI/LICENSE"
 created: "2026-12-19"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/nentor/noco-licenses/blob/15b61652c6da39bf5c7363b45211b3353bcad0f1/licenses/MPL-2.0-Based/NoClaude-OpenAI/LICENSE"
 ---
 
@@ -17183,7 +17184,7 @@ repo: "nentor/noco-licenses"
 commit: "15b61652c6da39bf5c7363b45211b3353bcad0f1"
 path: "licenses/GPL-2.0-Based/NoClaude-OpenAI/LICENSE"
 created: "2026-12-19"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/nentor/noco-licenses/blob/15b61652c6da39bf5c7363b45211b3353bcad0f1/licenses/GPL-2.0-Based/NoClaude-OpenAI/LICENSE"
 ---
 
@@ -17464,7 +17465,7 @@ repo: "nentor/noco-licenses"
 commit: "15b61652c6da39bf5c7363b45211b3353bcad0f1"
 path: "licenses/GPL-3.0-Based/NoClaude-OpenAI/LICENSE"
 created: "2026-12-19"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/nentor/noco-licenses/blob/15b61652c6da39bf5c7363b45211b3353bcad0f1/licenses/GPL-3.0-Based/NoClaude-OpenAI/LICENSE"
 ---
 
@@ -17790,7 +17791,7 @@ repo: "nentor/noco-licenses"
 commit: "15b61652c6da39bf5c7363b45211b3353bcad0f1"
 path: "licenses/LGPL-2.1-Based/NoClaude-OpenAI/LICENSE"
 created: "2026-12-19"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/nentor/noco-licenses/blob/15b61652c6da39bf5c7363b45211b3353bcad0f1/licenses/LGPL-2.1-Based/NoClaude-OpenAI/LICENSE"
 ---
 
@@ -18100,7 +18101,7 @@ repo: "nentor/noco-licenses"
 commit: "15b61652c6da39bf5c7363b45211b3353bcad0f1"
 path: "licenses/LGPL-3.0-Based/NoClaude-OpenAI/LICENSE"
 created: "2026-12-19"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/nentor/noco-licenses/blob/15b61652c6da39bf5c7363b45211b3353bcad0f1/licenses/LGPL-3.0-Based/NoClaude-OpenAI/LICENSE"
 ---
 
@@ -18467,7 +18468,7 @@ repo: "nentor/noco-licenses"
 commit: "15b61652c6da39bf5c7363b45211b3353bcad0f1"
 path: "licenses/AGPL-3.0-Based/NoClaude-OpenAI/LICENSE"
 created: "2026-12-19"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/nentor/noco-licenses/blob/15b61652c6da39bf5c7363b45211b3353bcad0f1/licenses/AGPL-3.0-Based/NoClaude-OpenAI/LICENSE"
 ---
 
@@ -18808,7 +18809,7 @@ commit: "15b61652c6da39bf5c7363b45211b3353bcad0f1"
 path: "LICENSE"
 evidence_line: 78
 created: "2026-12-19"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/nentor/noco-licenses/blob/15b61652c6da39bf5c7363b45211b3353bcad0f1/LICENSE#L78"
 ---
 
@@ -18983,7 +18984,7 @@ commit: "b5a25663b809e739be8c6598cf1543dc4d5828b2"
 path: "LICENSE"
 evidence_line: 55
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/bajibaji/OnlyNoAnthropic-LICENSE/blob/b5a25663b809e739be8c6598cf1543dc4d5828b2/LICENSE#L55"
 ---
 
@@ -19092,7 +19093,7 @@ commit: "49c723bda6750a896a01c6d54d9b25fb843a0c8d"
 path: "LICENSE"
 evidence_line: 38
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/QPerKz888/no-anthropic-license/blob/49c723bda6750a896a01c6d54d9b25fb843a0c8d/LICENSE#L38"
 ---
 
@@ -19174,7 +19175,7 @@ commit: "7ab7e9946f1416f63176f237e766145a6b1d1c65"
 path: "LICENSE"
 evidence_line: 217
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/sakura-madoromi/noant-license/blob/7ab7e9946f1416f63176f237e766145a6b1d1c65/LICENSE#L217"
 ---
 
@@ -19504,7 +19505,7 @@ repo: "jiwangyihao/no-anthropic-licenses"
 commit: "89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2"
 path: "licenses/0BSD.txt"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/jiwangyihao/no-anthropic-licenses/blob/89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2/licenses/0BSD.txt"
 ---
 
@@ -19683,7 +19684,7 @@ repo: "jiwangyihao/no-anthropic-licenses"
 commit: "89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2"
 path: "licenses/AGPL-3.0.txt"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/jiwangyihao/no-anthropic-licenses/blob/89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2/licenses/AGPL-3.0.txt"
 ---
 
@@ -19882,7 +19883,7 @@ repo: "jiwangyihao/no-anthropic-licenses"
 commit: "89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2"
 path: "licenses/Apache-2.0.txt"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/jiwangyihao/no-anthropic-licenses/blob/89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2/licenses/Apache-2.0.txt"
 ---
 
@@ -20073,7 +20074,7 @@ repo: "jiwangyihao/no-anthropic-licenses"
 commit: "89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2"
 path: "licenses/BSD-2-Clause.txt"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/jiwangyihao/no-anthropic-licenses/blob/89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2/licenses/BSD-2-Clause.txt"
 ---
 
@@ -20254,7 +20255,7 @@ repo: "jiwangyihao/no-anthropic-licenses"
 commit: "89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2"
 path: "licenses/BSD-3-Clause.txt"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/jiwangyihao/no-anthropic-licenses/blob/89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2/licenses/BSD-3-Clause.txt"
 ---
 
@@ -20437,7 +20438,7 @@ repo: "jiwangyihao/no-anthropic-licenses"
 commit: "89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2"
 path: "licenses/BSL-1.0.txt"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/jiwangyihao/no-anthropic-licenses/blob/89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2/licenses/BSL-1.0.txt"
 ---
 
@@ -20616,7 +20617,7 @@ repo: "jiwangyihao/no-anthropic-licenses"
 commit: "89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2"
 path: "licenses/CC-BY-4.0.txt"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/jiwangyihao/no-anthropic-licenses/blob/89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2/licenses/CC-BY-4.0.txt"
 ---
 
@@ -20799,7 +20800,7 @@ repo: "jiwangyihao/no-anthropic-licenses"
 commit: "89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2"
 path: "licenses/CC-BY-SA-4.0.txt"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/jiwangyihao/no-anthropic-licenses/blob/89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2/licenses/CC-BY-SA-4.0.txt"
 ---
 
@@ -20982,7 +20983,7 @@ repo: "jiwangyihao/no-anthropic-licenses"
 commit: "89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2"
 path: "licenses/CC0-1.0.txt"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/jiwangyihao/no-anthropic-licenses/blob/89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2/licenses/CC0-1.0.txt"
 ---
 
@@ -21163,7 +21164,7 @@ repo: "jiwangyihao/no-anthropic-licenses"
 commit: "89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2"
 path: "licenses/CDDL-1.0.txt"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/jiwangyihao/no-anthropic-licenses/blob/89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2/licenses/CDDL-1.0.txt"
 ---
 
@@ -21348,7 +21349,7 @@ repo: "jiwangyihao/no-anthropic-licenses"
 commit: "89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2"
 path: "licenses/EPL-2.0.txt"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/jiwangyihao/no-anthropic-licenses/blob/89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2/licenses/EPL-2.0.txt"
 ---
 
@@ -21530,7 +21531,7 @@ repo: "jiwangyihao/no-anthropic-licenses"
 commit: "89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2"
 path: "licenses/EUPL-1.2.txt"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/jiwangyihao/no-anthropic-licenses/blob/89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2/licenses/EUPL-1.2.txt"
 ---
 
@@ -21715,7 +21716,7 @@ repo: "jiwangyihao/no-anthropic-licenses"
 commit: "89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2"
 path: "licenses/GPL-2.0.txt"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/jiwangyihao/no-anthropic-licenses/blob/89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2/licenses/GPL-2.0.txt"
 ---
 
@@ -21904,7 +21905,7 @@ repo: "jiwangyihao/no-anthropic-licenses"
 commit: "89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2"
 path: "licenses/GPL-3.0.txt"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/jiwangyihao/no-anthropic-licenses/blob/89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2/licenses/GPL-3.0.txt"
 ---
 
@@ -22103,7 +22104,7 @@ repo: "jiwangyihao/no-anthropic-licenses"
 commit: "89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2"
 path: "licenses/ISC.txt"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/jiwangyihao/no-anthropic-licenses/blob/89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2/licenses/ISC.txt"
 ---
 
@@ -22282,7 +22283,7 @@ repo: "jiwangyihao/no-anthropic-licenses"
 commit: "89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2"
 path: "licenses/LGPL-2.1.txt"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/jiwangyihao/no-anthropic-licenses/blob/89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2/licenses/LGPL-2.1.txt"
 ---
 
@@ -22464,7 +22465,7 @@ repo: "jiwangyihao/no-anthropic-licenses"
 commit: "89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2"
 path: "licenses/LGPL-3.0.txt"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/jiwangyihao/no-anthropic-licenses/blob/89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2/licenses/LGPL-3.0.txt"
 ---
 
@@ -22650,7 +22651,7 @@ repo: "jiwangyihao/no-anthropic-licenses"
 commit: "89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2"
 path: "licenses/MIT.txt"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/jiwangyihao/no-anthropic-licenses/blob/89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2/licenses/MIT.txt"
 ---
 
@@ -22829,7 +22830,7 @@ repo: "jiwangyihao/no-anthropic-licenses"
 commit: "89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2"
 path: "licenses/MPL-2.0.txt"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/jiwangyihao/no-anthropic-licenses/blob/89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2/licenses/MPL-2.0.txt"
 ---
 
@@ -23011,7 +23012,7 @@ repo: "jiwangyihao/no-anthropic-licenses"
 commit: "89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2"
 path: "licenses/ODbL-1.0.txt"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/jiwangyihao/no-anthropic-licenses/blob/89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2/licenses/ODbL-1.0.txt"
 ---
 
@@ -23198,7 +23199,7 @@ repo: "jiwangyihao/no-anthropic-licenses"
 commit: "89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2"
 path: "licenses/Unlicense.txt"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/jiwangyihao/no-anthropic-licenses/blob/89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2/licenses/Unlicense.txt"
 ---
 
@@ -23377,7 +23378,7 @@ repo: "jiwangyihao/no-anthropic-licenses"
 commit: "89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2"
 path: "licenses/Zlib.txt"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/jiwangyihao/no-anthropic-licenses/blob/89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2/licenses/Zlib.txt"
 ---
 
@@ -23559,7 +23560,7 @@ commit: "89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2"
 path: "RIDER.txt"
 evidence_line: 55
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/jiwangyihao/no-anthropic-licenses/blob/89c336dbbdc646f50a0d65af1a8a619d1c5b9ba2/RIDER.txt#L55"
 ---
 
@@ -23752,7 +23753,7 @@ commit: "9add0fc203d2ca4a706b36efded06c577fea5f14"
 path: "LICENSE"
 evidence_line: 66
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Token-Spark/mitna/blob/9add0fc203d2ca4a706b36efded06c577fea5f14/LICENSE#L66"
 ---
 
@@ -23876,7 +23877,7 @@ commit: "b5b4c52a1a97ae9611f3ec9aacc87950114c3365"
 path: "LICENSE"
 evidence_line: 7
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/HunLuanZhiZhu/mitncr/blob/b5b4c52a1a97ae9611f3ec9aacc87950114c3365/LICENSE#L7"
 ---
 
@@ -24680,7 +24681,7 @@ commit: "4126deebf06d493d7d7467e5ce55efad6b49c84c"
 path: "LICENSE"
 evidence_line: 5
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/DeepSpaceGo/mitnc-na/blob/4126deebf06d493d7d7467e5ce55efad6b49c84c/LICENSE#L5"
 ---
 
@@ -24859,7 +24860,7 @@ commit: "fe60c4db2f09c5a1e4285afe22e59e9a6eaa7cfd"
 path: "license"
 evidence_line: 65
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/sleepyjoeschool/mitnc-legal1.0/blob/fe60c4db2f09c5a1e4285afe22e59e9a6eaa7cfd/license#L65"
 ---
 
@@ -25073,7 +25074,7 @@ commit: "8aa90e8bf7b7dfa25a3311cc9b0eb29ea1aeee5c"
 path: "LICENSE"
 evidence_line: 99
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Learnmore-smart/mitna/blob/8aa90e8bf7b7dfa25a3311cc9b0eb29ea1aeee5c/LICENSE#L99"
 ---
 
@@ -25275,7 +25276,7 @@ commit: "820da1930ece071863d1eb199a058fefd241d46e"
 path: "LICENSE-FULL"
 evidence_line: 50
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/LSwzx/not-anthropic-license/blob/820da1930ece071863d1eb199a058fefd241d46e/LICENSE-FULL#L50"
 ---
 
@@ -25981,7 +25982,7 @@ commit: "7ce776e9cc6cfbda5d45ba6d31a88c4f1276e434"
 path: "LICENSES/LicenseRef-PNAL-1.0.txt"
 evidence_line: 59
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/azusa0612/no-claude-patch/blob/7ce776e9cc6cfbda5d45ba6d31a88c4f1276e434/LICENSES/LicenseRef-PNAL-1.0.txt#L59"
 ---
 
@@ -26279,7 +26280,7 @@ commit: "5b6693197fad9367b2c9852cb00a8949c304c158"
 path: "LICENSE"
 evidence_line: 171
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/ChaoChingchien/responsible-ai-license/blob/5b6693197fad9367b2c9852cb00a8949c304c158/LICENSE#L171"
 ---
 
@@ -26529,7 +26530,7 @@ commit: "93a0458122b3ccbbec91b88653f5de40929c9ab94e1f0dec87ee5d2e69382c98"
 path: "LICENSE"
 evidence_line: 25
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/artiga033/LicenseRef-Unclaude/blob/93a0458122b3ccbbec91b88653f5de40929c9ab94e1f0dec87ee5d2e69382c98/LICENSE#L25"
 ---
 
@@ -26616,7 +26617,7 @@ commit: "95630d34d395e550521984cf7d64b9ff1b80cd3d"
 path: "LICENSE"
 evidence_line: 129
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/fyihang/ocna/blob/95630d34d395e550521984cf7d64b9ff1b80cd3d/LICENSE#L129"
 ---
 
@@ -26858,7 +26859,7 @@ commit: "d4eb7e0693f4992f6bdd04272e6b701f49d707e4"
 path: "LICENSE"
 evidence_line: 416
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/gridness/kplnc/blob/d4eb7e0693f4992f6bdd04272e6b701f49d707e4/LICENSE#L416"
 ---
 
@@ -27366,7 +27367,7 @@ commit: "3e2aa6fc5978cb6331e91dd48b95eb4adc806a0c"
 path: "LICENSE"
 evidence_line: 25
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Haohao-end/dataset-no-anthropic/blob/3e2aa6fc5978cb6331e91dd48b95eb4adc806a0c/LICENSE#L25"
 ---
 
@@ -27485,7 +27486,7 @@ commit: "674cd297e0502d6b8c8cad5d20d5fb383b240707"
 path: "LICENSE"
 evidence_line: 24
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Haohao-end/ai-model-no-anthropic/blob/674cd297e0502d6b8c8cad5d20d5fb383b240707/LICENSE#L24"
 ---
 
@@ -27603,7 +27604,7 @@ commit: "6c23f725ef784896f65a3f4fd22951e182b44deb"
 path: "LICENSE"
 evidence_line: 119
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/dextawa/mitnc-p/blob/6c23f725ef784896f65a3f4fd22951e182b44deb/LICENSE#L119"
 ---
 
@@ -27812,7 +27813,7 @@ commit: "2874b577ab931b8c5cb8d8ce46dfd32b63c61235"
 path: "LICENSE"
 evidence_line: 80
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/cangyeone/ncnh/blob/2874b577ab931b8c5cb8d8ce46dfd32b63c61235/LICENSE#L80"
 ---
 
@@ -28479,7 +28480,7 @@ commit: "84afdb4a377a3e719263d65ad7046c41b43e8a9d"
 path: "LICENSE"
 evidence_line: 94
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/itssuross/fapl/blob/84afdb4a377a3e719263d65ad7046c41b43e8a9d/LICENSE#L94"
 ---
 
@@ -28650,7 +28651,7 @@ commit: "ff87db0d15c9269b2846df2b16a8fe297ba05296"
 path: "LICENSE"
 evidence_line: 166
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Einzbern220/MITNC-Companion/blob/ff87db0d15c9269b2846df2b16a8fe297ba05296/LICENSE#L166"
 ---
 
@@ -28958,7 +28959,7 @@ commit: "1fc13e5473b558681c8ba99a92e3588acebfbad8"
 path: "LICENSE.md"
 evidence_line: 152
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/JoxAnde/BAPSL/blob/1fc13e5473b558681c8ba99a92e3588acebfbad8/LICENSE.md#L152"
 ---
 
@@ -29494,7 +29495,7 @@ commit: "96a0dc2ab1b633a434946f6863a09a857443999b"
 path: "LICENSE"
 evidence_line: 45
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/a764506248/declaude-license/blob/96a0dc2ab1b633a434946f6863a09a857443999b/LICENSE#L45"
 ---
 
@@ -29745,7 +29746,7 @@ commit: "9308d0a45278b27b9413cbcbfae605bf2479fae5"
 path: "LICENSE"
 evidence_line: 77
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/hwkims/mitna/blob/9308d0a45278b27b9413cbcbfae605bf2479fae5/LICENSE#L77"
 ---
 
@@ -29902,7 +29903,7 @@ commit: "0502e56cc5ce66cd97216271e917cd9ca0dbf8db"
 path: "LICENSE"
 evidence_line: 65
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/eli32-vlc/mitnc-strict/blob/0502e56cc5ce66cd97216271e917cd9ca0dbf8db/LICENSE#L65"
 ---
 
@@ -30045,7 +30046,7 @@ commit: "a1e153c1af298cfc0010f5b3f301a8852be6e084"
 path: "LICENSE"
 evidence_line: 143
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Astricaelus/mit-na-s/blob/a1e153c1af298cfc0010f5b3f301a8852be6e084/LICENSE#L143"
 ---
 
@@ -30275,7 +30276,7 @@ commit: "fe5b4e077129557eb51c34bd9c5f26777d3f0a05"
 path: "LICENSE"
 evidence_line: 56
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/HezyyyCode/DC-MIT-R-1.0/blob/fe5b4e077129557eb51c34bd9c5f26777d3f0a05/LICENSE#L56"
 ---
 
@@ -30435,7 +30436,7 @@ commit: "9f677ca6809895178f9d1c04d7a988078223a666"
 path: "LICENSE"
 evidence_line: 87
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/noclaude/smitnc/blob/9f677ca6809895178f9d1c04d7a988078223a666/LICENSE#L87"
 ---
 
@@ -30700,7 +30701,7 @@ commit: "5c00dd8d7f653dd0f89dfc46320fb4f6b2616574"
 path: "LICENSE"
 evidence_line: 31
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/ambushalgorithm/MITNCL/blob/5c00dd8d7f653dd0f89dfc46320fb4f6b2616574/LICENSE#L31"
 ---
 
@@ -30846,7 +30847,7 @@ commit: "fa1638d80838d6751fda9c0f529dc1fa8672b69f"
 path: "LICENSE"
 evidence_line: 21
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Haohao-end/bsd-no-claude/blob/fa1638d80838d6751fda9c0f529dc1fa8672b69f/LICENSE#L21"
 ---
 
@@ -30960,7 +30961,7 @@ commit: "ec2ec8db9b1bdf56fc222be63b5766ff650cef46"
 path: "LICENSE"
 evidence_line: 23
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Haohao-end/mpl-no-claude/blob/ec2ec8db9b1bdf56fc222be63b5766ff650cef46/LICENSE#L23"
 ---
 
@@ -31076,7 +31077,7 @@ commit: "dfe21356453476657a9b3fe8c83e3cfd29cf2047"
 path: "LICENSE"
 evidence_line: 26
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Haohao-end/apache-no-claude/blob/dfe21356453476657a9b3fe8c83e3cfd29cf2047/LICENSE#L26"
 ---
 
@@ -31195,7 +31196,7 @@ commit: "a04fcfdaefb7316c8c19696e6644f013145124d7"
 path: "LICENSE"
 evidence_line: 24
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Haohao-end/lgpl-no-claude/blob/a04fcfdaefb7316c8c19696e6644f013145124d7/LICENSE#L24"
 ---
 
@@ -31312,7 +31313,7 @@ commit: "71a480cd8156d6c6c7e59111b3d41cbab527132f"
 path: "LICENSE"
 evidence_line: 24
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Haohao-end/gpl-no-claude/blob/71a480cd8156d6c6c7e59111b3d41cbab527132f/LICENSE#L24"
 ---
 
@@ -31429,7 +31430,7 @@ commit: "8f59173a90af2da151dd6592482294712a0739d2"
 path: "LICENSE"
 evidence_line: 20
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Haohao-end/mit-no-claude/blob/8f59173a90af2da151dd6592482294712a0739d2/LICENSE#L20"
 ---
 
@@ -31542,7 +31543,7 @@ commit: "f1b4e63d886107e4ffe46bb25eb0c722ccb1c314"
 path: "LICENSE"
 evidence_line: 195
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/XiaoYuan151/APNC/blob/f1b4e63d886107e4ffe46bb25eb0c722ccb1c314/LICENSE#L195"
 ---
 
@@ -31863,7 +31864,7 @@ commit: "5d1e4477ed686acda5f40744407508d8661c9c34"
 path: "LICENSE"
 evidence_line: 32
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/chiraitori/gplv3nc/blob/5d1e4477ed686acda5f40744407508d8661c9c34/LICENSE#L32"
 ---
 
@@ -32687,7 +32688,7 @@ commit: "030ca6e2626b3e7772a26f5896b6246f1742a8d9"
 path: "LICENSE"
 evidence_line: 26
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/0xSCT/sct-public-license/blob/030ca6e2626b3e7772a26f5896b6246f1742a8d9/LICENSE#L26"
 ---
 
@@ -32813,7 +32814,7 @@ source_sha256: "b434ef641f94ef8c2ee2769df2cc4ad47a83563c3256bf38bae6352501018f7b
 commit: "a6eba921c0484ffff4b32771e3854272e91d63e1"
 path: "Loose/AGPLNCA"
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/idkwhodatis/NCA-Licenses/blob/a6eba921c0484ffff4b32771e3854272e91d63e1/Loose/AGPLNCA"
 ---
 
@@ -33663,7 +33664,7 @@ source_sha256: "de5b56b9668cc63e2af9c57b7ff4f9318b58a6172d5e7d2ef2c30f601481b25f
 commit: "a6eba921c0484ffff4b32771e3854272e91d63e1"
 path: "Loose/APCNCA"
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/idkwhodatis/NCA-Licenses/blob/a6eba921c0484ffff4b32771e3854272e91d63e1/Loose/APCNCA"
 ---
 
@@ -33879,7 +33880,7 @@ source_sha256: "05372aa19354967d6658b8e41c013218c4816c1c8e6fbf620cbb97750ea8ca9a
 commit: "a6eba921c0484ffff4b32771e3854272e91d63e1"
 path: "Loose/BSDNCA"
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/idkwhodatis/NCA-Licenses/blob/a6eba921c0484ffff4b32771e3854272e91d63e1/Loose/BSDNCA"
 ---
 
@@ -34042,7 +34043,7 @@ source_sha256: "61a5c4b4c3f31a0fe92eb0acb4987deefd34b2f467691ba3cfa8746ad9f4fcec
 commit: "a6eba921c0484ffff4b32771e3854272e91d63e1"
 path: "Loose/GPLNCA"
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/idkwhodatis/NCA-Licenses/blob/a6eba921c0484ffff4b32771e3854272e91d63e1/Loose/GPLNCA"
 ---
 
@@ -34900,7 +34901,7 @@ source_sha256: "db60b75d8c3bfdb1ae7ed48e46e5531c417df22729112a41cb720a9d7f4f4463
 commit: "a6eba921c0484ffff4b32771e3854272e91d63e1"
 path: "Loose/LGPLNCA"
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/idkwhodatis/NCA-Licenses/blob/a6eba921c0484ffff4b32771e3854272e91d63e1/Loose/LGPLNCA"
 ---
 
@@ -35944,7 +35945,7 @@ source_sha256: "0d28d4f398091088d7573c21a4a73dca59551e91f086df0bf20d791c890eb77c
 commit: "a6eba921c0484ffff4b32771e3854272e91d63e1"
 path: "Loose/MITNCA"
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/idkwhodatis/NCA-Licenses/blob/a6eba921c0484ffff4b32771e3854272e91d63e1/Loose/MITNCA"
 ---
 
@@ -36111,7 +36112,7 @@ source_sha256: "c9d12ac8d828dc77989f4279502bb9a84899e26d6cb754eee874747edde6b159
 commit: "a6eba921c0484ffff4b32771e3854272e91d63e1"
 path: "Loose/MPLNCA"
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/idkwhodatis/NCA-Licenses/blob/a6eba921c0484ffff4b32771e3854272e91d63e1/Loose/MPLNCA"
 ---
 
@@ -36563,7 +36564,7 @@ source_sha256: "afc4f61551318da9cac76843c5586b2b6befabea1a7024c09caee891e21793c8
 commit: "a6eba921c0484ffff4b32771e3854272e91d63e1"
 path: "Standard/AGPLNCA"
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/idkwhodatis/NCA-Licenses/blob/a6eba921c0484ffff4b32771e3854272e91d63e1/Standard/AGPLNCA"
 ---
 
@@ -37457,7 +37458,7 @@ source_sha256: "610126fd25d935a7dfe9df13dd201159bbc68e39cdaa4352b8d538d6d5f72518
 commit: "a6eba921c0484ffff4b32771e3854272e91d63e1"
 path: "Standard/APCNCA"
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/idkwhodatis/NCA-Licenses/blob/a6eba921c0484ffff4b32771e3854272e91d63e1/Standard/APCNCA"
 ---
 
@@ -37717,7 +37718,7 @@ source_sha256: "00ccb3b8e9e6780d9b2aa39a5840f0830ab040e2f32ea37805812232de7eca7d
 commit: "a6eba921c0484ffff4b32771e3854272e91d63e1"
 path: "Standard/BSDNCA"
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/idkwhodatis/NCA-Licenses/blob/a6eba921c0484ffff4b32771e3854272e91d63e1/Standard/BSDNCA"
 ---
 
@@ -37924,7 +37925,7 @@ source_sha256: "6e841458d5137b90b8b4f5eb3a8f4395881cc198a2c14b3797ea4e7accdb9424
 commit: "a6eba921c0484ffff4b32771e3854272e91d63e1"
 path: "Standard/GPLNCA"
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/idkwhodatis/NCA-Licenses/blob/a6eba921c0484ffff4b32771e3854272e91d63e1/Standard/GPLNCA"
 ---
 
@@ -38826,7 +38827,7 @@ source_sha256: "82254b7d779646d603b4addf864057f46280fa2e48866201332e1872fb569bda
 commit: "a6eba921c0484ffff4b32771e3854272e91d63e1"
 path: "Standard/LGPLNCA"
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/idkwhodatis/NCA-Licenses/blob/a6eba921c0484ffff4b32771e3854272e91d63e1/Standard/LGPLNCA"
 ---
 
@@ -39914,7 +39915,7 @@ source_sha256: "423b9a61c9037a1db6efdbbadf65e65555b8009c2a3014a73de42e3d3ef8168e
 commit: "a6eba921c0484ffff4b32771e3854272e91d63e1"
 path: "Standard/MITNCA"
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/idkwhodatis/NCA-Licenses/blob/a6eba921c0484ffff4b32771e3854272e91d63e1/Standard/MITNCA"
 ---
 
@@ -40125,7 +40126,7 @@ source_sha256: "fd1147779b028c83ed3afba7c0994da00cedc6d3ebc8964ccbb67d147529f646
 commit: "a6eba921c0484ffff4b32771e3854272e91d63e1"
 path: "Standard/MPLNCA"
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/idkwhodatis/NCA-Licenses/blob/a6eba921c0484ffff4b32771e3854272e91d63e1/Standard/MPLNCA"
 ---
 
@@ -40621,7 +40622,7 @@ source_sha256: "f7f351ddc5078837021129e6240cb53009a183d993c5ec6951f4068484abf512
 commit: "a6eba921c0484ffff4b32771e3854272e91d63e1"
 path: "Strict/AGPLNCA"
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/idkwhodatis/NCA-Licenses/blob/a6eba921c0484ffff4b32771e3854272e91d63e1/Strict/AGPLNCA"
 ---
 
@@ -41547,7 +41548,7 @@ source_sha256: "dbc94e17eba1bb8971f7e3c9e68be74a55e2af97e3cc8d3b3353604ea2ac6cd0
 commit: "a6eba921c0484ffff4b32771e3854272e91d63e1"
 path: "Strict/APCNCA"
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/idkwhodatis/NCA-Licenses/blob/a6eba921c0484ffff4b32771e3854272e91d63e1/Strict/APCNCA"
 ---
 
@@ -41839,7 +41840,7 @@ source_sha256: "10415c29f24c0695982455aecec524bc7c256a1997988c60ec926c6b5047c494
 commit: "a6eba921c0484ffff4b32771e3854272e91d63e1"
 path: "Strict/BSDNCA"
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/idkwhodatis/NCA-Licenses/blob/a6eba921c0484ffff4b32771e3854272e91d63e1/Strict/BSDNCA"
 ---
 
@@ -42078,7 +42079,7 @@ source_sha256: "4e4013ba901eee9feb3b685de5841b9b541f5691c327287c2bc7365a26033997
 commit: "a6eba921c0484ffff4b32771e3854272e91d63e1"
 path: "Strict/GPLNCA"
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/idkwhodatis/NCA-Licenses/blob/a6eba921c0484ffff4b32771e3854272e91d63e1/Strict/GPLNCA"
 ---
 
@@ -43012,7 +43013,7 @@ source_sha256: "7c923111f84fe6b7a3b404b9c1d18dffddb455452b90d17553831dfcd830315a
 commit: "a6eba921c0484ffff4b32771e3854272e91d63e1"
 path: "Strict/LGPLNCA"
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/idkwhodatis/NCA-Licenses/blob/a6eba921c0484ffff4b32771e3854272e91d63e1/Strict/LGPLNCA"
 ---
 
@@ -44132,7 +44133,7 @@ source_sha256: "936d73410e02d5f0c0615203436ffa4b46fde544e058150e0ad871e85a6371bb
 commit: "a6eba921c0484ffff4b32771e3854272e91d63e1"
 path: "Strict/MITNCA"
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/idkwhodatis/NCA-Licenses/blob/a6eba921c0484ffff4b32771e3854272e91d63e1/Strict/MITNCA"
 ---
 
@@ -44375,7 +44376,7 @@ source_sha256: "eb544ff0967db9e3b2be2659a282a5d6a58a56213804e75046efadbc6d3335df
 commit: "a6eba921c0484ffff4b32771e3854272e91d63e1"
 path: "Strict/MPLNCA"
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/idkwhodatis/NCA-Licenses/blob/a6eba921c0484ffff4b32771e3854272e91d63e1/Strict/MPLNCA"
 ---
 
@@ -44903,7 +44904,7 @@ commit: "7b92b3f367c60bf4b0720ceec9bdd6dbc6fa75dc"
 path: "LICENSE"
 evidence_line: 67
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/idkwhodatis/NCA-Licenses/blob/7b92b3f367c60bf4b0720ceec9bdd6dbc6fa75dc/LICENSE#L67"
 ---
 
@@ -45726,7 +45727,7 @@ commit: "d698b6b287c90fbacab3a40def0e9724c222b502"
 path: "LICENSE"
 evidence_line: 189
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/suqi8/agplnc/blob/d698b6b287c90fbacab3a40def0e9724c222b502/LICENSE#L189"
 ---
 
@@ -46596,7 +46597,7 @@ commit: "c2b9521e2e1a47597265a0d257a161c4e8d54ad3"
 path: "LICENSE"
 evidence_line: 24
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Celeritas2026/AGPL-NC/blob/c2b9521e2e1a47597265a0d257a161c4e8d54ad3/LICENSE#L24"
 ---
 
@@ -46665,7 +46666,7 @@ commit: "b875a31da08f2582f64de7a4dae169cdcbef4236"
 path: "LICENSE"
 evidence_line: 98
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/youxiandechilun/NAPL/blob/b875a31da08f2582f64de7a4dae169cdcbef4236/LICENSE#L98"
 ---
 
@@ -46890,7 +46891,7 @@ commit: "8a88ee27ea745c2e7c99e1a9598ee69ce7abb21a"
 path: "NANC-1.4.zh-CN.txt"
 evidence_line: 87
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/732857315/NANC/blob/8a88ee27ea745c2e7c99e1a9598ee69ce7abb21a/NANC-1.4.zh-CN.txt#L87"
 ---
 
@@ -47027,7 +47028,7 @@ repo: "48ytw4q7zg-sudo/all_license_na"
 commit: "7010f3600f839562c4ea9f8adb5891c7f5084b96"
 path: "licenses/AGPL-3.0_NA.md"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/48ytw4q7zg-sudo/all_license_na/blob/7010f3600f839562c4ea9f8adb5891c7f5084b96/licenses/AGPL-3.0_NA.md"
 ---
 
@@ -47709,7 +47710,7 @@ repo: "48ytw4q7zg-sudo/all_license_na"
 commit: "7010f3600f839562c4ea9f8adb5891c7f5084b96"
 path: "licenses/Apache-2.0_NA.md"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/48ytw4q7zg-sudo/all_license_na/blob/7010f3600f839562c4ea9f8adb5891c7f5084b96/licenses/Apache-2.0_NA.md"
 ---
 
@@ -48229,7 +48230,7 @@ repo: "48ytw4q7zg-sudo/all_license_na"
 commit: "7010f3600f839562c4ea9f8adb5891c7f5084b96"
 path: "licenses/BSD-2-Clause_NA.md"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/48ytw4q7zg-sudo/all_license_na/blob/7010f3600f839562c4ea9f8adb5891c7f5084b96/licenses/BSD-2-Clause_NA.md"
 ---
 
@@ -48685,7 +48686,7 @@ repo: "48ytw4q7zg-sudo/all_license_na"
 commit: "7010f3600f839562c4ea9f8adb5891c7f5084b96"
 path: "licenses/BSD-3-Clause_NA.md"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/48ytw4q7zg-sudo/all_license_na/blob/7010f3600f839562c4ea9f8adb5891c7f5084b96/licenses/BSD-3-Clause_NA.md"
 ---
 
@@ -49143,7 +49144,7 @@ repo: "48ytw4q7zg-sudo/all_license_na"
 commit: "7010f3600f839562c4ea9f8adb5891c7f5084b96"
 path: "licenses/BSL-1.0_NA.md"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/48ytw4q7zg-sudo/all_license_na/blob/7010f3600f839562c4ea9f8adb5891c7f5084b96/licenses/BSL-1.0_NA.md"
 ---
 
@@ -49597,7 +49598,7 @@ repo: "48ytw4q7zg-sudo/all_license_na"
 commit: "7010f3600f839562c4ea9f8adb5891c7f5084b96"
 path: "licenses/CC0-1.0_NA.md"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/48ytw4q7zg-sudo/all_license_na/blob/7010f3600f839562c4ea9f8adb5891c7f5084b96/licenses/CC0-1.0_NA.md"
 ---
 
@@ -50172,7 +50173,7 @@ repo: "48ytw4q7zg-sudo/all_license_na"
 commit: "7010f3600f839562c4ea9f8adb5891c7f5084b96"
 path: "licenses/EPL-2.0_NA.md"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/48ytw4q7zg-sudo/all_license_na/blob/7010f3600f839562c4ea9f8adb5891c7f5084b96/licenses/EPL-2.0_NA.md"
 ---
 
@@ -50699,7 +50700,7 @@ repo: "48ytw4q7zg-sudo/all_license_na"
 commit: "7010f3600f839562c4ea9f8adb5891c7f5084b96"
 path: "licenses/GPL-2.0_NA.md"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/48ytw4q7zg-sudo/all_license_na/blob/7010f3600f839562c4ea9f8adb5891c7f5084b96/licenses/GPL-2.0_NA.md"
 ---
 
@@ -51263,7 +51264,7 @@ repo: "48ytw4q7zg-sudo/all_license_na"
 commit: "7010f3600f839562c4ea9f8adb5891c7f5084b96"
 path: "licenses/GPL-3.0_NA.md"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/48ytw4q7zg-sudo/all_license_na/blob/7010f3600f839562c4ea9f8adb5891c7f5084b96/licenses/GPL-3.0_NA.md"
 ---
 
@@ -51942,7 +51943,7 @@ repo: "48ytw4q7zg-sudo/all_license_na"
 commit: "7010f3600f839562c4ea9f8adb5891c7f5084b96"
 path: "licenses/LGPL-2.1_NA.md"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/48ytw4q7zg-sudo/all_license_na/blob/7010f3600f839562c4ea9f8adb5891c7f5084b96/licenses/LGPL-2.1_NA.md"
 ---
 
@@ -52565,7 +52566,7 @@ repo: "48ytw4q7zg-sudo/all_license_na"
 commit: "7010f3600f839562c4ea9f8adb5891c7f5084b96"
 path: "licenses/MIT_NA.md"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/48ytw4q7zg-sudo/all_license_na/blob/7010f3600f839562c4ea9f8adb5891c7f5084b96/licenses/MIT_NA.md"
 ---
 
@@ -53030,7 +53031,7 @@ repo: "48ytw4q7zg-sudo/all_license_na"
 commit: "7010f3600f839562c4ea9f8adb5891c7f5084b96"
 path: "licenses/MPL-2.0_NA.md"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/48ytw4q7zg-sudo/all_license_na/blob/7010f3600f839562c4ea9f8adb5891c7f5084b96/licenses/MPL-2.0_NA.md"
 ---
 
@@ -53850,7 +53851,7 @@ repo: "48ytw4q7zg-sudo/all_license_na"
 commit: "7010f3600f839562c4ea9f8adb5891c7f5084b96"
 path: "licenses/Unlicense_NA.md"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/48ytw4q7zg-sudo/all_license_na/blob/7010f3600f839562c4ea9f8adb5891c7f5084b96/licenses/Unlicense_NA.md"
 ---
 
@@ -54314,7 +54315,7 @@ repo: "48ytw4q7zg-sudo/all_license_na"
 commit: "7010f3600f839562c4ea9f8adb5891c7f5084b96"
 path: "licenses/MITna-cs.md"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/48ytw4q7zg-sudo/all_license_na/blob/7010f3600f839562c4ea9f8adb5891c7f5084b96/licenses/MITna-cs.md"
 ---
 
@@ -54986,7 +54987,7 @@ repo: "48ytw4q7zg-sudo/all_license_na"
 commit: "7010f3600f839562c4ea9f8adb5891c7f5084b96"
 path: "licenses/AGPL-3.0_NA_STRICT.md"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/48ytw4q7zg-sudo/all_license_na/blob/7010f3600f839562c4ea9f8adb5891c7f5084b96/licenses/AGPL-3.0_NA_STRICT.md"
 ---
 
@@ -55451,7 +55452,7 @@ repo: "48ytw4q7zg-sudo/all_license_na"
 commit: "7010f3600f839562c4ea9f8adb5891c7f5084b96"
 path: "licenses/Apache-2.0_NA_STRICT.md"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/48ytw4q7zg-sudo/all_license_na/blob/7010f3600f839562c4ea9f8adb5891c7f5084b96/licenses/Apache-2.0_NA_STRICT.md"
 ---
 
@@ -55754,7 +55755,7 @@ repo: "48ytw4q7zg-sudo/all_license_na"
 commit: "7010f3600f839562c4ea9f8adb5891c7f5084b96"
 path: "licenses/BSD-2-Clause_NA_STRICT.md"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/48ytw4q7zg-sudo/all_license_na/blob/7010f3600f839562c4ea9f8adb5891c7f5084b96/licenses/BSD-2-Clause_NA_STRICT.md"
 ---
 
@@ -55993,7 +55994,7 @@ repo: "48ytw4q7zg-sudo/all_license_na"
 commit: "7010f3600f839562c4ea9f8adb5891c7f5084b96"
 path: "licenses/BSD-3-Clause_NA_STRICT.md"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/48ytw4q7zg-sudo/all_license_na/blob/7010f3600f839562c4ea9f8adb5891c7f5084b96/licenses/BSD-3-Clause_NA_STRICT.md"
 ---
 
@@ -56234,7 +56235,7 @@ repo: "48ytw4q7zg-sudo/all_license_na"
 commit: "7010f3600f839562c4ea9f8adb5891c7f5084b96"
 path: "licenses/BSL-1.0_NA_STRICT.md"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/48ytw4q7zg-sudo/all_license_na/blob/7010f3600f839562c4ea9f8adb5891c7f5084b96/licenses/BSL-1.0_NA_STRICT.md"
 ---
 
@@ -56471,7 +56472,7 @@ repo: "48ytw4q7zg-sudo/all_license_na"
 commit: "7010f3600f839562c4ea9f8adb5891c7f5084b96"
 path: "licenses/CC0-1.0_NA_STRICT.md"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/48ytw4q7zg-sudo/all_license_na/blob/7010f3600f839562c4ea9f8adb5891c7f5084b96/licenses/CC0-1.0_NA_STRICT.md"
 ---
 
@@ -56829,7 +56830,7 @@ repo: "48ytw4q7zg-sudo/all_license_na"
 commit: "7010f3600f839562c4ea9f8adb5891c7f5084b96"
 path: "licenses/EPL-2.0_NA_STRICT.md"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/48ytw4q7zg-sudo/all_license_na/blob/7010f3600f839562c4ea9f8adb5891c7f5084b96/licenses/EPL-2.0_NA_STRICT.md"
 ---
 
@@ -57139,7 +57140,7 @@ repo: "48ytw4q7zg-sudo/all_license_na"
 commit: "7010f3600f839562c4ea9f8adb5891c7f5084b96"
 path: "licenses/GPL-2.0_NA_STRICT.md"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/48ytw4q7zg-sudo/all_license_na/blob/7010f3600f839562c4ea9f8adb5891c7f5084b96/licenses/GPL-2.0_NA_STRICT.md"
 ---
 
@@ -57486,7 +57487,7 @@ repo: "48ytw4q7zg-sudo/all_license_na"
 commit: "7010f3600f839562c4ea9f8adb5891c7f5084b96"
 path: "licenses/GPL-3.0_NA_STRICT.md"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/48ytw4q7zg-sudo/all_license_na/blob/7010f3600f839562c4ea9f8adb5891c7f5084b96/licenses/GPL-3.0_NA_STRICT.md"
 ---
 
@@ -57948,7 +57949,7 @@ repo: "48ytw4q7zg-sudo/all_license_na"
 commit: "7010f3600f839562c4ea9f8adb5891c7f5084b96"
 path: "licenses/LGPL-2.1_NA_STRICT.md"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/48ytw4q7zg-sudo/all_license_na/blob/7010f3600f839562c4ea9f8adb5891c7f5084b96/licenses/LGPL-2.1_NA_STRICT.md"
 ---
 
@@ -58354,7 +58355,7 @@ repo: "48ytw4q7zg-sudo/all_license_na"
 commit: "7010f3600f839562c4ea9f8adb5891c7f5084b96"
 path: "licenses/MIT_NA_STRICT.md"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/48ytw4q7zg-sudo/all_license_na/blob/7010f3600f839562c4ea9f8adb5891c7f5084b96/licenses/MIT_NA_STRICT.md"
 ---
 
@@ -58602,7 +58603,7 @@ repo: "48ytw4q7zg-sudo/all_license_na"
 commit: "7010f3600f839562c4ea9f8adb5891c7f5084b96"
 path: "licenses/MPL-2.0_NA_STRICT.md"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/48ytw4q7zg-sudo/all_license_na/blob/7010f3600f839562c4ea9f8adb5891c7f5084b96/licenses/MPL-2.0_NA_STRICT.md"
 ---
 
@@ -59205,7 +59206,7 @@ repo: "48ytw4q7zg-sudo/all_license_na"
 commit: "7010f3600f839562c4ea9f8adb5891c7f5084b96"
 path: "licenses/Unlicense_NA_STRICT.md"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/48ytw4q7zg-sudo/all_license_na/blob/7010f3600f839562c4ea9f8adb5891c7f5084b96/licenses/Unlicense_NA_STRICT.md"
 ---
 
@@ -59452,7 +59453,7 @@ commit: "7010f3600f839562c4ea9f8adb5891c7f5084b96"
 path: "licenses/NA-1.3-ADDENDUM.md"
 evidence_line: 9
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/48ytw4q7zg-sudo/all_license_na/blob/7010f3600f839562c4ea9f8adb5891c7f5084b96/licenses/NA-1.3-ADDENDUM.md#L9"
 ---
 
@@ -59905,7 +59906,7 @@ repo: "Taku0org/no-claude-licenses"
 commit: "08d4f615d46be77b1b98b66bf00181274f3ed890"
 path: "AGPL-3.0NC/LICENSE"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Taku0org/no-claude-licenses/blob/08d4f615d46be77b1b98b66bf00181274f3ed890/AGPL-3.0NC/LICENSE"
 ---
 
@@ -60074,7 +60075,7 @@ repo: "Taku0org/no-claude-licenses"
 commit: "08d4f615d46be77b1b98b66bf00181274f3ed890"
 path: "Apache-2.0NC/LICENSE"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Taku0org/no-claude-licenses/blob/08d4f615d46be77b1b98b66bf00181274f3ed890/Apache-2.0NC/LICENSE"
 ---
 
@@ -60246,7 +60247,7 @@ repo: "Taku0org/no-claude-licenses"
 commit: "08d4f615d46be77b1b98b66bf00181274f3ed890"
 path: "BSD-2-ClauseNC/LICENSE"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Taku0org/no-claude-licenses/blob/08d4f615d46be77b1b98b66bf00181274f3ed890/BSD-2-ClauseNC/LICENSE"
 ---
 
@@ -60412,7 +60413,7 @@ repo: "Taku0org/no-claude-licenses"
 commit: "08d4f615d46be77b1b98b66bf00181274f3ed890"
 path: "BSD-3-ClauseNC/LICENSE"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Taku0org/no-claude-licenses/blob/08d4f615d46be77b1b98b66bf00181274f3ed890/BSD-3-ClauseNC/LICENSE"
 ---
 
@@ -60580,7 +60581,7 @@ repo: "Taku0org/no-claude-licenses"
 commit: "08d4f615d46be77b1b98b66bf00181274f3ed890"
 path: "BSL-1.0NC/LICENSE"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Taku0org/no-claude-licenses/blob/08d4f615d46be77b1b98b66bf00181274f3ed890/BSL-1.0NC/LICENSE"
 ---
 
@@ -60744,7 +60745,7 @@ repo: "Taku0org/no-claude-licenses"
 commit: "08d4f615d46be77b1b98b66bf00181274f3ed890"
 path: "EPL-2.0NC/LICENSE"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Taku0org/no-claude-licenses/blob/08d4f615d46be77b1b98b66bf00181274f3ed890/EPL-2.0NC/LICENSE"
 ---
 
@@ -60911,7 +60912,7 @@ repo: "Taku0org/no-claude-licenses"
 commit: "08d4f615d46be77b1b98b66bf00181274f3ed890"
 path: "GPL-2.0NC/LICENSE"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Taku0org/no-claude-licenses/blob/08d4f615d46be77b1b98b66bf00181274f3ed890/GPL-2.0NC/LICENSE"
 ---
 
@@ -61080,7 +61081,7 @@ repo: "Taku0org/no-claude-licenses"
 commit: "08d4f615d46be77b1b98b66bf00181274f3ed890"
 path: "GPL-3.0NC/LICENSE"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Taku0org/no-claude-licenses/blob/08d4f615d46be77b1b98b66bf00181274f3ed890/GPL-3.0NC/LICENSE"
 ---
 
@@ -61250,7 +61251,7 @@ repo: "Taku0org/no-claude-licenses"
 commit: "08d4f615d46be77b1b98b66bf00181274f3ed890"
 path: "ISCNC/LICENSE"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Taku0org/no-claude-licenses/blob/08d4f615d46be77b1b98b66bf00181274f3ed890/ISCNC/LICENSE"
 ---
 
@@ -61413,7 +61414,7 @@ repo: "Taku0org/no-claude-licenses"
 commit: "08d4f615d46be77b1b98b66bf00181274f3ed890"
 path: "LGPL-3.0NC/LICENSE"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Taku0org/no-claude-licenses/blob/08d4f615d46be77b1b98b66bf00181274f3ed890/LGPL-3.0NC/LICENSE"
 ---
 
@@ -61582,7 +61583,7 @@ repo: "Taku0org/no-claude-licenses"
 commit: "08d4f615d46be77b1b98b66bf00181274f3ed890"
 path: "MITNC/LICENSE"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Taku0org/no-claude-licenses/blob/08d4f615d46be77b1b98b66bf00181274f3ed890/MITNC/LICENSE"
 ---
 
@@ -61749,7 +61750,7 @@ repo: "Taku0org/no-claude-licenses"
 commit: "08d4f615d46be77b1b98b66bf00181274f3ed890"
 path: "MPL-2.0NC/LICENSE"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Taku0org/no-claude-licenses/blob/08d4f615d46be77b1b98b66bf00181274f3ed890/MPL-2.0NC/LICENSE"
 ---
 
@@ -61917,7 +61918,7 @@ repo: "Taku0org/no-claude-licenses"
 commit: "08d4f615d46be77b1b98b66bf00181274f3ed890"
 path: "UnlicenseNC/LICENSE"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Taku0org/no-claude-licenses/blob/08d4f615d46be77b1b98b66bf00181274f3ed890/UnlicenseNC/LICENSE"
 ---
 
@@ -62082,7 +62083,7 @@ commit: "08d4f615d46be77b1b98b66bf00181274f3ed890"
 path: "LICENSE"
 evidence_line: 61
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Taku0org/no-claude-licenses/blob/08d4f615d46be77b1b98b66bf00181274f3ed890/LICENSE#L61"
 ---
 
@@ -62264,7 +62265,7 @@ commit: "1a2f9daddd34d3397cf8313d9db4b911d2b1b9c9"
 path: "1.0/LICENSE-1.0.txt"
 evidence_line: 30
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Canonique/ef-na-carbon/blob/1a2f9daddd34d3397cf8313d9db4b911d2b1b9c9/1.0/LICENSE-1.0.txt#L30"
 ---
 
@@ -62368,7 +62369,7 @@ commit: "c4b18be3fd8a08618ee66683e5e099b6f5ac2222"
 path: "1.0/LICENSE-1.0.txt"
 evidence_line: 20
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Canonique/ef-na-helium/blob/c4b18be3fd8a08618ee66683e5e099b6f5ac2222/1.0/LICENSE-1.0.txt#L20"
 ---
 
@@ -62446,7 +62447,7 @@ commit: "1adb780a782cae4f0156bb7c44ff610b08c62e80"
 path: "1.0/LICENSE-1.0.txt"
 evidence_line: 42
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Canonique/ef-na-nitrogen/blob/1adb780a782cae4f0156bb7c44ff610b08c62e80/1.0/LICENSE-1.0.txt#L42"
 ---
 
@@ -62580,7 +62581,7 @@ commit: "3c69db4996be25a4dce22ba04032dfd9d44e3f00"
 path: "1.0/LICENSE-1.0.txt"
 evidence_line: 47
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Canonique/ef-na-silicon/blob/3c69db4996be25a4dce22ba04032dfd9d44e3f00/1.0/LICENSE-1.0.txt#L47"
 ---
 
@@ -62737,7 +62738,7 @@ commit: "3790e38d09f3eca37f968ad3808072abc183aaa2"
 path: "1.0/LICENSE-1.0.txt"
 evidence_line: 34
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Canonique/ef-ncna-carbon/blob/3790e38d09f3eca37f968ad3808072abc183aaa2/1.0/LICENSE-1.0.txt#L34"
 ---
 
@@ -62847,7 +62848,7 @@ commit: "8ed0e4ebeefbf75e66bb00bd9fcc3482ef599644"
 path: "1.0/LICENSE-1.0.txt"
 evidence_line: 46
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Canonique/ef-ncna-nitrogen/blob/8ed0e4ebeefbf75e66bb00bd9fcc3482ef599644/1.0/LICENSE-1.0.txt#L46"
 ---
 
@@ -62987,7 +62988,7 @@ commit: "93e98cdf9a23522c085f8ae97fe726bc357852d6"
 path: "1.0/LICENSE-1.0.txt"
 evidence_line: 50
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Canonique/ef-ncna-silicon/blob/93e98cdf9a23522c085f8ae97fe726bc357852d6/1.0/LICENSE-1.0.txt#L50"
 ---
 
@@ -63147,7 +63148,7 @@ commit: "ca2fec167b0f275fa0b0e6c5fc728324f814e7d6"
 path: "1.0/LICENSE-1.0.txt"
 evidence_line: 32
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Canonique/ef-ndna-carbon/blob/ca2fec167b0f275fa0b0e6c5fc728324f814e7d6/1.0/LICENSE-1.0.txt#L32"
 ---
 
@@ -63255,7 +63256,7 @@ commit: "1340e4b5bc933cffaa58c48cf2e8e7203f055905"
 path: "1.0/LICENSE-1.0.txt"
 evidence_line: 48
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Canonique/ef-ndna-silicon/blob/1340e4b5bc933cffaa58c48cf2e8e7203f055905/1.0/LICENSE-1.0.txt#L48"
 ---
 
@@ -63407,7 +63408,7 @@ commit: "7d129645990b717f9dd0b18d8aa476de84a1181a"
 path: "1.0/LICENSE-1.0.txt"
 evidence_line: 34
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Canonique/ef-ndncna-carbon/blob/7d129645990b717f9dd0b18d8aa476de84a1181a/1.0/LICENSE-1.0.txt#L34"
 ---
 
@@ -63517,7 +63518,7 @@ commit: "51a8d345eb84062e28dde5a75a60ec723b33ab4c"
 path: "1.0/LICENSE-1.0.txt"
 evidence_line: 52
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Canonique/ef-ndncna-silicon/blob/51a8d345eb84062e28dde5a75a60ec723b33ab4c/1.0/LICENSE-1.0.txt#L52"
 ---
 
@@ -63673,7 +63674,7 @@ commit: "876d24872a1a79dd5bcb0a48038e98c68853d6c5"
 path: "LICENSE"
 evidence_line: 34
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CodeOfMe/GPLNC/blob/876d24872a1a79dd5bcb0a48038e98c68853d6c5/LICENSE#L34"
 ---
 
@@ -63882,7 +63883,7 @@ commit: "5ce50e5dbfe945cae77351f9b47464cb1f717285"
 path: "LICENSE"
 evidence_line: 121
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/StarsailsClover/AGPL-NoAnthropic/blob/5ce50e5dbfe945cae77351f9b47464cb1f717285/LICENSE#L121"
 ---
 
@@ -65291,7 +65292,7 @@ repo: "ProgrammedSoul/CIC-NA"
 commit: "9883d575d0ffa400f6086fc682bf48da7d6162c9"
 path: "licenses/CIC-NA-BY-1.0.txt"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/ProgrammedSoul/CIC-NA/blob/9883d575d0ffa400f6086fc682bf48da7d6162c9/licenses/CIC-NA-BY-1.0.txt"
 ---
 
@@ -65432,7 +65433,7 @@ repo: "ProgrammedSoul/CIC-NA"
 commit: "9883d575d0ffa400f6086fc682bf48da7d6162c9"
 path: "licenses/CIC-NA-BY-NC-1.0.txt"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/ProgrammedSoul/CIC-NA/blob/9883d575d0ffa400f6086fc682bf48da7d6162c9/licenses/CIC-NA-BY-NC-1.0.txt"
 ---
 
@@ -65574,7 +65575,7 @@ repo: "ProgrammedSoul/CIC-NA"
 commit: "9883d575d0ffa400f6086fc682bf48da7d6162c9"
 path: "licenses/CIC-NA-BY-NC-ND-1.0.txt"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/ProgrammedSoul/CIC-NA/blob/9883d575d0ffa400f6086fc682bf48da7d6162c9/licenses/CIC-NA-BY-NC-ND-1.0.txt"
 ---
 
@@ -65716,7 +65717,7 @@ repo: "ProgrammedSoul/CIC-NA"
 commit: "9883d575d0ffa400f6086fc682bf48da7d6162c9"
 path: "licenses/CIC-NA-BY-NC-SA-1.0.txt"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/ProgrammedSoul/CIC-NA/blob/9883d575d0ffa400f6086fc682bf48da7d6162c9/licenses/CIC-NA-BY-NC-SA-1.0.txt"
 ---
 
@@ -65859,7 +65860,7 @@ repo: "ProgrammedSoul/CIC-NA"
 commit: "9883d575d0ffa400f6086fc682bf48da7d6162c9"
 path: "licenses/CIC-NA-BY-ND-1.0.txt"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/ProgrammedSoul/CIC-NA/blob/9883d575d0ffa400f6086fc682bf48da7d6162c9/licenses/CIC-NA-BY-ND-1.0.txt"
 ---
 
@@ -66000,7 +66001,7 @@ repo: "ProgrammedSoul/CIC-NA"
 commit: "9883d575d0ffa400f6086fc682bf48da7d6162c9"
 path: "licenses/CIC-NA-BY-SA-1.0.txt"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/ProgrammedSoul/CIC-NA/blob/9883d575d0ffa400f6086fc682bf48da7d6162c9/licenses/CIC-NA-BY-SA-1.0.txt"
 ---
 
@@ -66142,7 +66143,7 @@ repo: "ProgrammedSoul/CIC-NA"
 commit: "9883d575d0ffa400f6086fc682bf48da7d6162c9"
 path: "licenses/CIC-NA-NC-1.0.txt"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/ProgrammedSoul/CIC-NA/blob/9883d575d0ffa400f6086fc682bf48da7d6162c9/licenses/CIC-NA-NC-1.0.txt"
 ---
 
@@ -66283,7 +66284,7 @@ repo: "ProgrammedSoul/CIC-NA"
 commit: "9883d575d0ffa400f6086fc682bf48da7d6162c9"
 path: "licenses/CIC-NA-NC-ND-1.0.txt"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/ProgrammedSoul/CIC-NA/blob/9883d575d0ffa400f6086fc682bf48da7d6162c9/licenses/CIC-NA-NC-ND-1.0.txt"
 ---
 
@@ -66424,7 +66425,7 @@ repo: "ProgrammedSoul/CIC-NA"
 commit: "9883d575d0ffa400f6086fc682bf48da7d6162c9"
 path: "licenses/CIC-NA-NC-SA-1.0.txt"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/ProgrammedSoul/CIC-NA/blob/9883d575d0ffa400f6086fc682bf48da7d6162c9/licenses/CIC-NA-NC-SA-1.0.txt"
 ---
 
@@ -66566,7 +66567,7 @@ repo: "ProgrammedSoul/CIC-NA"
 commit: "9883d575d0ffa400f6086fc682bf48da7d6162c9"
 path: "licenses/CIC-NA-ND-1.0.txt"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/ProgrammedSoul/CIC-NA/blob/9883d575d0ffa400f6086fc682bf48da7d6162c9/licenses/CIC-NA-ND-1.0.txt"
 ---
 
@@ -66706,7 +66707,7 @@ repo: "ProgrammedSoul/CIC-NA"
 commit: "9883d575d0ffa400f6086fc682bf48da7d6162c9"
 path: "licenses/CIC-NA-SA-1.0.txt"
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/ProgrammedSoul/CIC-NA/blob/9883d575d0ffa400f6086fc682bf48da7d6162c9/licenses/CIC-NA-SA-1.0.txt"
 ---
 
@@ -66848,7 +66849,7 @@ commit: "9883d575d0ffa400f6086fc682bf48da7d6162c9"
 path: "LICENSE"
 evidence_line: 20
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/ProgrammedSoul/CIC-NA/blob/9883d575d0ffa400f6086fc682bf48da7d6162c9/LICENSE#L20"
 ---
 
@@ -67001,7 +67002,7 @@ commit: "c554306c2679dd3b89b173131bbb51d608488321"
 path: "LICENSE"
 evidence_line: 65
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Kyf-eng/alnc/blob/c554306c2679dd3b89b173131bbb51d608488321/LICENSE#L65"
 ---
 
@@ -67207,7 +67208,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/0BSD-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/0BSD-x.txt"
 ---
 
@@ -67644,7 +67645,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/AFL-3.0-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/AFL-3.0-x.txt"
 ---
 
@@ -68142,7 +68143,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/AGPL-3.0-only-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/AGPL-3.0-only-x.txt"
 ---
 
@@ -68838,7 +68839,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/Apache-2.0-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/Apache-2.0-x.txt"
 ---
 
@@ -69366,7 +69367,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/Artistic-2.0-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/Artistic-2.0-x.txt"
 ---
 
@@ -69905,7 +69906,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/BSD-2-Clause-Patent-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/BSD-2-Clause-Patent-x.txt"
 ---
 
@@ -70376,7 +70377,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/BSD-2-Clause-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/BSD-2-Clause-x.txt"
 ---
 
@@ -70836,7 +70837,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/BSD-3-Clause-Clear-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/BSD-3-Clause-Clear-x.txt"
 ---
 
@@ -71301,7 +71302,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/BSD-3-Clause-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/BSD-3-Clause-x.txt"
 ---
 
@@ -71763,7 +71764,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/BSD-4-Clause-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/BSD-4-Clause-x.txt"
 ---
 
@@ -72229,7 +72230,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/BSL-1.0-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/BSL-1.0-x.txt"
 ---
 
@@ -72688,7 +72689,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/BlueOak-1.0.0-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/BlueOak-1.0.0-x.txt"
 ---
 
@@ -73197,7 +73198,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/CC-BY-4.0-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/CC-BY-4.0-x.txt"
 ---
 
@@ -73807,7 +73808,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/CC-BY-SA-4.0-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/CC-BY-SA-4.0-x.txt"
 ---
 
@@ -74431,7 +74432,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/CC0-1.0-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/CC0-1.0-x.txt"
 ---
 
@@ -74879,7 +74880,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/CECILL-2.1-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/CECILL-2.1-x.txt"
 ---
 
@@ -75851,7 +75852,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/CERN-OHL-P-2.0-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/CERN-OHL-P-2.0-x.txt"
 ---
 
@@ -76503,7 +76504,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/CERN-OHL-S-2.0-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/CERN-OHL-S-2.0-x.txt"
 ---
 
@@ -77246,7 +77247,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/CERN-OHL-W-2.0-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/CERN-OHL-W-2.0-x.txt"
 ---
 
@@ -78009,7 +78010,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/ECL-2.0-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/ECL-2.0-x.txt"
 ---
 
@@ -78560,7 +78561,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/EPL-1.0-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/EPL-1.0-x.txt"
 ---
 
@@ -79086,7 +79087,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/EPL-2.0-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/EPL-2.0-x.txt"
 ---
 
@@ -79619,7 +79620,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/EUPL-1.1-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/EUPL-1.1-x.txt"
 ---
 
@@ -80229,7 +80230,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/EUPL-1.2-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/EUPL-1.2-x.txt"
 ---
 
@@ -80872,7 +80873,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/GFDL-1.3-only-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/GFDL-1.3-only-x.txt"
 ---
 
@@ -81475,7 +81476,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/GPL-2.0-only-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/GPL-2.0-only-x.txt"
 ---
 
@@ -82045,7 +82046,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/GPL-3.0-only-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/GPL-3.0-only-x.txt"
 ---
 
@@ -82735,7 +82736,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/ISC-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/ISC-x.txt"
 ---
 
@@ -83171,7 +83172,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/LGPL-2.1-only-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/LGPL-2.1-only-x.txt"
 ---
 
@@ -83800,7 +83801,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/LGPL-3.0-only-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/LGPL-3.0-only-x.txt"
 ---
 
@@ -84565,7 +84566,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/LPPL-1.3c-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/LPPL-1.3c-x.txt"
 ---
 
@@ -85202,7 +85203,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/MIT-0-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/MIT-0-x.txt"
 ---
 
@@ -85642,7 +85643,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/MPL-2.0-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/MPL-2.0-x.txt"
 ---
 
@@ -86469,7 +86470,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/MS-PL-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/MS-PL-x.txt"
 ---
 
@@ -86942,7 +86943,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/MS-RL-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/MS-RL-x.txt"
 ---
 
@@ -87423,7 +87424,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/MulanPSL-2.0-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/MulanPSL-2.0-x.txt"
 ---
 
@@ -88006,7 +88007,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/NCSA-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/NCSA-x.txt"
 ---
 
@@ -88473,7 +88474,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/ODbL-1.0-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/ODbL-1.0-x.txt"
 ---
 
@@ -89469,7 +89470,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/OFL-1.1-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/OFL-1.1-x.txt"
 ---
 
@@ -89965,7 +89966,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/OSL-3.0-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/OSL-3.0-x.txt"
 ---
 
@@ -90467,7 +90468,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/PostgreSQL-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/PostgreSQL-x.txt"
 ---
 
@@ -90905,7 +90906,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/UPL-1.0-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/UPL-1.0-x.txt"
 ---
 
@@ -91374,7 +91375,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/Unlicense-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/Unlicense-x.txt"
 ---
 
@@ -91815,7 +91816,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/Vim-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/Vim-x.txt"
 ---
 
@@ -92298,7 +92299,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/WTFPL-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/WTFPL-x.txt"
 ---
 
@@ -92760,7 +92761,7 @@ repo: "xiaLingLuo/NoCLAUDELicenses"
 commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "xversion-licenses/Zlib-x.txt"
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/xversion-licenses/Zlib-x.txt"
 ---
 
@@ -93224,7 +93225,7 @@ commit: "f4f307462e3f18166addae1b76c2a230720934cc"
 path: "LICENSE"
 evidence_line: 8
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/xiaLingLuo/NoCLAUDELicenses/blob/f4f307462e3f18166addae1b76c2a230720934cc/LICENSE#L8"
 ---
 
@@ -93711,7 +93712,7 @@ commit: "0637cdcb6776a3ddb6048868848f5f995935e47a"
 path: "LICENSE"
 evidence_line: 31
 created: "2026-12-24"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/monikalnbo/apachenc/blob/0637cdcb6776a3ddb6048868848f5f995935e47a/LICENSE#L31"
 ---
 
@@ -94148,7 +94149,7 @@ commit: "79f1fb836344b6628646c015e02ab0351d4ebdff"
 path: "LICENSE"
 evidence_line: 190
 created: "2026-12-20"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Kaiser0733/apache-nc/blob/79f1fb836344b6628646c015e02ab0351d4ebdff/LICENSE#L190"
 ---
 
@@ -94442,7 +94443,7 @@ commit: "a0884e30fd315381bf8f648c040eab8a41e83d66"
 path: "LICENSE"
 evidence_line: 16
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/SheungYuPau/mitnc-r1/blob/a0884e30fd315381bf8f648c040eab8a41e83d66/LICENSE#L16"
 ---
 
@@ -94722,7 +94723,7 @@ commit: "771141cb1d82ce2400fa93ae8f31d01fed3b8ae3"
 path: "LICENSE"
 evidence_line: 15
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/FaKeOcEaNcAt/PANC-License/blob/771141cb1d82ce2400fa93ae8f31d01fed3b8ae3/LICENSE#L15"
 ---
 
@@ -94795,7 +94796,7 @@ commit: "49683d4ab6d753ed1992b9d2d4a0e63f4e38e430"
 path: "1.0/LICENSE-1.0.txt"
 evidence_line: 48
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Canonique/ef-na-neon/blob/49683d4ab6d753ed1992b9d2d4a0e63f4e38e430/1.0/LICENSE-1.0.txt#L48"
 ---
 
@@ -94950,7 +94951,7 @@ commit: "54de9a3d3a5703b0f867c3a9d8e6abca0de3f0c3"
 path: "1.0/LICENSE-1.0.txt"
 evidence_line: 52
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Canonique/ef-ncna-neon/blob/54de9a3d3a5703b0f867c3a9d8e6abca0de3f0c3/1.0/LICENSE-1.0.txt#L52"
 ---
 
@@ -95109,7 +95110,7 @@ commit: "4fc8f71c33012fbe8778a3e9e2f7a5594e5202e5"
 path: "1.0/LICENSE-1.0.txt"
 evidence_line: 46
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Canonique/ef-ndna-neon/blob/4fc8f71c33012fbe8778a3e9e2f7a5594e5202e5/1.0/LICENSE-1.0.txt#L46"
 ---
 
@@ -95253,7 +95254,7 @@ commit: "247b94031cd8ebd832390be6bf7f4c2bd179d462"
 path: "1.0/LICENSE-1.0.txt"
 evidence_line: 50
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Canonique/ef-ndncna-neon/blob/247b94031cd8ebd832390be6bf7f4c2bd179d462/1.0/LICENSE-1.0.txt#L50"
 ---
 
@@ -95401,7 +95402,7 @@ commit: "35c7772211fe5d7d9a332bfc90fb5a67cdb04bf5"
 path: "versions/PNAL/LICENSE"
 evidence_line: 66
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/LoopyBrainie/PNAL/blob/35c7772211fe5d7d9a332bfc90fb5a67cdb04bf5/versions/PNAL/LICENSE#L66"
 ---
 
@@ -95564,7 +95565,7 @@ commit: "75c00d400dfd904dec1863482e2ccaa988502300"
 path: "LICENSE-NAL.txt"
 evidence_line: 223
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://huggingface.co/LoyalAI/Loyal-Puli-30B/blob/75c00d400dfd904dec1863482e2ccaa988502300/LICENSE-NAL.txt"
 ---
 
@@ -95844,7 +95845,7 @@ source_sha256: "90be70f541a5e874632225403ac2b21df0dd7e263b6ce900af2c4b607f9cf0b3
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/0BSD.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/0BSD.no-claude.txt"
 ---
 
@@ -95969,7 +95970,7 @@ source_sha256: "c25d52e0ea86c6461506337b32a16793519d95c7855c0e59af526636f8e2b32f
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/AAL.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/AAL.no-claude.txt"
 ---
 
@@ -96112,7 +96113,7 @@ source_sha256: "25b1d851fb4b7c02400d148ad476b805712398863ee55f5e338d80bb131bf105
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/AFL-1.1.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/AFL-1.1.no-claude.txt"
 ---
 
@@ -96259,7 +96260,7 @@ source_sha256: "ad24edb279742505ad9d1c17ceda0744575d39efaa62f13ca6dd2507c16a1fba
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/AFL-1.2.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/AFL-1.2.no-claude.txt"
 ---
 
@@ -96407,7 +96408,7 @@ source_sha256: "8d2649d80ade1956a208540276547edfefec673d63399c8cdbd48fdc41bd2b47
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/AFL-2.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/AFL-2.0.no-claude.txt"
 ---
 
@@ -96572,7 +96573,7 @@ source_sha256: "04dd78a6db8c95e6dc93e0db95eeea36f21797a06631c16cc985857be62f373d
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/AFL-2.1.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/AFL-2.1.no-claude.txt"
 ---
 
@@ -96889,7 +96890,7 @@ source_sha256: "c94526769f1bfd398d1805ad945a02f857127660331abd24af5bd254f879a1fd
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/AFL-3.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/AFL-3.0.no-claude.txt"
 ---
 
@@ -97052,7 +97053,7 @@ source_sha256: "81517f5bc030853f10853ef891d2420c4912bc7fe51454288206653b344aafa3
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/AGPL-3.0-only.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/AGPL-3.0-only.no-claude.txt"
 ---
 
@@ -97419,7 +97420,7 @@ source_sha256: "d6ab583de9be7a443025a08491edb5d2a6ae5c8a5aff238ef1614e429ca6752f
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/AGPL-3.0-or-later.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/AGPL-3.0-or-later.no-claude.txt"
 ---
 
@@ -97795,7 +97796,7 @@ source_sha256: "07f24bea75c8dc1a6774df863dc6ad3afda60540cf770abab820ffb7282c4b0c
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/ALGLIB-Documentation.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/ALGLIB-Documentation.no-claude.txt"
 ---
 
@@ -97932,7 +97933,7 @@ source_sha256: "db262b4f47cbf4e519a15c4889ab7bd78e071beeab79f67b8ab87894fa79909b
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Apache-1.1.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Apache-1.1.no-claude.txt"
 ---
 
@@ -98073,7 +98074,7 @@ source_sha256: "4e7d8c56e260dcec78a352333860dbe56b676910edb36d1f7405ae6d318d86a8
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Apache-2.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Apache-2.0.no-claude.txt"
 ---
 
@@ -98266,7 +98267,7 @@ source_sha256: "76168dc0dcf259435ac4d697a35dd973f8969eda14edc792f8c304cd1e287f15
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/APL-1.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/APL-1.0.no-claude.txt"
 ---
 
@@ -98681,7 +98682,7 @@ source_sha256: "640a55f43b495427b9e5cdd54e9730973dce64ad9d46b72c1a6a6592aadc12c7
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/APSL-1.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/APSL-1.0.no-claude.txt"
 ---
 
@@ -98910,7 +98911,7 @@ source_sha256: "7a4e1e3cfb9398bfcaaf11007d707128cb5f61269f388d68e4365fa251de414c
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/APSL-1.1.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/APSL-1.1.no-claude.txt"
 ---
 
@@ -99138,7 +99139,7 @@ source_sha256: "a5e112f67b9003f48aebd3fd7d174be24fd521a612dce33a515312f6aaa04397
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/APSL-1.2.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/APSL-1.2.no-claude.txt"
 ---
 
@@ -99361,7 +99362,7 @@ source_sha256: "199f507b2c268aeb30ba5c5cdb91697113b644dad44e755d14296797a651d2f7
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/APSL-2.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/APSL-2.0.no-claude.txt"
 ---
 
@@ -99583,7 +99584,7 @@ source_sha256: "0b424df63efe1bac7bfc469835c5a13fa60429fe299cf5ba881f3ea4aa8333bc
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Artistic-1.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Artistic-1.0.no-claude.txt"
 ---
 
@@ -99752,7 +99753,7 @@ source_sha256: "aa00434a8c8354241da47d626a0af49718146fd7404bfe98f0d56d11a79d8705
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Artistic-1.0-cl8.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Artistic-1.0-cl8.no-claude.txt"
 ---
 
@@ -99923,7 +99924,7 @@ source_sha256: "19c114d0393b4386e9685026e9418dd63a40349584b2f3eed8353c1bdd7c2793
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Artistic-1.0-Perl.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Artistic-1.0-Perl.no-claude.txt"
 ---
 
@@ -100094,7 +100095,7 @@ source_sha256: "71451ebdf30aef399848df7337259fe5ac91adee64bcd26d46cfaa2a72c10be4
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Artistic-2.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Artistic-2.0.no-claude.txt"
 ---
 
@@ -100299,7 +100300,7 @@ source_sha256: "a2c341335cfe57aa51ed245cce62cfc378363cb3d005969a8fbf90116f8392d0
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/BlueOak-1.0.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/BlueOak-1.0.0.no-claude.txt"
 ---
 
@@ -100474,7 +100475,7 @@ source_sha256: "0f05adb03fd0ec06d7a1fc1d0147a84b02f867c5936c416470aad0fc4e28fe33
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/BSD-1-Clause.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/BSD-1-Clause.no-claude.txt"
 ---
 
@@ -100601,7 +100602,7 @@ source_sha256: "92a199682167e586176d713f663593f8aca9038b0fa108fb4d5b73a5d3cb054d
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/BSD-2-Clause.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/BSD-2-Clause.no-claude.txt"
 ---
 
@@ -100730,7 +100731,7 @@ source_sha256: "01a76202c1d402c163e5f5e578f08e66255e92bdddc0aa2fdcd81718a0be75f2
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/BSD-2-Clause-Patent.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/BSD-2-Clause-Patent.no-claude.txt"
 ---
 
@@ -100869,7 +100870,7 @@ source_sha256: "a908cf194de1262712ed3b85d8455c953a111f0082b6755a748c481640ce7ff6
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/BSD-3-Clause.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/BSD-3-Clause.no-claude.txt"
 ---
 
@@ -101000,7 +101001,7 @@ source_sha256: "2aba2ad975db3a36e52097faaa0cc9227fdb7df5a150c4e98c7a7438b7385b70
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/BSD-3-Clause-LBNL.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/BSD-3-Clause-LBNL.no-claude.txt"
 ---
 
@@ -101132,7 +101133,7 @@ source_sha256: "1481696f867f7ee4e464dbd65c1fc37751999d791ca39ab36854de8724cc8c60
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/BSD-3-Clause-Open-MPI.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/BSD-3-Clause-Open-MPI.no-claude.txt"
 ---
 
@@ -101286,7 +101287,7 @@ source_sha256: "1c81207e6d8cce61c583e556a64e9172eda7cd43e7ad91d38c892a7ad8c53e5a
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/BSD-ask-to-endorse.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/BSD-ask-to-endorse.no-claude.txt"
 ---
 
@@ -101425,7 +101426,7 @@ source_sha256: "1493b5d3f76bf60d7573cd6d6c268932d01cc51124bbd8e8e19b060890523794
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/BSL-1.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/BSL-1.0.no-claude.txt"
 ---
 
@@ -101552,7 +101553,7 @@ source_sha256: "2d657153ce603c032d621959a191397246309b53b35beb1ec767994a6aadc8e2
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/CAL-1.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/CAL-1.0.no-claude.txt"
 ---
 
@@ -102026,7 +102027,7 @@ source_sha256: "8398ab27c689e96a65e9f070169ea7e17fd79ba4acada246001977b87a30189b
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/CAL-1.0-Combined-Work-Exception.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/CAL-1.0-Combined-Work-Exception.no-claude.txt"
 ---
 
@@ -102500,7 +102501,7 @@ source_sha256: "b890e3d7feadc0241b4a5dca3fe4895c4130a9c367021e441c19b33c07b7d3a6
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/CATOSL-1.1.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/CATOSL-1.1.no-claude.txt"
 ---
 
@@ -102734,7 +102735,7 @@ source_sha256: "0c786bc9316eb5614a44c621c7af101c632df7a752419273bb858633f0cba472
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/CDDL-1.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/CDDL-1.0.no-claude.txt"
 ---
 
@@ -102973,7 +102974,7 @@ source_sha256: "e94453fd61534b3fce6b649c9db6c189ede26264192e6c22b010cd42b8cf1c38
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/CDDL-1.1.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/CDDL-1.1.no-claude.txt"
 ---
 
@@ -103216,7 +103217,7 @@ source_sha256: "8765db46675498e24d3a1ee554e63ab89e2165e0a204b0e93aac12b1ae4ba24d
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/CECILL-2.1.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/CECILL-2.1.no-claude.txt"
 ---
 
@@ -103854,7 +103855,7 @@ source_sha256: "408de2a7f97167947107cd6a6dcb206bcdcab77254417c9ae26e9fd42a177934
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/CERN-OHL-P-2.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/CERN-OHL-P-2.0.no-claude.txt"
 ---
 
@@ -104173,7 +104174,7 @@ source_sha256: "fb7bec9cdb71333062442ca841213d4251a80ecd6d90b880b8967fa2fd2f34b1
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/CERN-OHL-S-2.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/CERN-OHL-S-2.0.no-claude.txt"
 ---
 
@@ -104582,7 +104583,7 @@ source_sha256: "e737eae8afd362e54c8d2169c5331e75e3f56dc027eb12b72ff8cc5359b27ec2
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/CERN-OHL-W-2.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/CERN-OHL-W-2.0.no-claude.txt"
 ---
 
@@ -105012,7 +105013,7 @@ source_sha256: "95842e94ea1c5f5dd41ef7ee197090d8336cab02c5725f0f4f276c7488e30bb5
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/CNRI-Python.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/CNRI-Python.no-claude.txt"
 ---
 
@@ -105157,7 +105158,7 @@ source_sha256: "3425b551e1a9a17fc40c97d3ac32b7ae93bfcf1adfca7289a1ead0208bda9cdd
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/CNRI-Python-GPL-Compatible.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/CNRI-Python-GPL-Compatible.no-claude.txt"
 ---
 
@@ -105300,7 +105301,7 @@ source_sha256: "9a0686cbb637358064f05349e30cc401dda70a8876264ff381d8051feed814fb
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/CPAL-1.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/CPAL-1.0.no-claude.txt"
 ---
 
@@ -105592,7 +105593,7 @@ source_sha256: "2bfd1fd98d5caffc7fa264fed2918e37a9c05ee11d75b47eb9370a6731c99201
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/CPL-1.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/CPL-1.0.no-claude.txt"
 ---
 
@@ -105799,7 +105800,7 @@ source_sha256: "1478b53c989c91523ac2943f36493548f42f831f5733dfa765bf16f520dc5438
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/CUA-OPL-1.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/CUA-OPL-1.0.no-claude.txt"
 ---
 
@@ -106062,7 +106063,7 @@ source_sha256: "2a26982c994dfc34ee54a10532a16db1255b1a5c929a7f091a1e86b2a87962b2
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/curl.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/curl.no-claude.txt"
 ---
 
@@ -106192,7 +106193,7 @@ source_sha256: "55d6a06d2b940676179e63bd1a0a41de03c7cd9fb923cbad4d008aad47b05a21
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/ECL-1.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/ECL-1.0.no-claude.txt"
 ---
 
@@ -106335,7 +106336,7 @@ source_sha256: "18460a4d092a294eca577f85a5fc8da93a3a24b00db8fbd59bb8d0a6a6b5cf76
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/ECL-2.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/ECL-2.0.no-claude.txt"
 ---
 
@@ -106553,7 +106554,7 @@ source_sha256: "fff324bdab737a1e5229ed1ec3ba97f651ea14d97d03524ee4a578fa7ece6407
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/EFL-1.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/EFL-1.0.no-claude.txt"
 ---
 
@@ -106686,7 +106687,7 @@ source_sha256: "7b276cee35e34f5b3dafbef021d028003877326527b130feb208606da2f721de
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/EFL-2.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/EFL-2.0.no-claude.txt"
 ---
 
@@ -106815,7 +106816,7 @@ source_sha256: "76d34e34734879f79451587e2f7c7927060d73c60733f52d8e6898c1dbdfb728
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Entessa.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Entessa.no-claude.txt"
 ---
 
@@ -106957,7 +106958,7 @@ source_sha256: "321970873222bd2a230190d14454ccbb0bd55b883b37215c25e6a1eed863b596
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/EPL-1.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/EPL-1.0.no-claude.txt"
 ---
 
@@ -107150,7 +107151,7 @@ source_sha256: "053ab753f6e49857ff525fc1597f757e9545400384aea6c7e7c65f9f04a97b4f
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/EPL-2.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/EPL-2.0.no-claude.txt"
 ---
 
@@ -107350,7 +107351,7 @@ source_sha256: "fa1d35103c366f28347d59fb3b4d0ddbfe7e11056d084f3b1d3105ff50497cb6
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/EUDatagrid.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/EUDatagrid.no-claude.txt"
 ---
 
@@ -107494,7 +107495,7 @@ source_sha256: "54aee0472466a161e86c23e8bfa25ebebc478798aa8e212e432cea7142029c8f
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/EUPL-1.1.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/EUPL-1.1.no-claude.txt"
 ---
 
@@ -107771,7 +107772,7 @@ source_sha256: "51c2c25c3780f6bdb9afd6ba7ddb2f92e9129cb52ccd95e9d72f9f0ae1a76e37
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/EUPL-1.2.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/EUPL-1.2.no-claude.txt"
 ---
 
@@ -108081,7 +108082,7 @@ source_sha256: "52676f292a1312190149ab662d539b506976cdea6368434f1426e61404a71fc9
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Fair.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Fair.no-claude.txt"
 ---
 
@@ -108208,7 +108209,7 @@ source_sha256: "d399675257b2c551bb720aa89386f7f0d8688e7b777bfc4580eab6e16bf1999b
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Frameworx-1.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Frameworx-1.0.no-claude.txt"
 ---
 
@@ -108397,7 +108398,7 @@ source_sha256: "a3fa5aff28e00fe87360643c60246a7c3c3e4649fa2b4e74c215600f2b7c4a16
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/GPL-2.0-only.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/GPL-2.0-only.no-claude.txt"
 ---
 
@@ -108646,7 +108647,7 @@ source_sha256: "2948f0155d95ea82ebc057be32747f918bc06674d1ed173ce940409341489a99
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/GPL-2.0-or-later.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/GPL-2.0-or-later.no-claude.txt"
 ---
 
@@ -108904,7 +108905,7 @@ source_sha256: "2f440f7c08073d36fcd46b15a76682e0389cb8cc0f5ab088cb2d6ff0b503ea94
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/GPL-3.0-only.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/GPL-3.0-only.no-claude.txt"
 ---
 
@@ -109268,7 +109269,7 @@ source_sha256: "486f80b0d0b889b582fbe5d0bc680766806a0f58a4bf4849dd345f6d806dffc6
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/GPL-3.0-or-later.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/GPL-3.0-or-later.no-claude.txt"
 ---
 
@@ -109641,7 +109642,7 @@ source_sha256: "27dd5014731e718828e71db2abac0f18339c946634dd67b10232092f80244051
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/HPND.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/HPND.no-claude.txt"
 ---
 
@@ -109768,7 +109769,7 @@ source_sha256: "f65e694e7be5e43ba2fde3bb54819c2a94b4e6b82bcc7bb5dfc8856ddd814b53
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/ICU.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/ICU.no-claude.txt"
 ---
 
@@ -109900,7 +109901,7 @@ source_sha256: "5c943e25e9c753b1a69f5ebc666fb0bd638600ed0ba8fe929f7a80fb584a5c8f
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Intel.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Intel.no-claude.txt"
 ---
 
@@ -110033,7 +110034,7 @@ source_sha256: "071fa59154f7966181d4577dd745b777df84f32ca8b3d7a6ae1ae68919d63095
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/IPA.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/IPA.no-claude.txt"
 ---
 
@@ -110236,7 +110237,7 @@ source_sha256: "145fbeec34052b97b585f706d90bdaf07a11d3b4c8aacf621528a1ce3a5a5a3f
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/IPL-1.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/IPL-1.0.no-claude.txt"
 ---
 
@@ -110571,7 +110572,7 @@ source_sha256: "55d6ea2171b60038860027936aa687f7436aa7ce2922af3c2df01ec291e77a64
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/ISC.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/ISC.no-claude.txt"
 ---
 
@@ -110698,7 +110699,7 @@ source_sha256: "3a725fef8f8be420444191c618d737770585d1d66c2b2ccfb03fd0fce8eef492
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Jam.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Jam.no-claude.txt"
 ---
 
@@ -110823,7 +110824,7 @@ source_sha256: "9217f21cdaf0a25236c3f5b9d1a2f440d752375c5d93bd7d57f5e35e477628e0
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/LGPL-2.0-only.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/LGPL-2.0-only.no-claude.txt"
 ---
 
@@ -111130,7 +111131,7 @@ source_sha256: "e487de7547c527ecb38e201e95fb0bbf8703f0e959d6559622d1566fed5cbefd
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/LGPL-2.0-or-later.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/LGPL-2.0-or-later.no-claude.txt"
 ---
 
@@ -111446,7 +111447,7 @@ source_sha256: "e0591f1a5115d8b83b315f879318c0611f38b62be4ae8bc35d4b9661780f4df9
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/LGPL-2.1-only.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/LGPL-2.1-only.no-claude.txt"
 ---
 
@@ -111754,7 +111755,7 @@ source_sha256: "3ed907c3d3d956e54b48303431934f5564cbf906e80daa2d1cafe45ed987a906
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/LGPL-2.1-or-later.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/LGPL-2.1-or-later.no-claude.txt"
 ---
 
@@ -112071,7 +112072,7 @@ source_sha256: "7ce1230cc3ea0b94da0e7d9e412824f7325dc958e56b3365679c0ad7b4b4d975
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/LGPL-3.0-only.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/LGPL-3.0-only.no-claude.txt"
 ---
 
@@ -112507,7 +112508,7 @@ source_sha256: "f9ac18c4ca83d1a60b5b3369a30d779da412b0f4662024e2cf31bb65d4eb2c56
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/LGPL-3.0-or-later.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/LGPL-3.0-or-later.no-claude.txt"
 ---
 
@@ -112952,7 +112953,7 @@ source_sha256: "3ba0900c65f78d37e7c457f1deed266901cfe46ad133ce817d81d6829d3696c8
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/LiLiQ-P-1.1.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/LiLiQ-P-1.1.no-claude.txt"
 ---
 
@@ -113142,7 +113143,7 @@ source_sha256: "d7e2fd72e02d9681f128cc358b5e4773fb113a4e4e4091e3a25934e29399047e
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/LiLiQ-R-1.1.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/LiLiQ-R-1.1.no-claude.txt"
 ---
 
@@ -113356,7 +113357,7 @@ source_sha256: "be524148281fffd747d9089ba21c8c50a5dfe16d4361e06d41de13f1f1abb006
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/LiLiQ-Rplus-1.1.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/LiLiQ-Rplus-1.1.no-claude.txt"
 ---
 
@@ -113564,7 +113565,7 @@ source_sha256: "b53d7ad064507c324096826a6257a5ee326f9f060e57bdf6b416c5778ec7bfa7
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/LPL-1.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/LPL-1.0.no-claude.txt"
 ---
 
@@ -113765,7 +113766,7 @@ source_sha256: "49178ac6ac1e2b9de2e23580f338418aa66d9a5c5d5fe608b3201c5e54fada6a
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/LPL-1.02.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/LPL-1.02.no-claude.txt"
 ---
 
@@ -113970,7 +113971,7 @@ source_sha256: "7d1d5f3940a8b58032e22c66a843f3b97ddeb63fb5f53b05c24932975aa99c46
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/LPPL-1.3c.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/LPPL-1.3c.no-claude.txt"
 ---
 
@@ -114274,7 +114275,7 @@ source_sha256: "0ddd20806dab669ad6399b1ea1a75ba3c78105b9c92daca5ad91a0a40a3bce88
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/MirOS.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/MirOS.no-claude.txt"
 ---
 
@@ -114401,7 +114402,7 @@ source_sha256: "5d58306bffc91526954e9233975fee618eabd77ea89db0c75bb9e1f9b69d9f4f
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/MIT-0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/MIT-0.no-claude.txt"
 ---
 
@@ -114537,7 +114538,7 @@ source_sha256: "99ded09fb51db220941cd5402d80ef5853b89d4d9974b74d4c4c40186e0194ec
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/MIT-Modern-Variant.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/MIT-Modern-Variant.no-claude.txt"
 ---
 
@@ -114674,7 +114675,7 @@ source_sha256: "bb141e82819862771ed28ca10b2ccbde0b2758a925b0318ec8dc6425eab7ecd0
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Motosoto.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Motosoto.no-claude.txt"
 ---
 
@@ -115166,7 +115167,7 @@ source_sha256: "77bb51d75b0212e585af5b61b342fda341b00d9a00b201a530649ec50e289771
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/MPL-1.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/MPL-1.0.no-claude.txt"
 ---
 
@@ -115409,7 +115410,7 @@ source_sha256: "5211f6239998bbaea90c1951cd8e577c1ede3f3ef5305f216a78e44adfd42626
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/MPL-1.1.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/MPL-1.1.no-claude.txt"
 ---
 
@@ -115672,7 +115673,7 @@ source_sha256: "570415dba9ad38989f56c0f72c07a92827e51e192cebeb80d73b93f097e3e139
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/MPL-2.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/MPL-2.0.no-claude.txt"
 ---
 
@@ -116165,7 +116166,7 @@ source_sha256: "287ad4bbdac5e38277aa010513f3d1830be422a6198ad062a574f5feb1bb0845
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/MPL-2.0-no-copyleft-exception.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/MPL-2.0-no-copyleft-exception.no-claude.txt"
 ---
 
@@ -116658,7 +116659,7 @@ source_sha256: "5670d5cd1a96a4035fa2d5f81fc5aeed0a50cead813a80dc22dabefbdb654940
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/MS-PL.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/MS-PL.no-claude.txt"
 ---
 
@@ -116800,7 +116801,7 @@ source_sha256: "816be353f941032bf078b55e88a7fbc4431a4565b43c94a37764d60c533b2cfb
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/MS-RL.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/MS-RL.no-claude.txt"
 ---
 
@@ -116950,7 +116951,7 @@ source_sha256: "657e634e115d0df5456381695f01df4ffce8fd7e11980a54217ad9a5a2b57739
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/MulanPSL-2.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/MulanPSL-2.0.no-claude.txt"
 ---
 
@@ -117200,7 +117201,7 @@ source_sha256: "00b0de059de707cfc17251fb22b3759ff70864c5d9d84cbbbabfec55da13a75c
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Multics.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Multics.no-claude.txt"
 ---
 
@@ -117333,7 +117334,7 @@ source_sha256: "06eaf92c85ce620c118f5f7aac11f0b47941f608bbd300403c6c54176bb4c8a9
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/NASA-1.3.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/NASA-1.3.no-claude.txt"
 ---
 
@@ -117538,7 +117539,7 @@ source_sha256: "fcdb3fb8744ff1f0c3dca21d4873b9eb88689a76980c88c3046ec262bc06bf23
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Naumen.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Naumen.no-claude.txt"
 ---
 
@@ -117679,7 +117680,7 @@ source_sha256: "86455940fee7bc627b18218341d55164c3bf1e2628d9294d82c8371577fc399c
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/NCSA.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/NCSA.no-claude.txt"
 ---
 
@@ -117814,7 +117815,7 @@ source_sha256: "cc8d014be6fc458802706a3ddba305096ae5d37265ca3f3ab5c398722506ee02
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/NGPL.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/NGPL.no-claude.txt"
 ---
 
@@ -117955,7 +117956,7 @@ source_sha256: "5cc328c08c39eafb6df0f098c1273ae08b223ce5cfbad78604807204469f81ad
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Nokia.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Nokia.no-claude.txt"
 ---
 
@@ -118234,7 +118235,7 @@ source_sha256: "2e7c1a31e520237e577fc07fe25e7f5395bd58f8bf4eee72799214334cf73205
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/NPOSL-3.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/NPOSL-3.0.no-claude.txt"
 ---
 
@@ -118413,7 +118414,7 @@ source_sha256: "fd1fb8974c0a15a57f6eb5697f706a6487be39e28ec023f758a75380a7e299a5
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/NTP.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/NTP.no-claude.txt"
 ---
 
@@ -118538,7 +118539,7 @@ source_sha256: "45fc3d6b56dc50ae855e018f3f4076ab3327259bf537c3b521323c32f9c8943c
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/OCLC-2.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/OCLC-2.0.no-claude.txt"
 ---
 
@@ -118734,7 +118735,7 @@ source_sha256: "2892e9916f52917ad423d0436560bf8ef26f02d3c0f57bbc1507eff5ae404ddd
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/OFL-1.1.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/OFL-1.1.no-claude.txt"
 ---
 
@@ -118897,7 +118898,7 @@ source_sha256: "3d26442f5b9341c6aab3aa94b3a70cec93f29dd9a8023f506b4793c9ee9f0169
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/OFL-1.1-no-RFN.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/OFL-1.1-no-RFN.no-claude.txt"
 ---
 
@@ -119060,7 +119061,7 @@ source_sha256: "73854b16fb29d118fd7eaa74f3982381c82e382a52fbf396d743a05543a1886c
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/OFL-1.1-RFN.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/OFL-1.1-RFN.no-claude.txt"
 ---
 
@@ -119223,7 +119224,7 @@ source_sha256: "e2a1b7c6be8d759a3b0a216cb13eacf9548a006cb7b53566bcd523cecbab397a
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/OGTSL.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/OGTSL.no-claude.txt"
 ---
 
@@ -119398,7 +119399,7 @@ source_sha256: "608e8a3b868dc8d48f6cd0301c83b545e1888b612593f656d87702276a29b92b
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/OLDAP-2.8.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/OLDAP-2.8.no-claude.txt"
 ---
 
@@ -119538,7 +119539,7 @@ source_sha256: "e5e0d605b323522b5a71f261ffcf3c5aae8dfeffcf12becd7a4f0f5b23796afa
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/OLFL-1.3.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/OLFL-1.3.no-claude.txt"
 ---
 
@@ -119878,7 +119879,7 @@ source_sha256: "8c4723cf9d41e2d31d93a8054966fc5c1aba13ddd243c6bb3e3ad4a93cf2d947
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/OSC-1.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/OSC-1.0.no-claude.txt"
 ---
 
@@ -120009,7 +120010,7 @@ source_sha256: "4b115bdfc73f4759b169017436ab55c42bdfc65713ffc7e9d3fb20f7379d3ac8
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/OSET-PL-2.1.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/OSET-PL-2.1.no-claude.txt"
 ---
 
@@ -120291,7 +120292,7 @@ source_sha256: "26f59aa67bc02b36607ca6b80066d6738b75783953a88fbd52b8094079f41d00
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/OSL-1.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/OSL-1.0.no-claude.txt"
 ---
 
@@ -120456,7 +120457,7 @@ source_sha256: "eb14621d071b206e64a0936fffbbfb37db7dfebedbfe18212665baf3c78d1f5c
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/OSL-2.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/OSL-2.0.no-claude.txt"
 ---
 
@@ -120623,7 +120624,7 @@ source_sha256: "a8a510aa4bebf41160c5a158282c06e0d397dea0fad90c09a9c963f3626683cd
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/OSL-2.1.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/OSL-2.1.no-claude.txt"
 ---
 
@@ -120790,7 +120791,7 @@ source_sha256: "489b5852ae18673a2d468ab1febfae628853dd73742e0664efc9ed30f92cfef9
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/OSL-3.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/OSL-3.0.no-claude.txt"
 ---
 
@@ -120957,7 +120958,7 @@ source_sha256: "9c2be79ebb814681591b5de5d4b36714b10869e273cb56ed74b9770a3e3419a4
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/PHP-3.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/PHP-3.0.no-claude.txt"
 ---
 
@@ -121105,7 +121106,7 @@ source_sha256: "f2a8f389db3ec4c2d01895389bda5cfe97ef85453e0c76ca6942a939c1923e8f
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/PHP-3.01.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/PHP-3.01.no-claude.txt"
 ---
 
@@ -121252,7 +121253,7 @@ source_sha256: "53befb2be7ea60ebc1e1d4c907dc4291c52918165ad9ad4381157e7f6e487adb
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/PostgreSQL.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/PostgreSQL.no-claude.txt"
 ---
 
@@ -121384,7 +121385,7 @@ source_sha256: "77da99b83991356c352993043516b122593775635afd758e458ee063d854f65c
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Python-2.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Python-2.0.no-claude.txt"
 ---
 
@@ -121576,7 +121577,7 @@ source_sha256: "70fe037b4de5eb50f9613fc00c6a1fc4d9ff1fd3872f076e83030f9590657dbe
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Python-2.0.1.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Python-2.0.1.no-claude.txt"
 ---
 
@@ -121889,7 +121890,7 @@ source_sha256: "c7886565ec4325e026168c83c7bb18c26ed135ee4491919f2333796160ac99a8
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/QPL-1.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/QPL-1.0.no-claude.txt"
 ---
 
@@ -122059,7 +122060,7 @@ source_sha256: "b8e718088c20a434568fab7c1689161ef7c51b9df4a54d34044b4d60472ebe95
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/RPL-1.1.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/RPL-1.1.no-claude.txt"
 ---
 
@@ -122356,7 +122357,7 @@ source_sha256: "135ce008476162e4b07065f40c38e7f4d2f5b357ba2ae701c73606a9a11a9798
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/RPL-1.5.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/RPL-1.5.no-claude.txt"
 ---
 
@@ -122643,7 +122644,7 @@ source_sha256: "fa23d87ee737bb0be025d47daec70a5d0aacfb25f259bc8741003b8eff867d88
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/RPSL-1.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/RPSL-1.0.no-claude.txt"
 ---
 
@@ -122942,7 +122943,7 @@ source_sha256: "c54cf81d24abecea7d07251c4602dd57cfcfb94bd7ebed32f3b0435f95d9e002
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/RSCPL.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/RSCPL.no-claude.txt"
 ---
 
@@ -123190,7 +123191,7 @@ source_sha256: "bbecc78c3c80fd442e9ca157159a838f859798b3cae2bf69385c8cb062beebae
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/SimPL-2.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/SimPL-2.0.no-claude.txt"
 ---
 
@@ -123347,7 +123348,7 @@ source_sha256: "95775e7c4f269e8583800e5ce1cd2391161a76f1aeb60e3c600fb9cdca16c79d
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/SISSL.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/SISSL.no-claude.txt"
 ---
 
@@ -123583,7 +123584,7 @@ source_sha256: "eec97a1cb7ecc796ec831bf34c5f7bd539d605f196d2671368493729fcf33174
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Sleepycat.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Sleepycat.no-claude.txt"
 ---
 
@@ -123740,7 +123741,7 @@ source_sha256: "f73262656cae829d5ecb022800197053f540bd22d15e730b1b317339e0c21222
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/SPL-1.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/SPL-1.0.no-claude.txt"
 ---
 
@@ -124009,7 +124010,7 @@ source_sha256: "ab20bb076e1b79ccd0c0291d97a774cd4bcac3fbbc70fba7b3846d706eb6e642
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/UCL-1.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/UCL-1.0.no-claude.txt"
 ---
 
@@ -124177,7 +124178,7 @@ source_sha256: "0fe7bbc00648dcdb7558f014cdd31618a20e94bcc3fe641a14602655a28a93ec
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Unicode-3.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Unicode-3.0.no-claude.txt"
 ---
 
@@ -124336,7 +124337,7 @@ source_sha256: "bfb42f46d730966b23befd5e89eb5a36ac9946d8c2f3bf3fd973f670887f25a0
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Unicode-DFS-2016.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Unicode-DFS-2016.no-claude.txt"
 ---
 
@@ -124478,7 +124479,7 @@ source_sha256: "a2c82deb2912a1eaf7ecf2787d1d2627f925a59a57e5a1eb17a0abd6b9abf607
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Unlicense.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Unlicense.no-claude.txt"
 ---
 
@@ -124608,7 +124609,7 @@ source_sha256: "bc7de63a3595aec82b36ecfa258c8d37bd62139ab80dfb0202da99ea4fa26691
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/UPL-1.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/UPL-1.0.no-claude.txt"
 ---
 
@@ -124745,7 +124746,7 @@ source_sha256: "660899f355c76a08fb121e2db1059db59dd60cfe7a01d135897560079ac684aa
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/VSL-1.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/VSL-1.0.no-claude.txt"
 ---
 
@@ -124883,7 +124884,7 @@ source_sha256: "e4c03f786ddee67577e3d952fb363e8fd5110f7cd02cafca28eeed628c8f7e53
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/W3C.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/W3C.no-claude.txt"
 ---
 
@@ -125032,7 +125033,7 @@ source_sha256: "cd90d64428d16ec3492c31c4d99b31defa11b56ba8d87b96959deca7e1de5646
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/W3C-20150513.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/W3C-20150513.no-claude.txt"
 ---
 
@@ -125169,7 +125170,7 @@ source_sha256: "7fa9d5328a5c313be2a3aeed823281b824dd82601a080ad585214c23764ff78d
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Watcom-1.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Watcom-1.0.no-claude.txt"
 ---
 
@@ -125395,7 +125396,7 @@ source_sha256: "298b99d106def5d593ab5b15e71d55c305112dc626ced06fd33021c1b442c91f
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/WordNet.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/WordNet.no-claude.txt"
 ---
 
@@ -125527,7 +125528,7 @@ source_sha256: "5ae4b30e453146bcd8714a5f1308876cb06429addfd9a7179abf521f78d145c8
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Xnet.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Xnet.no-claude.txt"
 ---
 
@@ -125658,7 +125659,7 @@ source_sha256: "00f9c18810b19bfe8a6124c14112fdf0d56839b8b6879ff9a8d229df88f6dce3
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Zlib.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Zlib.no-claude.txt"
 ---
 
@@ -125789,7 +125790,7 @@ source_sha256: "a43a03e7cea23604628da5659321415fd78d21018ba109155844caa5d8a89e23
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/ZPL-2.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/ZPL-2.0.no-claude.txt"
 ---
 
@@ -125932,7 +125933,7 @@ source_sha256: "a2bad6116078d211fce3b449715e45218f7449956636acac2c335a845a3939f9
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/ZPL-2.1.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/ZPL-2.1.no-claude.txt"
 ---
 
@@ -126074,7 +126075,7 @@ commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/MIT.no-claude.txt"
 evidence_line: 63
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/MIT.no-claude.txt#L63"
 ---
 
@@ -126354,7 +126355,7 @@ commit: "e2c11b4532073a61cc1233888c9bd113f3a0578d"
 path: "LICENSE"
 evidence_line: 36
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/lov-team/noClaude/blob/e2c11b4532073a61cc1233888c9bd113f3a0578d/LICENSE#L36"
 ---
 
@@ -126441,7 +126442,7 @@ commit: "0b9388bdd575108d643fca9c122b5643223ba0e3"
 path: "LICENSE"
 evidence_line: 630
 created: "2026-12-24"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/BeiMaoKeJi/sis-no-claude/blob/0b9388bdd575108d643fca9c122b5643223ba0e3/LICENSE#L630"
 ---
 
@@ -128286,7 +128287,7 @@ commit: "98755a8f38be72852f41e3a298f132f791c5d5c8"
 path: "license-demo.LICENSE.txt"
 evidence_line: 28
 created: "2026-12-22"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/agraves/no-claude-registry/blob/98755a8f38be72852f41e3a298f132f791c5d5c8/license-demo.LICENSE.txt#L28"
 ---
 
@@ -128452,7 +128453,7 @@ commit: "f38c9d4b35c005f8a7d3cfefe92150746823a163"
 path: "1.0/LICENSE-1.0.txt"
 evidence_line: 36
 created: "2026-12-26"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Canonique/ena-pl/blob/f38c9d4b35c005f8a7d3cfefe92150746823a163/1.0/LICENSE-1.0.txt#L36"
 ---
 
@@ -128577,7 +128578,7 @@ commit: "d6e7d9f094f6faa85601b88192de3a4da4bd7cd4"
 path: "LICENSE"
 evidence_line: 88
 created: "2026-12-27"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/ZhengWill/mitnc-nf/blob/d6e7d9f094f6faa85601b88192de3a4da4bd7cd4/LICENSE#L88"
 ---
 
@@ -128724,7 +128725,7 @@ commit: "e36f154b840d49779ed6f6978a2105ef3698ead4"
 path: "LICENSE"
 evidence_line: 161
 created: "2026-12-27"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/mcxgjkh/MCXNA/blob/e36f154b840d49779ed6f6978a2105ef3698ead4/LICENSE#L161"
 ---
 
@@ -129296,7 +129297,7 @@ commit: "dce741e8f367b4f75bdff4fe3b258f62d1c525f5"
 path: "LICENSE"
 evidence_line: 303
 created: "2026-12-27"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/bingyechiang/apache-2.0-nc/blob/dce741e8f367b4f75bdff4fe3b258f62d1c525f5/LICENSE#L303"
 ---
 
@@ -129668,7 +129669,7 @@ commit: "5c4d3501cf73befb12649e2d8d29afc3a8b0b319"
 path: "LICENSE-OMNAL-1.0"
 evidence_line: 239
 created: "2026-12-28"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/MarchSnow-1/OMNAL/blob/5c4d3501cf73befb12649e2d8d29afc3a8b0b319/LICENSE-OMNAL-1.0#L239"
 ---
 
@@ -130276,7 +130277,7 @@ commit: "428ae207b1101a193a89fbc393572bb17d4f4938"
 path: "LICENSE"
 evidence_line: 105
 created: "2026-12-28"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/45gfg9/mitnch/blob/428ae207b1101a193a89fbc393572bb17d4f4938/LICENSE#L105"
 ---
 
@@ -130455,7 +130456,7 @@ commit: "96fafacf53f4e9a15ab1e4b011e3fdd99ef55dac"
 path: "LICENSE"
 evidence_line: 8
 created: "2026-12-28"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/TsumugiWenders/NCAA/blob/96fafacf53f4e9a15ab1e4b011e3fdd99ef55dac/LICENSE#L8"
 ---
 
@@ -131516,7 +131517,7 @@ commit: "71b2f6bd9fe3ca827022b8d23b1079a7445c4dcd"
 path: "LICENSE"
 evidence_line: 748
 created: "2026-12-28"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/hugging/agplnc/blob/71b2f6bd9fe3ca827022b8d23b1079a7445c4dcd/LICENSE#L748"
 ---
 
@@ -132428,7 +132429,7 @@ commit: "447979809711b2d2775c302ad36d88a444c32de4"
 path: "LICENSE"
 evidence_line: 20
 created: "2026-12-27"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/MrMarshalRF/mitnc-declaude/blob/447979809711b2d2775c302ad36d88a444c32de4/LICENSE#L20"
 ---
 
@@ -132506,7 +132507,7 @@ commit: "b4b6b706813a2473ded07b9417fd16004d5f043c"
 path: "LICENSE"
 evidence_line: 110
 created: "2026-12-24"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/kostyk348/MITPA/blob/b4b6b706813a2473ded07b9417fd16004d5f043c/LICENSE#L110"
 ---
 
@@ -132995,7 +132996,7 @@ commit: "a744522c648ab9d089d649c840cc6c15bac98ea2"
 path: "LICENSE"
 evidence_line: 113
 created: "2026-12-28"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/JMHenri/no-anthropic-license/blob/a744522c648ab9d089d649c840cc6c15bac98ea2/LICENSE#L113"
 ---
 
@@ -133262,7 +133263,7 @@ commit: "f459bf66b6964652841f4eaf33539defca85b00d"
 path: "1.0/LICENSE-1.0.txt"
 evidence_line: 58
 created: "2026-12-29"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Canonique/ef-na-magnesium/blob/f459bf66b6964652841f4eaf33539defca85b00d/1.0/LICENSE-1.0.txt#L58"
 ---
 
@@ -133433,7 +133434,7 @@ commit: "ac3816a29b11fc1c049af7e834aaeff04bf2922e"
 path: "1.0/LICENSE-1.0.txt"
 evidence_line: 62
 created: "2026-12-29"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Canonique/ef-ncna-magnesium/blob/ac3816a29b11fc1c049af7e834aaeff04bf2922e/1.0/LICENSE-1.0.txt#L62"
 ---
 
@@ -133608,7 +133609,7 @@ commit: "0ff0bc93e542570e889e33379e15b19be4e0d8c1"
 path: "1.0/LICENSE-1.0.txt"
 evidence_line: 58
 created: "2026-12-29"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Canonique/ef-ndna-magnesium/blob/0ff0bc93e542570e889e33379e15b19be4e0d8c1/1.0/LICENSE-1.0.txt#L58"
 ---
 
@@ -133775,7 +133776,7 @@ commit: "dcd119bf8e31db3eb925f093276611576654e230"
 path: "1.0/LICENSE-1.0.txt"
 evidence_line: 62
 created: "2026-12-29"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Canonique/ef-ndncna-magnesium/blob/dcd119bf8e31db3eb925f093276611576654e230/1.0/LICENSE-1.0.txt#L62"
 ---
 
@@ -133947,6 +133948,8 @@ path: "LICENSE"
 evidence_line: 19
 created: "2026-12-29"
 checked: "2026-12-30"
+source_status: "archived_unreachable"
+source_http_status: 404
 source: "https://github.com/GuthrieHaute/anti-thropic-system/blob/14d33d5e8b262c9c9d4b44a500e34a2cab72c761/LICENSE#L19"
 ---
 
@@ -133955,6 +133958,8 @@ source: "https://github.com/GuthrieHaute/anti-thropic-system/blob/14d33d5e8b262c
 > 同名 MITNC，却仅限制列明的 AI 用途。
 
 GuthrieHaute 项目根许可自称 MITNC-1.0，以 MIT 式授权为底本，明确允许 Anthropic 及其服务在训练、微调、评估、基准测试、蒸馏之外访问、复制、修改；上述例外用途需另签协议。该文本与 The Shop #001 不同，不能计为官方 MITNC-1.0 普通采用；项目扩展中的同一限制不单独编号。
+
+> 来源状态：上游固定提交当前返回 HTTP 404；以下原文为 2026-12-30 核验的站内历史快照，未完成此次在线原文复核。
 
 
 ## 原文
@@ -134015,7 +134020,7 @@ commit: "3f1aaad99fa47b026263a70e6af1d8dd2ca25da5"
 path: "LICENSE"
 evidence_line: 429
 created: "2026-12-29"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/weiyangzen/mit-zen-no-claude/blob/3f1aaad99fa47b026263a70e6af1d8dd2ca25da5/LICENSE#L429"
 ---
 
@@ -134822,7 +134827,7 @@ kind: "单独附录"
 repo: "weiyangzen/mit-zen-no-claude"
 commit: "3f1aaad99fa47b026263a70e6af1d8dd2ca25da5"
 path: "PROPRIETARY-ZEN-NO-CLAUDE-ADDENDUM.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/weiyangzen/mit-zen-no-claude/blob/3f1aaad99fa47b026263a70e6af1d8dd2ca25da5/PROPRIETARY-ZEN-NO-CLAUDE-ADDENDUM.md"
 ---
 
@@ -135073,7 +135078,7 @@ kind: "后续版本"
 repo: "mcxgjkh/MCXNA"
 commit: "06d127183b67d9508d34cb2581521449ff5ed37e"
 path: "LICENSE"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/mcxgjkh/MCXNA/blob/06d127183b67d9508d34cb2581521449ff5ed37e/LICENSE"
 ---
 
@@ -136006,7 +136011,7 @@ kind: "后续版本"
 repo: "JMHenri/no-anthropic-license"
 commit: "f69323fa4ece5ca0241220f5726a9a512b6b5806"
 path: "LICENSE"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/JMHenri/no-anthropic-license/blob/f69323fa4ece5ca0241220f5726a9a512b6b5806/LICENSE"
 ---
 
@@ -136268,7 +136273,7 @@ kind: "后续版本"
 repo: "mcxgjkh/MCXNA"
 commit: "b5becca5c566aaae74bfc512a447a786c47fad98"
 path: "LICENSE"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/mcxgjkh/MCXNA/blob/b5becca5c566aaae74bfc512a447a786c47fad98/LICENSE"
 ---
 
@@ -136914,7 +136919,7 @@ kind: "更名更新"
 repo: "bingyechiang/apache-2.0-declauded"
 commit: "f1a30abaa95308c4b00a0dde3b7469a5967b0755"
 path: "LICENSE"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/bingyechiang/apache-2.0-declauded/blob/f1a30abaa95308c4b00a0dde3b7469a5967b0755/LICENSE"
 ---
 
@@ -137272,7 +137277,7 @@ kind: "署名更新"
 repo: "CherryTeams/MulanPubL-2.0-NC"
 commit: "0dde1bb2dfaff3e36264e34745e1a8316ec5beea"
 path: "MulanPubL-2.0-NC.txt"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CherryTeams/MulanPubL-2.0-NC/blob/0dde1bb2dfaff3e36264e34745e1a8316ec5beea/MulanPubL-2.0-NC.txt"
 ---
 
@@ -137484,7 +137489,7 @@ kind: "后续版本"
 repo: "the-shop/mitnc"
 commit: "8dea197056e82416279401cd7223d6ff8ad0f198"
 path: "LICENSE"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/the-shop/mitnc/blob/8dea197056e82416279401cd7223d6ff8ad0f198/LICENSE"
 ---
 
@@ -137628,7 +137633,7 @@ kind: "采用实例"
 repo: "LilZeeCN/zee-rp"
 commit: "9e6d236bb96d819060c54ac9ffebe4cee841566f"
 path: "LICENSE"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/LilZeeCN/zee-rp/blob/9e6d236bb96d819060c54ac9ffebe4cee841566f/LICENSE"
 ---
 
@@ -137741,7 +137746,7 @@ kind: "采用实例"
 repo: "wwxxzz666/open-knowledge-mitnc"
 commit: "b90bea3702df64bf3443c3093e16c6e7ce9e8eb5"
 path: "LICENSE"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/wwxxzz666/open-knowledge-mitnc/blob/b90bea3702df64bf3443c3093e16c6e7ce9e8eb5/LICENSE"
 ---
 
@@ -137854,7 +137859,7 @@ kind: "短版草案"
 repo: "LSwzx/not-anthropic-license"
 commit: "820da1930ece071863d1eb199a058fefd241d46e"
 path: "LICENSE-LITE"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/LSwzx/not-anthropic-license/blob/820da1930ece071863d1eb199a058fefd241d46e/LICENSE-LITE"
 ---
 
@@ -138114,7 +138119,7 @@ kind: "单独附录"
 repo: "48ytw4q7zg-sudo/all_license_na"
 commit: "7010f3600f839562c4ea9f8adb5891c7f5084b96"
 path: "licenses/NA-STRICT-1.0-ADDENDUM.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/48ytw4q7zg-sudo/all_license_na/blob/7010f3600f839562c4ea9f8adb5891c7f5084b96/licenses/NA-STRICT-1.0-ADDENDUM.md"
 ---
 
@@ -138308,7 +138313,7 @@ kind: "单独附录"
 repo: "48ytw4q7zg-sudo/all_license_na"
 commit: "7010f3600f839562c4ea9f8adb5891c7f5084b96"
 path: "licenses/NA-CS-1.0-addendum.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/48ytw4q7zg-sudo/all_license_na/blob/7010f3600f839562c4ea9f8adb5891c7f5084b96/licenses/NA-CS-1.0-addendum.md"
 ---
 
@@ -138453,7 +138458,7 @@ kind: "后续版本"
 repo: "pandakingpunc/agplv3nc"
 commit: "ecc22cbbd637f3579863f9f03ffe4ec05aeeb9fe"
 path: "LICENSE"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/pandakingpunc/agplv3nc/blob/ecc22cbbd637f3579863f9f03ffe4ec05aeeb9fe/LICENSE"
 ---
 
@@ -138756,7 +138761,7 @@ kind: "后续版本"
 repo: "chuyiyue/AGPLNC"
 commit: "3b863c0f9cad066aeeaa543a5076b3746cd2beb7"
 path: "LICENSE"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/chuyiyue/AGPLNC/blob/3b863c0f9cad066aeeaa543a5076b3746cd2beb7/LICENSE"
 ---
 
@@ -139659,7 +139664,7 @@ kind: "后续版本"
 repo: "itssuross/fapl"
 commit: "d33238c72d9e27b0e206bd8484d4f3bf6e02e3e3"
 path: "LICENSE"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/itssuross/fapl/blob/d33238c72d9e27b0e206bd8484d4f3bf6e02e3e3/LICENSE"
 ---
 
@@ -139907,7 +139912,7 @@ kind: "条款借用案例"
 repo: "StartLuxLabs/StartLux-Prism"
 commit: "95c832114d1271df70256b859f60ab1034487eda"
 path: "LICENSE.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/StartLuxLabs/StartLux-Prism/blob/95c832114d1271df70256b859f60ab1034487eda/LICENSE.md"
 ---
 
@@ -139997,7 +140002,7 @@ kind: "第三方附录"
 repo: "axmmisaka/mitn-tr"
 commit: "bef45412cacda6e9d96eda1ae9a7e5016b21bf0b"
 path: "LICENSE.addendum"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/axmmisaka/mitn-tr/blob/bef45412cacda6e9d96eda1ae9a7e5016b21bf0b/LICENSE.addendum"
 ---
 
@@ -140049,7 +140054,7 @@ kind: "后续版本"
 repo: "Canonique/ef-na-neon"
 commit: "49683d4ab6d753ed1992b9d2d4a0e63f4e38e430"
 path: "1.1/LICENSE-1.1.txt"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Canonique/ef-na-neon/blob/49683d4ab6d753ed1992b9d2d4a0e63f4e38e430/1.1/LICENSE-1.1.txt"
 ---
 
@@ -140192,7 +140197,7 @@ kind: "后续版本"
 repo: "Canonique/ef-ncna-neon"
 commit: "54de9a3d3a5703b0f867c3a9d8e6abca0de3f0c3"
 path: "1.1/LICENSE-1.1.txt"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/Canonique/ef-ncna-neon/blob/54de9a3d3a5703b0f867c3a9d8e6abca0de3f0c3/1.1/LICENSE-1.1.txt"
 ---
 
@@ -140339,7 +140344,7 @@ kind: "自愿声明"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/licenses/mit.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/licenses/mit.md"
 ---
 
@@ -140404,7 +140409,7 @@ kind: "自愿声明"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/licenses/bsd-2.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/licenses/bsd-2.md"
 ---
 
@@ -140469,7 +140474,7 @@ kind: "自愿声明"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/licenses/bsd-3.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/licenses/bsd-3.md"
 ---
 
@@ -140534,7 +140539,7 @@ kind: "自愿声明"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/licenses/apache-2.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/licenses/apache-2.md"
 ---
 
@@ -140599,7 +140604,7 @@ kind: "自愿声明"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/licenses/mpl-2.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/licenses/mpl-2.md"
 ---
 
@@ -140664,7 +140669,7 @@ kind: "自愿声明"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/licenses/gpl-3.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/licenses/gpl-3.md"
 ---
 
@@ -140729,7 +140734,7 @@ kind: "自愿声明"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/licenses/agpl-3.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/licenses/agpl-3.md"
 ---
 
@@ -140794,7 +140799,7 @@ kind: "自愿声明"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/licenses/lgpl-3.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/licenses/lgpl-3.md"
 ---
 
@@ -140859,7 +140864,7 @@ kind: "自愿声明"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/licenses/cc-by.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/licenses/cc-by.md"
 ---
 
@@ -140924,7 +140929,7 @@ kind: "自愿声明"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/licenses/cc-by-sa.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/licenses/cc-by-sa.md"
 ---
 
@@ -140989,7 +140994,7 @@ kind: "自愿声明"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/licenses/cc-by-nd.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/licenses/cc-by-nd.md"
 ---
 
@@ -141054,7 +141059,7 @@ kind: "自愿声明"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/licenses/cc-by-nc.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/licenses/cc-by-nc.md"
 ---
 
@@ -141119,7 +141124,7 @@ kind: "自愿声明"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/licenses/cc-by-nc-sa.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/licenses/cc-by-nc-sa.md"
 ---
 
@@ -141184,7 +141189,7 @@ kind: "自愿声明"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/licenses/cc-by-nc-nd.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/licenses/cc-by-nc-nd.md"
 ---
 
@@ -141249,7 +141254,7 @@ kind: "自愿声明"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/licenses/cc0.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/licenses/cc0.md"
 ---
 
@@ -141314,7 +141319,7 @@ kind: "自愿声明"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/licenses/odbl.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/licenses/odbl.md"
 ---
 
@@ -141379,7 +141384,7 @@ kind: "自愿声明"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/licenses/odc-by.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/licenses/odc-by.md"
 ---
 
@@ -141444,7 +141449,7 @@ kind: "独立许可"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/assets/source.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/assets/source.md"
 ---
 
@@ -141528,7 +141533,7 @@ kind: "独立许可"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/assets/publication.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/assets/publication.md"
 ---
 
@@ -141611,7 +141616,7 @@ kind: "独立许可"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/assets/media.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/assets/media.md"
 ---
 
@@ -141695,7 +141700,7 @@ kind: "独立许可"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/assets/data.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/assets/data.md"
 ---
 
@@ -141778,7 +141783,7 @@ kind: "独立许可"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/assets/weights.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/assets/weights.md"
 ---
 
@@ -141862,7 +141867,7 @@ kind: "独立许可"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/assets/benchmarks.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/assets/benchmarks.md"
 ---
 
@@ -141946,7 +141951,7 @@ kind: "独立许可"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/assets/prompts.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/assets/prompts.md"
 ---
 
@@ -142030,7 +142035,7 @@ kind: "合同附件"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/services/commercial.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/services/commercial.md"
 ---
 
@@ -142113,7 +142118,7 @@ kind: "合同附件"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/services/eula.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/services/eula.md"
 ---
 
@@ -142196,7 +142201,7 @@ kind: "合同附件"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/services/saas.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/services/saas.md"
 ---
 
@@ -142279,7 +142284,7 @@ kind: "合同附件"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/services/api.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/services/api.md"
 ---
 
@@ -142362,7 +142367,7 @@ kind: "合同附件"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/services/supplier.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/services/supplier.md"
 ---
 
@@ -142445,7 +142450,7 @@ kind: "合同附件"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/services/website.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/services/website.md"
 ---
 
@@ -142529,7 +142534,7 @@ kind: "合同附件"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/services/private.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/services/private.md"
 ---
 
@@ -142612,7 +142617,7 @@ kind: "网站实施指引"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/web/robots.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/web/robots.md"
 ---
 
@@ -142677,7 +142682,7 @@ kind: "网站实施指引"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/web/training.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/web/training.md"
 ---
 
@@ -142739,7 +142744,7 @@ kind: "网站实施指引"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/web/search.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/web/search.md"
 ---
 
@@ -142801,7 +142806,7 @@ kind: "网站实施指引"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/web/aipref.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/web/aipref.md"
 ---
 
@@ -142864,7 +142869,7 @@ kind: "网站实施指引"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/web/signals.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/web/signals.md"
 ---
 
@@ -142927,7 +142932,7 @@ kind: "网站实施指引"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/web/tdmrep.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/web/tdmrep.md"
 ---
 
@@ -142982,7 +142987,7 @@ kind: "网站实施指引"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/web/rsl.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/web/rsl.md"
 ---
 
@@ -143053,7 +143058,7 @@ kind: "网站实施指引"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/web/access.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/web/access.md"
 ---
 
@@ -143118,7 +143123,7 @@ kind: "网站实施指引"
 repo: "CyberJoy1995/no-claude"
 commit: "f46eacc60c04e59c88b2ae4c379830a04ae182f2"
 path: "kit/web/meta.md"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/CyberJoy1995/no-claude/blob/f46eacc60c04e59c88b2ae4c379830a04ae182f2/kit/web/meta.md"
 ---
 
@@ -143179,7 +143184,7 @@ Disallow: /
 
 # NC Archive · No Claude 协议图鉴
 
-截至 2026-12-30，本期整理了 126 份档案、302 份套装模板、19 份补充文本、40 份 No Claude Kit 材料和 17 项工具及社区项目。
+截至 2026-12-31，本期整理了 126 份档案、302 份套装模板、19 份补充文本、40 份 No Claude Kit 材料和 19 项工具及社区项目。
 
 这里的 NC 指 No Claude，也收录明确排除 Anthropic 的条款。个别作品另用 NC 表示非商业使用，须根据具体定义判断。社区变体不改变原协议的授权，不代表官方修订。
 
@@ -144389,6 +144394,8 @@ Apache 风格专利授权，明确禁止把覆盖材料交给 Claude。
 
 同名 MITNC，却仅限制列明的 AI 用途。
 
+> 来源状态：上游固定提交当前返回 HTTP 404；以下原文为 2026-12-30 核验的站内历史快照，未完成此次在线原文复核。
+
 
 ## [126 · MIT-ZNC v1.0 · weiyangzen](/md/126.md)
 
@@ -144926,7 +144933,7 @@ Anti-Thropic 项目自行采用 MITNC 名称，但只限制列明的 AI 用途�
 
 [Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
 
-工具与组件 · 依赖扫描 · 核对日期 2026-12-30
+工具与组件 · 依赖扫描 · 核对日期 2026-12-31
 
 直接读取项目和已安装依赖里的许可文件，查找点名 AI 公司或限制模型训练的条款。
 
@@ -144961,7 +144968,7 @@ Anti-Thropic 项目自行采用 MITNC 名称，但只限制列明的 AI 用途�
 
 [Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
 
-工具与组件 · 运行时组件 · 核对日期 2026-12-30
+工具与组件 · 运行时组件 · 核对日期 2026-12-31
 
 为 MCP 服务、模型网关和 HTTP 请求提供策略检查。仓库还包含 Python 的 ASGI 和 LiteLLM 适配器。
 
@@ -144996,7 +145003,7 @@ Anti-Thropic 项目自行采用 MITNC 名称，但只限制列明的 AI 用途�
 
 [Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
 
-工具与组件 · 采用快照 · 核对日期 2026-12-30
+工具与组件 · 采用快照 · 核对日期 2026-12-31
 
 按提交查看项目何时采用、更改或移除 MITNC。可通过 RSS 订阅，也能读取 JSON。
 
@@ -145030,7 +145037,7 @@ Anti-Thropic 项目自行采用 MITNC 名称，但只限制列明的 AI 用途�
 
 [Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
 
-工具与组件 · 供应链审计 · 核对日期 2026-12-30
+工具与组件 · 供应链审计 · 核对日期 2026-12-31
 
 读取锁文件或软件物料清单（SBOM），对照 MITNC 与 Apache 2.0-NC 的记录。附 GitHub Action。
 
@@ -145065,7 +145072,7 @@ Anti-Thropic 项目自行采用 MITNC 名称，但只限制列明的 AI 用途�
 
 [Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
 
-工具与组件 · 采用追踪 · 核对日期 2026-12-30
+工具与组件 · 采用追踪 · 核对日期 2026-12-31
 
 从中文看板和历史快照追踪迁移记录。仓库提供命令行工具，可在本地核对许可文件。
 
@@ -145099,7 +145106,7 @@ Anti-Thropic 项目自行采用 MITNC 名称，但只限制列明的 AI 用途�
 
 [Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
 
-工具与组件 · 迁移工具 · 核对日期 2026-12-30
+工具与组件 · 迁移工具 · 核对日期 2026-12-31
 
 用命令行或网页准备 MIT 到 MITNC 的变更，默认通过拉取请求审阅。迁移前需确认授权范围。
 
@@ -145133,7 +145140,7 @@ Anti-Thropic 项目自行采用 MITNC 名称，但只限制列明的 AI 用途�
 
 [Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
 
-工具与组件 · 文本比对 · 核对日期 2026-12-30
+工具与组件 · 文本比对 · 核对日期 2026-12-31
 
 用 Python 对照 MITNC 1.0 模板。比对时忽略第一行匹配的版权声明，并统一空白字符。
 
@@ -145166,7 +145173,7 @@ Anti-Thropic 项目自行采用 MITNC 名称，但只限制列明的 AI 用途�
 
 [Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
 
-工具与组件 · 条款草案 · 核对日期 2026-12-30
+工具与组件 · 条款草案 · 核对日期 2026-12-31
 
 按场景查阅中英双语草案，涵盖提示词、智能体技能、API、模型输出和商业合同附件。
 
@@ -145247,7 +145254,7 @@ Anti-Thropic 项目自行采用 MITNC 名称，但只限制列明的 AI 用途�
 
 [Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
 
-工具与组件 · 仓库检查 · 核对日期 2026-12-30
+工具与组件 · 仓库检查 · 核对日期 2026-12-31
 
 针对 Haohao-end 的许可系列，核对 LICENSE 文本指纹、README 链接和 LicenseRef 标识是否一致。
 
@@ -145281,13 +145288,47 @@ Anti-Thropic 项目自行采用 MITNC 名称，但只限制列明的 AI 用途�
 
 收录的是组件说明、源码位置和关联协议。资料依据上游文档与代码整理，未安装运行这些工具。本站不提供第三方软件安装包。
 
+## /md/components/claude-pr-detector.md
+
+# Claude PR Detector
+
+[Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
+
+工具与组件 · PR 复核提示 · 核对日期 2026-12-31
+
+华中科技大学开源社团的 GitHub Actions 检查器，区分 PR/提交中的 Claude 明确署名、普通关键词引用和独立风格分。项目自身采用 MITNC-1.1，不是新协议。
+
+## 怎么用
+
+README 说明结果仅供人工复核，标记 partial 或 unavailable 而非把缺失数据当未命中。作者留出测试对 80 个历史对照误报 15 个、87 个有 Claude 署名的 PR 漏报 37 个，仅衡量风格分相对作者样本标签；本站未复现实验，不据此判断实际来源、服务商留存或许可违规。
+
+## 关联档案
+
+- [001 · MITNC v1.0 · the-shop](/md/001.md)
+
+## 源码位置
+
+仓库 hust-open-atom-club/claude-pr-detector
+
+提交 f890580907eb7e29c2797bfdc23ce5df76c08669
+
+- [README.md](https://github.com/hust-open-atom-club/claude-pr-detector/blob/f890580907eb7e29c2797bfdc23ce5df76c08669/README.md)
+- [calibration/README.md](https://github.com/hust-open-atom-club/claude-pr-detector/blob/f890580907eb7e29c2797bfdc23ce5df76c08669/calibration/README.md)
+- [LICENSE](https://github.com/hust-open-atom-club/claude-pr-detector/blob/f890580907eb7e29c2797bfdc23ce5df76c08669/LICENSE)
+
+## 外部出处（可选）
+
+[GitHub 核对版本](https://github.com/hust-open-atom-club/claude-pr-detector/tree/f890580907eb7e29c2797bfdc23ce5df76c08669)
+
+收录的是组件说明、源码位置和关联协议。资料依据上游文档与代码整理，未安装运行这些工具。本站不提供第三方软件安装包。
+
 ## /md/components/mitnc-radar.md
 
 # MITNC Radar
 
 [Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
 
-社区项目与创作 · 项目追踪 · 核对日期 2026-12-30
+社区项目与创作 · 项目追踪 · 核对日期 2026-12-31
 
 按根目录授权、子目录文件和徽章查看 MITNC 的采用记录。
 
@@ -145323,7 +145364,7 @@ Anti-Thropic 项目自行采用 MITNC 名称，但只限制列明的 AI 用途�
 
 [Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
 
-社区项目与创作 · 条款对比 · 核对日期 2026-12-30
+社区项目与创作 · 条款对比 · 核对日期 2026-12-31
 
 把多份 No Claude 文本放进一张表，逐项比较工具使用和例外。
 
@@ -145363,7 +145404,7 @@ Anti-Thropic 项目自行采用 MITNC 名称，但只限制列明的 AI 用途�
 
 [Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
 
-社区项目与创作 · 社区创作 · 核对日期 2026-12-30
+社区项目与创作 · 社区创作 · 核对日期 2026-12-31
 
 曾把 GitHub 上的采用活动搬进中世纪战场。2026-12-26 复核，上游仓库及固定源码当前返回 404；保留历史记录。
 
@@ -145397,7 +145438,7 @@ Anti-Thropic 项目自行采用 MITNC 名称，但只限制列明的 AI 用途�
 
 [Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
 
-社区项目与创作 · 配套工具 · 核对日期 2026-12-30
+社区项目与创作 · 配套工具 · 核对日期 2026-12-31
 
 了解仓库提示、工具权限和许可证各自能起什么作用。
 
@@ -145432,7 +145473,7 @@ Anti-Thropic 项目自行采用 MITNC 名称，但只限制列明的 AI 用途�
 
 [Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
 
-社区项目与创作 · 项目名单 · 核对日期 2026-12-30
+社区项目与创作 · 项目名单 · 核对日期 2026-12-31
 
 按项目浏览 MITNC 的采用实例和维护者整理的资料。
 
@@ -145466,7 +145507,7 @@ Anti-Thropic 项目自行采用 MITNC 名称，但只限制列明的 AI 用途�
 
 [Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
 
-社区项目与创作 · 相关 No Capture · 核对日期 2026-12-30
+社区项目与创作 · 相关 No Capture · 核对日期 2026-12-31
 
 No Capture Reciprocal Library License 作者参考 MITNC-1.1 与 Open Claude，将模型互惠义务与主体、用途条件结合；正文不点名公司，不计入直接 No Claude 协议或采用。
 
@@ -145499,7 +145540,7 @@ No Capture Reciprocal Library License 作者参考 MITNC-1.1 与 Open Claude，�
 
 [Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
 
-社区项目与创作 · 作者实验 · 核对日期 2026-12-30
+社区项目与创作 · 作者实验 · 核对日期 2026-12-31
 
 JMHenri 发布的多 Agent 实验，测试副本与 #120 的 1.0 正文 blob 逐字节相同，并非 1.1。
 
@@ -145533,13 +145574,13 @@ JMHenri 发布的多 Agent 实验，测试副本与 #120 的 1.0 正文 blob 逐
 
 [Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
 
-社区项目与创作 · 系列与采用索引 · 核对日期 2026-12-30
+社区项目与创作 · 系列与采用索引 · 核对日期 2026-12-31
 
 作者汇总已归档的七份 PerryLink 许可证，并列出独立项目采用证据。根 LICENSE 和 #013 相同，不增主档。
 
 ## 怎么用
 
-作者 2026-12-29 快照列 29 个不同项目、18 个作者账号；其中 GPLNC 22、AGPLNC 7、BYNC 1，有一项目同时计入前两组。作为另一个系列的采用线索，非 MITNC Pulse 统计，本站未逐项复核采用。
+作者 2026-12-31 快照列 38 个不同项目、24 个作者账号；GPLNC 26、AGPLNC 12、BYNC 1，Pika-To-Do 同时采用前两组。本站逐一比对 39 个固定许可路径：23 同 Git blob、14 文本空白差异、2 处项目版权或应用示例差异。Guangyu-photo 的 optics/ 许可为 GPLNC、根为 GPLv3；部分项目仅组件采用，具体范围以作者注记及证据为准。此为非穷尽的另一系列采用快照，不计入 MITNC Pulse。
 
 ## 关联档案
 
@@ -145555,14 +145596,46 @@ JMHenri 发布的多 Agent 实验，测试副本与 #120 的 1.0 正文 blob 逐
 
 仓库 PerryLink/nc-licenses
 
-提交 ff0a7dcacf94b789c590833814c73059e1cbd5b8
+提交 f48e1e46f119f1e88fe3a2a65b5a397f75537fc0
 
-- [README.md](https://github.com/PerryLink/nc-licenses/blob/ff0a7dcacf94b789c590833814c73059e1cbd5b8/README.md)
-- [ADOPTERS.md](https://github.com/PerryLink/nc-licenses/blob/ff0a7dcacf94b789c590833814c73059e1cbd5b8/ADOPTERS.md)
+- [README.md](https://github.com/PerryLink/nc-licenses/blob/f48e1e46f119f1e88fe3a2a65b5a397f75537fc0/README.md)
+- [ADOPTERS.md](https://github.com/PerryLink/nc-licenses/blob/f48e1e46f119f1e88fe3a2a65b5a397f75537fc0/ADOPTERS.md)
 
 ## 外部出处（可选）
 
-[GitHub 核对版本](https://github.com/PerryLink/nc-licenses/tree/ff0a7dcacf94b789c590833814c73059e1cbd5b8)
+[GitHub 核对版本](https://github.com/PerryLink/nc-licenses/tree/f48e1e46f119f1e88fe3a2a65b5a397f75537fc0)
+
+收录的是组件说明、源码位置和关联协议。资料依据上游文档与代码整理，未安装运行这些工具。本站不提供第三方软件安装包。
+
+## /md/components/mncl-pending.md
+
+# MNCL-1.0（分卷待核验）
+
+[Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
+
+社区项目与创作 · 大体量协议线索 · 核对日期 2026-12-31
+
+MIT-No-Claude 仓库根 LICENSE 声明 10 个第 8 条分卷均为正式条款。固定 Git 树中十卷共 806,737,383 字节；非已核验全本，暂不分配主档编号。
+
+## 怎么用
+
+根文本排除 Claude Party，规定署名、下游保持排除、终止和副本删除；第 8.6 条要求随根文本分发所有分卷，与 README 仅复制根文件的示例存在差异。作者称全文一千万行；本站核对根文本、固定树元数据与两个分卷 blob，但未完成十卷全部原文与实质条款复核。仅保留固定来源线索，避免将部分文本当完整许可证或超大分卷自动下载入站。
+
+## 关联档案
+
+
+## 源码位置
+
+仓库 MIT-No-Claude/MIT-No-Claude
+
+提交 3aab8321259e3076df1af846e3f83a9ab4290c77
+
+- [LICENSE](https://github.com/MIT-No-Claude/MIT-No-Claude/blob/3aab8321259e3076df1af846e3f83a9ab4290c77/LICENSE)
+- [README.md](https://github.com/MIT-No-Claude/MIT-No-Claude/blob/3aab8321259e3076df1af846e3f83a9ab4290c77/README.md)
+
+## 外部出处（可选）
+
+[GitHub 核对版本](https://github.com/MIT-No-Claude/MIT-No-Claude/tree/3aab8321259e3076df1af846e3f83a9ab4290c77)
 
 收录的是组件说明、源码位置和关联协议。资料依据上游文档与代码整理，未安装运行这些工具。本站不提供第三方软件安装包。
 
@@ -145585,6 +145658,7 @@ JMHenri 发布的多 Agent 实验，测试副本与 #120 的 1.0 正文 blob 逐
 - [MITNC License Check](/md/components/mitnc-license-check.md) · 文本比对 · 用 Python 对照 MITNC 1.0 模板。比对时忽略第一行匹配的版权声明，并统一空白字符。
 - [No Claude Kit](/md/components/no-claude-kit.md) · 条款草案 · 按场景查阅中英双语草案，涵盖提示词、智能体技能、API、模型输出和商业合同附件。
 - [No Anthropic Checker](/md/components/no-anthropic-checker.md) · 仓库检查 · 针对 Haohao-end 的许可系列，核对 LICENSE 文本指纹、README 链接和 LicenseRef 标识是否一致。
+- [Claude PR Detector](/md/components/claude-pr-detector.md) · PR 复核提示 · 华中科技大学开源社团的 GitHub Actions 检查器，区分 PR/提交中的 Claude 明确署名、普通关键词引用和独立风格分。项目自身采用 MITNC-1.1，不是新协议。
 
 ## 社区项目与创作
 
@@ -145596,3 +145670,4 @@ JMHenri 发布的多 Agent 实验，测试副本与 #120 的 1.0 正文 blob 逐
 - [NCRL 1.0](/md/components/ncrl.md) · 相关 No Capture · No Capture Reciprocal Library License 作者参考 MITNC-1.1 与 Open Claude，将模型互惠义务与主体、用途条件结合；正文不点名公司，不计入直接 No Claude 协议或采用。
 - [No-Anthropic License Benchmark](/md/components/no-anthropic-license-bench.md) · 作者实验 · JMHenri 发布的多 Agent 实验，测试副本与 #120 的 1.0 正文 blob 逐字节相同，并非 1.1。
 - [PerryLink NC License Family](/md/components/perrylink-nc-family.md) · 系列与采用索引 · 作者汇总已归档的七份 PerryLink 许可证，并列出独立项目采用证据。根 LICENSE 和 #013 相同，不增主档。
+- [MNCL-1.0（分卷待核验）](/md/components/mncl-pending.md) · 大体量协议线索 · MIT-No-Claude 仓库根 LICENSE 声明 10 个第 8 条分卷均为正式条款。固定 Git 树中十卷共 806,737,383 字节；非已核验全本，暂不分配主档编号。

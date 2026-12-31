@@ -11,7 +11,7 @@ source_sha256: "eb544ff0967db9e3b2be2659a282a5d6a58a56213804e75046efadbc6d3335df
 commit: "a6eba921c0484ffff4b32771e3854272e91d63e1"
 path: "Strict/MPLNCA"
 created: "2026-12-21"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/idkwhodatis/NCA-Licenses/blob/a6eba921c0484ffff4b32771e3854272e91d63e1/Strict/MPLNCA"
 ---
 

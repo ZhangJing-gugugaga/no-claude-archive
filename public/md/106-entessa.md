@@ -11,7 +11,7 @@ source_sha256: "76d34e34734879f79451587e2f7c7927060d73c60733f52d8e6898c1dbdfb728
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Entessa.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-30"
+checked: "2026-12-31"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Entessa.no-claude.txt"
 ---
 

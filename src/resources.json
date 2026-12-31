@@ -313,7 +313,7 @@
     "tag": "系列与采用索引",
     "description": "作者汇总已归档的七份 PerryLink 许可证，并列出独立项目采用证据。根 LICENSE 和 #013 相同，不增主档。",
     "repo": "PerryLink/nc-licenses",
-    "commit": "ff0a7dcacf94b789c590833814c73059e1cbd5b8",
+    "commit": "f48e1e46f119f1e88fe3a2a65b5a397f75537fc0",
     "slug": "perrylink-nc-family",
     "kind": "社区项目与创作",
     "locations": [
@@ -329,6 +329,39 @@
       13,
       20
     ],
-    "usage": "作者 2026-12-29 快照列 29 个不同项目、18 个作者账号；其中 GPLNC 22、AGPLNC 7、BYNC 1，有一项目同时计入前两组。作为另一个系列的采用线索，非 MITNC Pulse 统计，本站未逐项复核采用。"
+    "usage": "作者 2026-12-31 快照列 38 个不同项目、24 个作者账号；GPLNC 26、AGPLNC 12、BYNC 1，Pika-To-Do 同时采用前两组。本站逐一比对 39 个固定许可路径：23 同 Git blob、14 文本空白差异、2 处项目版权或应用示例差异。Guangyu-photo 的 optics/ 许可为 GPLNC、根为 GPLv3；部分项目仅组件采用，具体范围以作者注记及证据为准。此为非穷尽的另一系列采用快照，不计入 MITNC Pulse。"
+  },
+  {
+    "title": "Claude PR Detector",
+    "tag": "PR 复核提示",
+    "description": "华中科技大学开源社团的 GitHub Actions 检查器，区分 PR/提交中的 Claude 明确署名、普通关键词引用和独立风格分。项目自身采用 MITNC-1.1，不是新协议。",
+    "repo": "hust-open-atom-club/claude-pr-detector",
+    "commit": "f890580907eb7e29c2797bfdc23ce5df76c08669",
+    "slug": "claude-pr-detector",
+    "kind": "工具与组件",
+    "locations": [
+      "README.md",
+      "calibration/README.md",
+      "LICENSE"
+    ],
+    "related": [
+      1
+    ],
+    "usage": "README 说明结果仅供人工复核，标记 partial 或 unavailable 而非把缺失数据当未命中。作者留出测试对 80 个历史对照误报 15 个、87 个有 Claude 署名的 PR 漏报 37 个，仅衡量风格分相对作者样本标签；本站未复现实验，不据此判断实际来源、服务商留存或许可违规。"
+  },
+  {
+    "title": "MNCL-1.0（分卷待核验）",
+    "tag": "大体量协议线索",
+    "description": "MIT-No-Claude 仓库根 LICENSE 声明 10 个第 8 条分卷均为正式条款。固定 Git 树中十卷共 806,737,383 字节；非已核验全本，暂不分配主档编号。",
+    "repo": "MIT-No-Claude/MIT-No-Claude",
+    "commit": "3aab8321259e3076df1af846e3f83a9ab4290c77",
+    "slug": "mncl-pending",
+    "kind": "社区项目与创作",
+    "locations": [
+      "LICENSE",
+      "README.md"
+    ],
+    "related": [],
+    "usage": "根文本排除 Claude Party，规定署名、下游保持排除、终止和副本删除；第 8.6 条要求随根文本分发所有分卷，与 README 仅复制根文件的示例存在差异。作者称全文一千万行；本站核对根文本、固定树元数据与两个分卷 blob，但未完成十卷全部原文与实质条款复核。仅保留固定来源线索，避免将部分文本当完整许可证或超大分卷自动下载入站。"
   }
 ]
