@@ -58,3 +58,18 @@ export function selectRepos(rows: Repository[], filter: Filters) {
   if (filter.sort === 'earliest') result.sort((a, b) => a.adopted.localeCompare(b.adopted))
   return result
 }
+
+// Spread visible labels over the full plot, retaining both endpoints. A fixed
+// stride followed by the final index can leave the last pair just one day apart.
+export function trendLabelIndices(pointCount: number, minGap = 64) {
+  if (pointCount <= 1) return pointCount === 1 ? [0] : []
+  const span = 336
+  for (let count = Math.min(pointCount, 5); count >= 2; count--) {
+    const indices = Array.from({ length: count }, (_, i) =>
+      Math.round(i * (pointCount - 1) / (count - 1)))
+    if (indices.every((index, i) =>
+      i === 0 || (index - indices[i - 1]) * span / (pointCount - 1) >= minGap))
+      return indices
+  }
+  return [0, pointCount - 1]
+}

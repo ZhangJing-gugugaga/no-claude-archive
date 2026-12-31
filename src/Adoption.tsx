@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { ArrowUpRight, ChevronDown, ChevronLeft, ChevronRight, Search, Star } from 'lucide-react'
 import summary from './adoption-summary.json'
-import { initialFilters, pageSize, selectRepos, type Filters, type Repository } from './adopters'
+import { initialFilters, pageSize, selectRepos, trendLabelIndices, type Filters, type Repository } from './adopters'
 import { Plate } from './Atlas'
 import { Note } from './Note'
 
@@ -21,6 +21,11 @@ function trendPoints() {
   })
 }
 const points = trendPoints()
+// SVG text uses a 13px monospace font. Reserve extra width for larger totals.
+const trendLabels = new Set(trendLabelIndices(
+  points.length,
+  Math.max(64, ...points.map(p => format(p.total).length * 8 + 14)),
+))
 function Trend() {
   const path = points.map(({ x, y }) => x + ',' + y).join(' ')
   return (
@@ -37,9 +42,9 @@ function Trend() {
         <polyline points={path} fill="none" stroke="currentColor" strokeWidth="2.4" pathLength="1" />
         {points.map(({ x, y, day, count, total }, i) => (
           <g key={day}>
-            <title>{day} · 当天发现 {format(count)} 个</title>
+            <title>{day} · 累计 {format(total)} 个 · 当天发现 {format(count)} 个</title>
             <circle cx={x} cy={y} r="4.5" fill="currentColor" />
-            {(i % Math.ceil(points.length / 5) === 0 || i === points.length - 1) && (
+            {trendLabels.has(i) && (
               <>
                 <text x={x} y={y - 12}>{format(total)}</text>
                 <text x={x} y={126}>{day.slice(5).replace('-', '.')}</text>

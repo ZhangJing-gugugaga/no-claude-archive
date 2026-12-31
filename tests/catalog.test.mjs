@@ -3,7 +3,7 @@ import { test } from 'node:test'
 import { existsSync, readFileSync } from 'node:fs'
 import { createHash } from 'node:crypto'
 import { build } from 'vite'
-import { initialFilters, selectRepos, summarize } from '../src/adopters.ts'
+import { initialFilters, selectRepos, summarize, trendLabelIndices } from '../src/adopters.ts'
 import { BASE_LICENSES, COMPANIES } from '../vendor/mit-minus/companies.js'
 import { buildEquation, generateLicense, normalizeConfig } from '../vendor/mit-minus/generator.js'
 import { licensePreview, localizeLicense } from '../src/license-preview.ts'
@@ -74,6 +74,23 @@ test('采用者快照可重算，仓库、账号、迁移、复查口径一致',
   assert.ok(!selectRepos(repositories, { ...filters, minimum: first.stars + 1 }).includes(first))
   const sorted = selectRepos(repositories, { ...initialFilters, sort: 'latest' })
   assert.ok(sorted.every((r, i) => !i || r.adopted <= sorted[i - 1].adopted))
+})
+
+test('累计发现趋势标签始终保留首末日期并避免尾端重叠', () => {
+  assert.deepEqual(trendLabelIndices(0), [])
+  assert.deepEqual(trendLabelIndices(1), [0])
+  assert.deepEqual(trendLabelIndices(11), [0, 3, 5, 8, 10])
+  for (let n = 2; n <= 366; n++) {
+    for (const minGap of [64, 86]) {
+      const labels = trendLabelIndices(n, minGap)
+      assert.equal(labels[0], 0)
+      assert.equal(labels.at(-1), n - 1)
+      assert.ok(labels.length <= 5)
+      for (let i = 1; i < labels.length; i++)
+        assert.ok((labels[i] - labels[i - 1]) * 336 / (n - 1) >= minGap,
+          `${n} points: ${labels.join(',')}`)
+    }
+  }
 })
 
 test('周期表的 40 个位置和 9 种底本可用，同首字母正确合并', () => {
