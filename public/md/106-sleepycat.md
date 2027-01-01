@@ -11,7 +11,7 @@ source_sha256: "eec97a1cb7ecc796ec831bf34c5f7bd539d605f196d2671368493729fcf33174
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Sleepycat.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-31"
+checked: "2027-01-01"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Sleepycat.no-claude.txt"
 ---
 

@@ -4,7 +4,7 @@
 
 按底本或起草思路归类。归入同一组不代表互相授权、继承或兼容。多协议模板的各个底本见套装目录。
 
-## MIT · 28
+## MIT · 30
 
 - [001 · MITNC v1.0 · the-shop](/md/001.md) · 自主选用 · MIT 的例外，留给了 Anthropic。
 - [016 · MITNCOAI v1.0 · awdemos](/md/016.md) · 自主选用 · 名单里又多了一家公司。
@@ -34,6 +34,8 @@
 - [119 · MITPA v1.3 · kostyk348](/md/119.md) · 依情形判断 · 按自然人、学术机构及 AI 服务提供者分别授权。
 - [125 · Anti-Thropic MITNC v1.0 · GuthrieHaute](/md/125.md) · 自主选用 · 同名 MITNC，却仅限制列明的 AI 用途。
 - [126 · MIT-ZNC v1.0 · weiyangzen](/md/126.md) · 限制工具 · 条件性授权、主体资格与滚动排除。
+- [127 · MITNCCB v1.0 · destinybird](/md/127.md) · 自主选用 · 行为型规则之外，将 Anthropic 与百度同时点名。
+- [128 · MITNC · Named Exclusion v1.1（修改版） · xizaoqpf](/md/128.md) · 自主选用 · 在行为条件之外，用第 2(f) 款再次点名。
 
 ## Apache 2.0 · 16
 
@@ -97,7 +99,7 @@
 
 - [009 · EUPLNC v1.0 · PerryLink](/md/009.md) · 限制工具 · 留下互惠，拿掉原版的兼容清单。
 
-## 通用条款 · 7
+## 通用条款 · 8
 
 - [010 · ClaudeNC v1.0 · kirkchinese](/md/010.md) · 限制工具 · 换了模型，Claude Code 还算 Claude 吗？
 - [044 · NAL v1.0 · LSwzx](/md/044.md) · 自主选用 · 同一项目准备了长短两份草案。
@@ -106,6 +108,7 @@
 - [056 · BAPSL v1.0 · JoxAnde](/md/056.md) · 自主选用 · 公司同名怎么算？作者单列了例外。
 - [057 · DPL v1.2 · a764506248](/md/057.md) · 限制工具 · 提示词没放代码，也可能受项目限制。
 - [099 · PANC v1.0 · FaKeOcEaNcAt](/md/099.md) · 限制工具 · 专利许可与明确拒绝未验证的额外授权并列。
+- [129 · MITNC-NC-ND v1.0（模板） · BohrXD](/md/129.md) · 限制工具 · 非商业运行、禁止改作与再分发，另设 No Claude 条件。
 
 ## DeepSeek License · 1
 

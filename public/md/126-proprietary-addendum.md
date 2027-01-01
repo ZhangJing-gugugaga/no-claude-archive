@@ -4,7 +4,7 @@ kind: "单独附录"
 repo: "weiyangzen/mit-zen-no-claude"
 commit: "3f1aaad99fa47b026263a70e6af1d8dd2ca25da5"
 path: "PROPRIETARY-ZEN-NO-CLAUDE-ADDENDUM.md"
-checked: "2026-12-31"
+checked: "2027-01-01"
 source: "https://github.com/weiyangzen/mit-zen-no-claude/blob/3f1aaad99fa47b026263a70e6af1d8dd2ca25da5/PROPRIETARY-ZEN-NO-CLAUDE-ADDENDUM.md"
 ---
 

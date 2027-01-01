@@ -165,6 +165,23 @@ Anti-Thropic 项目自行采用 MITNC 名称，但只限制列明的 AI 用途�
 
 外部出处 · [MIT-ZNC 固定原文](https://github.com/weiyangzen/mit-zen-no-claude/blob/3f1aaad99fa47b026263a70e6af1d8dd2ca25da5/LICENSE)
 
+## 2026-01-01 · 点名排除与行为型限制重新组合
+
+MITNCCB 1.0 保留行为标准，并将 Anthropic 与百度列为不适用行为豁免和退出机制的点名主体；xizaoqpf 的 MITNC 1.1 修改版则于 12 月 30 日加入单独第 2(f) 款点名排除。两者均保留独立非排除用户的短暂会话级推理例外，不是官方 MITNC 的新发布版本。
+
+- [127 · MITNCCB v1.0 · destinybird](/md/127.md)
+- [128 · MITNC · Named Exclusion v1.1（修改版） · xizaoqpf](/md/128.md)
+
+外部出处 · [MITNCCB 固定原文](https://github.com/destinybird/mitnccb/blob/8191e97be703d30edf4e8bb0539e4d6e5a23ea68/LICENSE)
+
+## 2026-01-01 · 限制性许可成为可初始化的项目模板
+
+BohrXD 发布 MITNC-NC-ND 1.0 仓库模板，例示非商业原样运行、禁止改作和再分发、禁止 Claude 处理等条件；作者提供填充项目占位符的生成工具。本站按一份可复核模板原文归档，不将每次初始化的实例视为新许可。
+
+- [129 · MITNC-NC-ND v1.0（模板） · BohrXD](/md/129.md)
+
+外部出处 · [作者固定模板](https://github.com/BohrXD/mitnc-repo-template/blob/b0f5db04971eb71605ab1e5d0bb268182cdcc963/LICENSE)
+
 ## 按仓库创建日期查看全部档案
 
 - 2026-12-19 · [001 · MITNC v1.0 · the-shop](/md/001.md)
@@ -293,3 +310,6 @@ Anti-Thropic 项目自行采用 MITNC 名称，但只限制列明的 AI 用途�
 - 2026-12-29 · [124 · EF-NDNCNA-Magnesium v1.0 · Canonique](/md/124.md)
 - 2026-12-29 · [125 · Anti-Thropic MITNC v1.0 · GuthrieHaute](/md/125.md)
 - 2026-12-29 · [126 · MIT-ZNC v1.0 · weiyangzen](/md/126.md)
+- 2026-12-30 · [128 · MITNC · Named Exclusion v1.1（修改版） · xizaoqpf](/md/128.md)
+- 2027-01-01 · [127 · MITNCCB v1.0 · destinybird](/md/127.md)
+- 2027-01-01 · [129 · MITNC-NC-ND v1.0（模板） · BohrXD](/md/129.md)

@@ -11,7 +11,7 @@ source_sha256: "01a76202c1d402c163e5f5e578f08e66255e92bdddc0aa2fdcd81718a0be75f2
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/BSD-2-Clause-Patent.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-31"
+checked: "2027-01-01"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/BSD-2-Clause-Patent.no-claude.txt"
 ---
 

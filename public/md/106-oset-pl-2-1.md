@@ -11,7 +11,7 @@ source_sha256: "4b115bdfc73f4759b169017436ab55c42bdfc65713ffc7e9d3fb20f7379d3ac8
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/OSET-PL-2.1.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-31"
+checked: "2027-01-01"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/OSET-PL-2.1.no-claude.txt"
 ---
 

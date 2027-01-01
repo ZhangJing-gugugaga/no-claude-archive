@@ -136,4 +136,20 @@ export const events = [
     url: 'https://github.com/weiyangzen/mit-zen-no-claude/blob/3f1aaad99fa47b026263a70e6af1d8dd2ca25da5/LICENSE',
     link: 'MIT-ZNC 固定原文',
   },
+  {
+    date: '01.01',
+    title: '点名排除与行为型限制重新组合',
+    body: 'MITNCCB 1.0 保留行为标准，并将 Anthropic 与百度列为不适用行为豁免和退出机制的点名主体；xizaoqpf 的 MITNC 1.1 修改版则于 12 月 30 日加入单独第 2(f) 款点名排除。两者均保留独立非排除用户的短暂会话级推理例外，不是官方 MITNC 的新发布版本。',
+    ids: [127, 128],
+    url: 'https://github.com/destinybird/mitnccb/blob/8191e97be703d30edf4e8bb0539e4d6e5a23ea68/LICENSE',
+    link: 'MITNCCB 固定原文',
+  },
+  {
+    date: '01.01',
+    title: '限制性许可成为可初始化的项目模板',
+    body: 'BohrXD 发布 MITNC-NC-ND 1.0 仓库模板，例示非商业原样运行、禁止改作和再分发、禁止 Claude 处理等条件；作者提供填充项目占位符的生成工具。本站按一份可复核模板原文归档，不将每次初始化的实例视为新许可。',
+    ids: [129],
+    url: 'https://github.com/BohrXD/mitnc-repo-template/blob/b0f5db04971eb71605ab1e5d0bb268182cdcc963/LICENSE',
+    link: '作者固定模板',
+  },
 ]

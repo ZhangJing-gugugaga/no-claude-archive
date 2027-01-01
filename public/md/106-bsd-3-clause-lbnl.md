@@ -11,7 +11,7 @@ source_sha256: "2aba2ad975db3a36e52097faaa0cc9227fdb7df5a150c4e98c7a7438b7385b70
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/BSD-3-Clause-LBNL.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-31"
+checked: "2027-01-01"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/BSD-3-Clause-LBNL.no-claude.txt"
 ---
 

@@ -11,7 +11,7 @@ source_sha256: "27dd5014731e718828e71db2abac0f18339c946634dd67b10232092f80244051
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/HPND.no-claude.txt"
 created: "2026-12-25"
-checked: "2026-12-31"
+checked: "2027-01-01"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/HPND.no-claude.txt"
 ---
 

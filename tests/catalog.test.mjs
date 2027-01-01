@@ -215,7 +215,7 @@ test('Agent 从 llms.txt 仅沿站内路径能到达全部文档和组件', () =
   const read = (url) => new TextDecoder('utf-8', { fatal: true }).decode(readFileSync('public' + url))
   const catalog = JSON.parse(read('/md/catalog.json'))
   const { documents, components, guides } = catalog
-  assert.equal(documents.length, 487)
+  assert.equal(documents.length, 490)
   assert.equal(components.length, 19)
   const paths = [...guides, ...documents.map((d) => d.url), ...components.map((r) => r.url)]
   assert.equal(new Set(paths).size, paths.length)
@@ -397,4 +397,20 @@ test('待核验分卷不计主档，PerryLink 采用快照和 PR 复核工具只
   assert.deepEqual(candidate.related, [])
   assert.ok(candidate.description.includes('非已核验全本'))
   assert.ok(!archive.some(e => [candidate.repo, detector.repo].includes(e.repo)))
+})
+
+test('点名排除衍生版与限制性模板保留不同原文，普通采用不新编号', async () => {
+  const { parseArchivedSource } = await import('../scripts/archive-snapshot.mjs')
+  const rows = archive.filter(e => e.id >= 127 && e.id <= 129)
+  assert.deepEqual(rows.map(e => e.repo_id), [1520119020, 1517960320, 1520404949])
+  assert.equal(new Set(rows.map(e => e.source_sha256)).size, 3)
+  assert.deepEqual(rows.map(e => e.policy), ['自主选用', '自主选用', '限制工具'])
+  const docs = JSON.parse(readFileSync('public/md/catalog.json', 'utf8')).documents
+  for (const row of rows) {
+    const doc = docs.find(d => d.id === row.id)
+    assert.equal(doc?.source_sha256, row.source_sha256)
+    const raw = parseArchivedSource(readFileSync('public' + doc.url, 'utf8'), doc)
+    assert.equal(createHash('sha256').update(raw?.text || '', 'utf8').digest('hex'), row.source_sha256)
+  }
+  assert.ok(!archive.some(e => e.repo === 'ShabbirHasan1/ApacheNC-2.0' || e.repo === 'cjbdev/No-Capture-License'))
 })

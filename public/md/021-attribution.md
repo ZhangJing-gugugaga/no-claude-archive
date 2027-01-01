@@ -4,7 +4,7 @@ kind: "署名更新"
 repo: "CherryTeams/MulanPubL-2.0-NC"
 commit: "0dde1bb2dfaff3e36264e34745e1a8316ec5beea"
 path: "MulanPubL-2.0-NC.txt"
-checked: "2026-12-31"
+checked: "2027-01-01"
 source: "https://github.com/CherryTeams/MulanPubL-2.0-NC/blob/0dde1bb2dfaff3e36264e34745e1a8316ec5beea/MulanPubL-2.0-NC.txt"
 ---
 
