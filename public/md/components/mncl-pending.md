@@ -2,7 +2,7 @@
 
 [Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
 
-社区项目与创作 · 大体量协议线索 · 核对日期 2027-01-01
+社区项目与创作 · 大体量协议线索 · 核对日期 2027-01-02
 
 MIT-No-Claude 仓库根 LICENSE 声明 10 个第 8 条分卷均为正式条款。固定 Git 树中十卷共 806,737,383 字节；非已核验全本，暂不分配主档编号。
 

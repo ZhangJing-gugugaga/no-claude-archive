@@ -11,7 +11,7 @@ source_sha256: "61a5c4b4c3f31a0fe92eb0acb4987deefd34b2f467691ba3cfa8746ad9f4fcec
 commit: "a6eba921c0484ffff4b32771e3854272e91d63e1"
 path: "Loose/GPLNCA"
 created: "2026-12-21"
-checked: "2027-01-01"
+checked: "2027-01-02"
 source: "https://github.com/idkwhodatis/NCA-Licenses/blob/a6eba921c0484ffff4b32771e3854272e91d63e1/Loose/GPLNCA"
 ---
 

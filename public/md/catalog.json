@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "adopters": "/mitnc.json",
   "guides": [
     "/md/index.md",
@@ -6212,6 +6212,26 @@
       "source": "https://github.com/BohrXD/mitnc-repo-template/blob/b0f5db04971eb71605ab1e5d0bb268182cdcc963/LICENSE#L31"
     },
     {
+      "id": 58,
+      "title": "MITNA 2.0（Enforcement / Balanced）",
+      "kind": "后续版本",
+      "url": "/md/058-v2.md",
+      "repo": "hwkims/mitna",
+      "commit": "aa563627d220a914aa387f11e411d9da0ad43dd4",
+      "path": "LICENSE",
+      "source": "https://github.com/hwkims/mitna/blob/aa563627d220a914aa387f11e411d9da0ad43dd4/LICENSE"
+    },
+    {
+      "id": 58,
+      "title": "MITNA 2.0-STRICT（Strict Pipeline）",
+      "kind": "同版配置",
+      "url": "/md/058-v2-strict.md",
+      "repo": "hwkims/mitna",
+      "commit": "aa563627d220a914aa387f11e411d9da0ad43dd4",
+      "path": "LICENSE-STRICT",
+      "source": "https://github.com/hwkims/mitna/blob/aa563627d220a914aa387f11e411d9da0ad43dd4/LICENSE-STRICT"
+    },
+    {
       "id": 126,
       "title": "Proprietary Zen No Claude Addendum 1.0（私有项目附录模板）",
       "kind": "单独附录",
@@ -7389,6 +7409,16 @@
       ],
       "source": "https://github.com/BohrXD/mitnc-repo-template/blob/b0f5db04971eb71605ab1e5d0bb268182cdcc963/LICENSE",
       "label": "作者固定模板"
+    },
+    {
+      "date": "2026-01-02",
+      "title": "MITNA 2.0 将独立用户工具选择拆为两种配置",
+      "body": "hwkims 的 Enforcement（Balanced）版第 2(c) 款允许独立非排除用户为自身非 Anthropic 任务使用 Claude，但不授予 Anthropic 留存、评估或训练权；Strict Pipeline 版同款禁止许可接受者经列明的 Anthropic 接口处理作品。两版均加入版权管理信息和资料挖掘保留表述，并以每份作品至少 10,000 美元或适用法律允许的更高救济作为作者拟定的赔偿条款，附结算地址。本站只保存原文与版本差异，不核认其中公司标识、结算地址、权利主张或条文效力，也未安装作者的防火墙或审计工具。",
+      "related": [
+        "/md/058.md"
+      ],
+      "source": "https://github.com/hwkims/mitna/blob/aa563627d220a914aa387f11e411d9da0ad43dd4/LICENSE",
+      "label": "2.0 固定原文"
     }
   ]
 }

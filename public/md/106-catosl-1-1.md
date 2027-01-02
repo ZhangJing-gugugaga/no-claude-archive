@@ -11,7 +11,7 @@ source_sha256: "b890e3d7feadc0241b4a5dca3fe4895c4130a9c367021e441c19b33c07b7d3a6
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/CATOSL-1.1.no-claude.txt"
 created: "2026-12-25"
-checked: "2027-01-01"
+checked: "2027-01-02"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/CATOSL-1.1.no-claude.txt"
 ---
 

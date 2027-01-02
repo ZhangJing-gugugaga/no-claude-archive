@@ -215,7 +215,7 @@ test('Agent 从 llms.txt 仅沿站内路径能到达全部文档和组件', () =
   const read = (url) => new TextDecoder('utf-8', { fatal: true }).decode(readFileSync('public' + url))
   const catalog = JSON.parse(read('/md/catalog.json'))
   const { documents, components, guides } = catalog
-  assert.equal(documents.length, 490)
+  assert.equal(documents.length, 492)
   assert.equal(components.length, 19)
   const paths = [...guides, ...documents.map((d) => d.url), ...components.map((r) => r.url)]
   assert.equal(new Set(paths).size, paths.length)
@@ -413,4 +413,19 @@ test('点名排除衍生版与限制性模板保留不同原文，普通采用�
     assert.equal(createHash('sha256').update(raw?.text || '', 'utf8').digest('hex'), row.source_sha256)
   }
   assert.ok(!archive.some(e => e.repo === 'ShabbirHasan1/ApacheNC-2.0' || e.repo === 'cjbdev/No-Capture-License'))
+})
+
+test('MITNA 2.0 双配置作为同一主档的后续文本保留固定正文', async () => {
+  const { supplements } = await import('../src/supplements.ts')
+  const { parseArchivedSource } = await import('../scripts/archive-snapshot.mjs')
+  const rows = supplements.filter(s => s.id === 58)
+  assert.equal(archive.filter(e => e.repo === 'hwkims/mitna').length, 1)
+  assert.deepEqual(rows.map(s => s.path), ['LICENSE', 'LICENSE-STRICT'])
+  assert.ok(rows.every(s => s.commit === 'aa563627d220a914aa387f11e411d9da0ad43dd4'))
+  const hashes = ['c2988c67727cce029a0fe6680f9bfadf40fc76545bfd38da9ddc55edc4c4ae16', 'af573868cadc1a5e5361e010f31e6168e45fe0ffb18400c85d0d1efc5b4f4267']
+  for (const [i, row] of rows.entries()) {
+    const raw = parseArchivedSource(readFileSync('public' + row.url, 'utf8'), row)
+    assert.ok(raw)
+    assert.ok([raw.text, raw.text + '\n', raw.text.replace(/\n/g, '\r\n'), raw.text.replace(/\n/g, '\r\n') + '\r\n'].some(text => createHash('sha256').update(text, 'utf8').digest('hex') === hashes[i]))
+  }
 })

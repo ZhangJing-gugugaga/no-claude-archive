@@ -11,7 +11,7 @@ source_sha256: "e487de7547c527ecb38e201e95fb0bbf8703f0e959d6559622d1566fed5cbefd
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/LGPL-2.0-or-later.no-claude.txt"
 created: "2026-12-25"
-checked: "2027-01-01"
+checked: "2027-01-02"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/LGPL-2.0-or-later.no-claude.txt"
 ---
 

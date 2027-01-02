@@ -4,7 +4,7 @@ kind: "后续版本"
 repo: "chuyiyue/AGPLNC"
 commit: "3b863c0f9cad066aeeaa543a5076b3746cd2beb7"
 path: "LICENSE"
-checked: "2027-01-01"
+checked: "2027-01-02"
 source: "https://github.com/chuyiyue/AGPLNC/blob/3b863c0f9cad066aeeaa543a5076b3746cd2beb7/LICENSE"
 ---
 

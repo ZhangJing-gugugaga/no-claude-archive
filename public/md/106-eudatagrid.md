@@ -11,7 +11,7 @@ source_sha256: "fa1d35103c366f28347d59fb3b4d0ddbfe7e11056d084f3b1d3105ff50497cb6
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/EUDatagrid.no-claude.txt"
 created: "2026-12-25"
-checked: "2027-01-01"
+checked: "2027-01-02"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/EUDatagrid.no-claude.txt"
 ---
 

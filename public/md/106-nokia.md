@@ -11,7 +11,7 @@ source_sha256: "5cc328c08c39eafb6df0f098c1273ae08b223ce5cfbad78604807204469f81ad
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Nokia.no-claude.txt"
 created: "2026-12-25"
-checked: "2027-01-01"
+checked: "2027-01-02"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Nokia.no-claude.txt"
 ---
 

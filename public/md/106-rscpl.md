@@ -11,7 +11,7 @@ source_sha256: "c54cf81d24abecea7d07251c4602dd57cfcfb94bd7ebed32f3b0435f95d9e002
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/RSCPL.no-claude.txt"
 created: "2026-12-25"
-checked: "2027-01-01"
+checked: "2027-01-02"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/RSCPL.no-claude.txt"
 ---
 

@@ -1,5 +1,23 @@
 export const supplements = [
   {
+    id: 58,
+    title: 'MITNA 2.0（Enforcement / Balanced）',
+    kind: '后续版本',
+    url: '/md/058-v2.md',
+    repo: 'hwkims/mitna',
+    commit: 'aa563627d220a914aa387f11e411d9da0ad43dd4',
+    path: 'LICENSE',
+  },
+  {
+    id: 58,
+    title: 'MITNA 2.0-STRICT（Strict Pipeline）',
+    kind: '同版配置',
+    url: '/md/058-v2-strict.md',
+    repo: 'hwkims/mitna',
+    commit: 'aa563627d220a914aa387f11e411d9da0ad43dd4',
+    path: 'LICENSE-STRICT',
+  },
+  {
     id: 126,
     title: 'Proprietary Zen No Claude Addendum 1.0（私有项目附录模板）',
     kind: '单独附录',

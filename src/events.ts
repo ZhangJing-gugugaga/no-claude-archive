@@ -152,4 +152,12 @@ export const events = [
     url: 'https://github.com/BohrXD/mitnc-repo-template/blob/b0f5db04971eb71605ab1e5d0bb268182cdcc963/LICENSE',
     link: '作者固定模板',
   },
+  {
+    date: '01.02',
+    title: 'MITNA 2.0 将独立用户工具选择拆为两种配置',
+    body: 'hwkims 的 Enforcement（Balanced）版第 2(c) 款允许独立非排除用户为自身非 Anthropic 任务使用 Claude，但不授予 Anthropic 留存、评估或训练权；Strict Pipeline 版同款禁止许可接受者经列明的 Anthropic 接口处理作品。两版均加入版权管理信息和资料挖掘保留表述，并以每份作品至少 10,000 美元或适用法律允许的更高救济作为作者拟定的赔偿条款，附结算地址。本站只保存原文与版本差异，不核认其中公司标识、结算地址、权利主张或条文效力，也未安装作者的防火墙或审计工具。',
+    ids: [58],
+    url: 'https://github.com/hwkims/mitna/blob/aa563627d220a914aa387f11e411d9da0ad43dd4/LICENSE',
+    link: '2.0 固定原文',
+  },
 ]

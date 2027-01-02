@@ -2,7 +2,7 @@
 
 [Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
 
-社区项目与创作 · 作者实验 · 核对日期 2027-01-01
+社区项目与创作 · 作者实验 · 核对日期 2027-01-02
 
 JMHenri 发布的多 Agent 实验，测试副本与 #120 的 1.0 正文 blob 逐字节相同，并非 1.1。
 

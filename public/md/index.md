@@ -1,6 +1,6 @@
 ﻿# NC Archive · No Claude 协议图鉴
 
-截至 2027-01-01，本期整理了 129 份档案、302 份套装模板、19 份补充文本、40 份 No Claude Kit 材料和 19 项工具及社区项目。
+截至 2027-01-02，本期整理了 129 份档案、302 份套装模板、21 份补充文本、40 份 No Claude Kit 材料和 19 项工具及社区项目。
 
 这里的 NC 指 No Claude，也收录明确排除 Anthropic 的条款。个别作品另用 NC 表示非商业使用，须根据具体定义判断。社区变体不改变原协议的授权，不代表官方修订。
 
@@ -477,6 +477,8 @@ Claude 用了多少？它画了条 50% 的线。
 
 把整家公司估值写进违约金条款。
 
+- 后续版本 · [MITNA 2.0（Enforcement / Balanced）](/md/058-v2.md)
+- 同版配置 · [MITNA 2.0-STRICT（Strict Pipeline）](/md/058-v2-strict.md)
 
 ## [059 · MITNC Strict v1.0 · eli32-vlc](/md/059.md)
 

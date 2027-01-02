@@ -11,7 +11,7 @@ source_sha256: "d6ab583de9be7a443025a08491edb5d2a6ae5c8a5aff238ef1614e429ca6752f
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/AGPL-3.0-or-later.no-claude.txt"
 created: "2026-12-25"
-checked: "2027-01-01"
+checked: "2027-01-02"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/AGPL-3.0-or-later.no-claude.txt"
 ---
 

@@ -11,7 +11,7 @@ source_sha256: "db262b4f47cbf4e519a15c4889ab7bd78e071beeab79f67b8ab87894fa79909b
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Apache-1.1.no-claude.txt"
 created: "2026-12-25"
-checked: "2027-01-01"
+checked: "2027-01-02"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Apache-1.1.no-claude.txt"
 ---
 

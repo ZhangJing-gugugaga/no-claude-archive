@@ -11,7 +11,7 @@ source_sha256: "b434ef641f94ef8c2ee2769df2cc4ad47a83563c3256bf38bae6352501018f7b
 commit: "a6eba921c0484ffff4b32771e3854272e91d63e1"
 path: "Loose/AGPLNCA"
 created: "2026-12-21"
-checked: "2027-01-01"
+checked: "2027-01-02"
 source: "https://github.com/idkwhodatis/NCA-Licenses/blob/a6eba921c0484ffff4b32771e3854272e91d63e1/Loose/AGPLNCA"
 ---
 
