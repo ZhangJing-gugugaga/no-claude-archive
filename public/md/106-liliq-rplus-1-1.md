@@ -11,7 +11,7 @@ source_sha256: "be524148281fffd747d9089ba21c8c50a5dfe16d4361e06d41de13f1f1abb006
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/LiLiQ-Rplus-1.1.no-claude.txt"
 created: "2026-12-25"
-checked: "2027-01-02"
+checked: "2027-01-03"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/LiLiQ-Rplus-1.1.no-claude.txt"
 ---
 

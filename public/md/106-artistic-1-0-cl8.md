@@ -11,7 +11,7 @@ source_sha256: "aa00434a8c8354241da47d626a0af49718146fd7404bfe98f0d56d11a79d8705
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Artistic-1.0-cl8.no-claude.txt"
 created: "2026-12-25"
-checked: "2027-01-02"
+checked: "2027-01-03"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Artistic-1.0-cl8.no-claude.txt"
 ---
 

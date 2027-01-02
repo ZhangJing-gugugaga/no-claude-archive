@@ -11,7 +11,7 @@ source_sha256: "10415c29f24c0695982455aecec524bc7c256a1997988c60ec926c6b5047c494
 commit: "a6eba921c0484ffff4b32771e3854272e91d63e1"
 path: "Strict/BSDNCA"
 created: "2026-12-21"
-checked: "2027-01-02"
+checked: "2027-01-03"
 source: "https://github.com/idkwhodatis/NCA-Licenses/blob/a6eba921c0484ffff4b32771e3854272e91d63e1/Strict/BSDNCA"
 ---
 

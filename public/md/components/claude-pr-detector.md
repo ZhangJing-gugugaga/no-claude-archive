@@ -2,7 +2,7 @@
 
 [Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
 
-工具与组件 · PR 复核提示 · 核对日期 2027-01-02
+工具与组件 · PR 复核提示 · 核对日期 2027-01-03
 
 华中科技大学开源社团的 GitHub Actions 检查器，区分 PR/提交中的 Claude 明确署名、普通关键词引用和独立风格分。项目自身采用 MITNC-1.1，不是新协议。
 

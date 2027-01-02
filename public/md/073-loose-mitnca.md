@@ -11,7 +11,7 @@ source_sha256: "0d28d4f398091088d7573c21a4a73dca59551e91f086df0bf20d791c890eb77c
 commit: "a6eba921c0484ffff4b32771e3854272e91d63e1"
 path: "Loose/MITNCA"
 created: "2026-12-21"
-checked: "2027-01-02"
+checked: "2027-01-03"
 source: "https://github.com/idkwhodatis/NCA-Licenses/blob/a6eba921c0484ffff4b32771e3854272e91d63e1/Loose/MITNCA"
 ---
 

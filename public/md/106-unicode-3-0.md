@@ -11,7 +11,7 @@ source_sha256: "0fe7bbc00648dcdb7558f014cdd31618a20e94bcc3fe641a14602655a28a93ec
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/Unicode-3.0.no-claude.txt"
 created: "2026-12-25"
-checked: "2027-01-02"
+checked: "2027-01-03"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/Unicode-3.0.no-claude.txt"
 ---
 

@@ -11,7 +11,7 @@ source_sha256: "298b99d106def5d593ab5b15e71d55c305112dc626ced06fd33021c1b442c91f
 commit: "8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b"
 path: "variants/WordNet.no-claude.txt"
 created: "2026-12-25"
-checked: "2027-01-02"
+checked: "2027-01-03"
 source: "https://github.com/totalwindupflightsystems/license-collection/blob/8d96423ba2d37687a6fe6e0ccf2e0c5783a89d5b/variants/WordNet.no-claude.txt"
 ---
 

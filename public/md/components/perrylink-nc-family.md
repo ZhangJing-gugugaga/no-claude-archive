@@ -2,7 +2,7 @@
 
 [Agent 入口](/llms.txt) · [协议目录](/md/index.md) · [家族树](/md/families.md) · [组件](/md/components.md) · [时间线](/md/timeline.md)
 
-社区项目与创作 · 系列与采用索引 · 核对日期 2027-01-02
+社区项目与创作 · 系列与采用索引 · 核对日期 2027-01-03
 
 作者汇总已归档的七份 PerryLink 许可证，并列出独立项目采用证据。根 LICENSE 和 #013 相同，不增主档。
 
