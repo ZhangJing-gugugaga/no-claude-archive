@@ -1,9 +1,9 @@
 {
-  "updated": "2027-01-02T15:36:35Z",
-  "total": 18709,
-  "owners": 4735,
-  "migrated": 9854,
-  "stale": 391,
+  "updated": "2027-01-02T11:51:36Z",
+  "total": 18688,
+  "owners": 4715,
+  "migrated": 9848,
+  "stale": 414,
   "discoveries": [
     {
       "day": "2026-12-20",
@@ -11,11 +11,11 @@
     },
     {
       "day": "2026-12-21",
-      "count": 5217
+      "count": 5227
     },
     {
       "day": "2026-12-22",
-      "count": 2532
+      "count": 2539
     },
     {
       "day": "2026-12-23",
@@ -39,11 +39,11 @@
     },
     {
       "day": "2026-12-28",
-      "count": 460
+      "count": 461
     },
     {
       "day": "2026-12-29",
-      "count": 306
+      "count": 307
     },
     {
       "day": "2026-12-30",
@@ -55,17 +55,17 @@
     },
     {
       "day": "2027-01-02",
-      "count": 108
+      "count": 68
     }
   ],
   "licenses": [
     {
       "name": "MIT",
-      "count": 7978
+      "count": 7974
     },
     {
       "name": "Apache-2.0",
-      "count": 1140
+      "count": 1139
     },
     {
       "name": "GPL-3.0",
@@ -88,12 +88,12 @@
       "count": 29
     },
     {
-      "name": "CC0-1.0",
+      "name": "GPL-2.0",
       "count": 27
     },
     {
-      "name": "GPL-2.0",
-      "count": 27
+      "name": "CC0-1.0",
+      "count": 26
     },
     {
       "name": "PolyForm-Noncommercial-1.0.0",
@@ -158,7 +158,7 @@
       "name": "byJoey/cfnew",
       "owner": 36790372,
       "language": "Python",
-      "stars": 17026,
+      "stars": 17024,
       "type": "Added",
       "previous": "None",
       "adopted": "2026-12-20T09:45:44Z",
@@ -190,7 +190,7 @@
       "name": "mdiri-ai/SoduWork",
       "owner": 342439292,
       "language": "JavaScript",
-      "stars": 10363,
+      "stars": 10366,
       "type": "Migrated",
       "previous": "MIT",
       "adopted": "2026-12-21T05:41:55Z",
@@ -206,7 +206,7 @@
       "name": "alesha-pro/llm.asm",
       "owner": 68546545,
       "language": "Assembly",
-      "stars": 10044,
+      "stars": 10039,
       "type": "Migrated",
       "previous": "MIT",
       "adopted": "2026-12-19T19:35:54Z",
@@ -243,7 +243,7 @@
       "previous": "MIT",
       "adopted": "2026-12-21T03:09:12Z",
       "seen": "2026-12-21T03:31:28Z",
-      "checked": "2027-01-02T14:16:24Z",
+      "checked": "2026-12-30T13:01:27Z",
       "stale": false,
       "head": "4831a0e789638d06f90b1a9eaf99f5b730e49575",
       "path": "LICENSE",
@@ -254,7 +254,7 @@
       "name": "NanmiCoder/dsh-agent-teams",
       "owner": 47178017,
       "language": "JavaScript",
-      "stars": 3551,
+      "stars": 3550,
       "type": "Migrated",
       "previous": "MIT",
       "adopted": "2026-12-22T14:21:56Z",
@@ -270,7 +270,7 @@
       "name": "DDDMUC/dsh-free-search",
       "owner": 175344510,
       "language": "JavaScript",
-      "stars": 3360,
+      "stars": 3351,
       "type": "Migrated",
       "previous": "MIT",
       "adopted": "2026-12-20T11:04:28Z",
@@ -286,7 +286,7 @@
       "name": "N1nEmAn/sapper-v2",
       "owner": 118088443,
       "language": "Python",
-      "stars": 3281,
+      "stars": 3278,
       "type": "Migrated",
       "previous": "MIT",
       "adopted": "2026-12-21T16:15:07Z",
@@ -302,7 +302,7 @@
       "name": "power721/alist-tvbox",
       "owner": 2384040,
       "language": "Java",
-      "stars": 3213,
+      "stars": 3212,
       "type": "Added",
       "previous": "None",
       "adopted": "2026-12-23T00:00:53Z",
@@ -318,7 +318,7 @@
       "name": "sergiotapia/magnetissimo",
       "owner": 686715,
       "language": "Elixir",
-      "stars": 3138,
+      "stars": 3137,
       "type": "Added",
       "previous": "None",
       "adopted": "2026-12-19T23:58:20Z",
